@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T01:40:40.082Z",
-  "count": 5227,
+  "generated_at": "2026-12-04T03:57:39.514Z",
+  "count": 5245,
   "cheapest": {
     "brand": "VV Love",
     "name": "VV Love Hello Mist Body Mist 250ml",
@@ -4809,7 +4809,7 @@
       "price_per_100ml": 7.2,
       "currency": "NZD",
       "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/100573/F2D_200.jpg",
-      "description": "Ariana Grande Sweet Like Candy Body Mist is an irresistible floral fragrance featuring delicious gourmand notes of marshmallow and vanilla. A sweet, powdery, fun fragrance for the young at heart. Middle Notes: Honeysuckle, Plumeria, Jasmine. Base Notes: Cashmere Accord, Vanilla, Marshmallow.",
+      "description": null,
       "source_name": "chemist-warehouse-search-suggest",
       "source_url": "https://www.chemistwarehouse.co.nz/buy/100573/ariana-grande-sweet-like-candy-body-mist-236ml",
       "source_price": 16.99,
@@ -19347,34 +19347,6 @@
     },
     {
       "brand": "Body Luxuries",
-      "name": "Body Luxuries Fragrance My Wish EDP Women 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 5.49,
-      "price_per_100ml": 18.3,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/C01337_1.jpg?v=1793128382",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/body-luxuries-fragrance-my-wish-edp-women-30ml",
-      "source_price": 5.49,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/body-luxuries-fragrance-my-wish-edp-women-30ml",
-          "brand": "Body Luxuries",
-          "name": "Body Luxuries Fragrance My Wish EDP Women 30ml",
-          "size": "30ml",
-          "price": 5.49,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/C01337_1.jpg?v=1793128382"
-        }
-      ]
-    },
-    {
-      "brand": "Body Luxuries",
       "name": "Body Luxuries La Vanilla Parfum EDT 30ml",
       "size": "30ml",
       "size_ml": 30,
@@ -19993,6 +19965,34 @@
           "price": 11.49,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/jovan-ladies-white-musk-edc-20-oz-fragrances-035017008541.jpg?v=1763926047"
+        }
+      ]
+    },
+    {
+      "brand": "Body Luxuries",
+      "name": "Body Luxuries Fragrance My Wish EDP Women 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 5.99,
+      "price_per_100ml": 19.97,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/C01337_1.jpg?v=1793128382",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/body-luxuries-fragrance-my-wish-edp-women-30ml",
+      "source_price": 5.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/body-luxuries-fragrance-my-wish-edp-women-30ml",
+          "brand": "Body Luxuries",
+          "name": "Body Luxuries Fragrance My Wish EDP Women 30ml",
+          "size": "30ml",
+          "price": 5.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/C01337_1.jpg?v=1793128382"
         }
       ]
     },
@@ -22615,34 +22615,6 @@
       ]
     },
     {
-      "brand": "4711",
-      "name": "4711 Original Floral Collection Lily Of The Valley Eau De Cologne 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 22.99,
-      "price_per_100ml": 22.99,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/132599/F2D_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/132599/4711-original-floral-collection-lily-of-the-valley-eau-de-cologne-100ml",
-      "source_price": 22.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/132599/4711-original-floral-collection-lily-of-the-valley-eau-de-cologne-100ml",
-          "brand": "4711",
-          "name": "4711 Original Floral Collection Lily Of The Valley Eau De Cologne 100ml",
-          "size": "100ml",
-          "price": 22.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/132599/F2D_200.jpg"
-        }
-      ]
-    },
-    {
       "brand": "VV Love",
       "name": "VV Love Refreshing Sweet EDP 30ml",
       "size": "30ml",
@@ -23303,6 +23275,34 @@
           "price": 24.9,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0697/2702/7418/files/raw-nature-musk-rose-soft-amber-natural-perfume__63707.jpg?v=1758664556"
+        }
+      ]
+    },
+    {
+      "brand": "4711",
+      "name": "4711 Original Floral Collection Lily Of The Valley Eau De Cologne 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 24.99,
+      "price_per_100ml": 24.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/132599/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/132599/4711-original-floral-collection-lily-of-the-valley-eau-de-cologne-100ml",
+      "source_price": 24.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/132599/4711-original-floral-collection-lily-of-the-valley-eau-de-cologne-100ml",
+          "brand": "4711",
+          "name": "4711 Original Floral Collection Lily Of The Valley Eau De Cologne 100ml",
+          "size": "100ml",
+          "price": 24.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/132599/F2D_200.jpg"
         }
       ]
     },
@@ -29155,6 +29155,34 @@
           "price": 69.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/DavidoffCoolWaterWEDT200ml_8653429a-7c99-4b48-8fbe-991769cdb98d.png?v=1666820427"
+        }
+      ]
+    },
+    {
+      "brand": "Britney Spears",
+      "name": "Britney Spears Fantasy Intimate Edition Eau De Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 34.99,
+      "price_per_100ml": 34.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/76907/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/76907/britney-spears-fantasy-intimate-edition-eau-de-parfum-100ml",
+      "source_price": 34.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/76907/britney-spears-fantasy-intimate-edition-eau-de-parfum-100ml",
+          "brand": "Britney Spears",
+          "name": "Britney Spears Fantasy Intimate Edition Eau De Parfum 100ml",
+          "size": "100ml",
+          "price": 34.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/76907/F2D_200.jpg"
         }
       ]
     },
@@ -37311,13 +37339,24 @@
       "price": 34.99,
       "price_per_100ml": 46.65,
       "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/8018365260757versace_blue_jeans_875x875_fa469b31-c979-45da-b650-f3bc93433960.webp?v=1772742980",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/51844/F2D_200.jpg",
       "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/versace-blue-jeans-edt-75ml",
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/51844/versace-blue-jeans-man-eau-de-toilette-75ml",
       "source_price": 34.99,
       "source_count": 2,
       "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/51844/versace-blue-jeans-man-eau-de-toilette-75ml",
+          "brand": "Versace",
+          "name": "Versace Blue Jeans Man Eau De Toilette 75ml",
+          "size": "75ml",
+          "price": 34.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/51844/F2D_200.jpg"
+        },
         {
           "retailer_slug": "bargain-chemist",
           "source_name": "bargain-chemist-shopify-suggest",
@@ -37328,17 +37367,6 @@
           "price": 34.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/8018365260757versace_blue_jeans_875x875_fa469b31-c979-45da-b650-f3bc93433960.webp?v=1772742980"
-        },
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/51844/versace-blue-jeans-man-eau-de-toilette-75ml",
-          "brand": "Versace",
-          "name": "Versace Blue Jeans Man Eau De Toilette 75ml",
-          "size": "75ml",
-          "price": 39.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/51844/F2D_200.jpg"
         }
       ]
     },
@@ -40414,6 +40442,34 @@
           "price": 49.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2DF_800_12.jpg?v=1757288275"
+        }
+      ]
+    },
+    {
+      "brand": "Riiffs",
+      "name": "Ciao by Riiffs 100ml EDP for Women",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 49.99,
+      "price_per_100ml": 49.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/riiffs-ciao.png?v=1791941026",
+      "description": "Ciao by Riiffs 100ml Eau De Parfum Spray for Women Ciao Femme by Riiffs is a soft and addictive fragrance that blends sparkling citrus florals, creamy gourmand sweetness, and warm musky vanilla. Elegant yet playful, it delivers a beautifully feminine scent experience that feels uplifting, charming, and irresistibly comforting. Designer: Riiffs Year Introduced: 2021 Type: EDP Category: Women Fragrance Notes: Ciao Femme by Riiffs with a radiant blend of mandarin blossom, pink pepper, and petitgrain, creating a bright and slightly spicy introduction that instantly feels fresh and captivating. The heart blossoms with orange blossom, caramel, freesia, and peony, adding a delicate floral sweetness balanced by smooth gourmand warmth that feels elegant and modern. As the fragrance settles, fluffy marshmallow, creamy vanilla, and soft musk emerge, creating a warm, sweet, and long-lasting trail that leaves behind a comforting and unforgettable impression. Perfect for everyday wear, date nights, and cooler evenings, Ciao Femme by Riiffs is an excellent choice for women seeking a sweet floral gourmand fragrance with soft warmth, playful elegance, and versatile appeal. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/ciao-by-riiffs-100ml-edp-for-women",
+      "source_price": 49.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/ciao-by-riiffs-100ml-edp-for-women",
+          "brand": "Riiffs",
+          "name": "Ciao by Riiffs 100ml EDP for Women",
+          "size": "100ml",
+          "price": 49.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/riiffs-ciao.png?v=1791941026"
         }
       ]
     },
@@ -53624,34 +53680,6 @@
       ]
     },
     {
-      "brand": "Riiffs",
-      "name": "Ciao by Riiffs 100ml EDP for Women",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 64.99,
-      "price_per_100ml": 64.99,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/riiffs-ciao.png?v=1791941026",
-      "description": "Ciao by Riiffs 100ml Eau De Parfum Spray for Women Ciao Femme by Riiffs is a soft and addictive fragrance that blends sparkling citrus florals, creamy gourmand sweetness, and warm musky vanilla. Elegant yet playful, it delivers a beautifully feminine scent experience that feels uplifting, charming, and irresistibly comforting. Designer: Riiffs Year Introduced: 2021 Type: EDP Category: Women Fragrance Notes: Ciao Femme by Riiffs with a radiant blend of mandarin blossom, pink pepper, and petitgrain, creating a bright and slightly spicy introduction that instantly feels fresh and captivating. The heart blossoms with orange blossom, caramel, freesia, and peony, adding a delicate floral sweetness balanced by smooth gourmand warmth that feels elegant and modern. As the fragrance settles, fluffy marshmallow, creamy vanilla, and soft musk emerge, creating a warm, sweet, and long-lasting trail that leaves behind a comforting and unforgettable impression. Perfect for everyday wear, date nights, and cooler evenings, Ciao Femme by Riiffs is an excellent choice for women seeking a sweet floral gourmand fragrance with soft warmth, playful elegance, and versatile appeal. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
-      "source_name": "perfume-nz-shopify-suggest",
-      "source_url": "https://www.perfumenz.co.nz/products/ciao-by-riiffs-100ml-edp-for-women",
-      "source_price": 64.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "perfume-nz",
-          "source_name": "perfume-nz-shopify-suggest",
-          "source_url": "https://www.perfumenz.co.nz/products/ciao-by-riiffs-100ml-edp-for-women",
-          "brand": "Riiffs",
-          "name": "Ciao by Riiffs 100ml EDP for Women",
-          "size": "100ml",
-          "price": 64.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/riiffs-ciao.png?v=1791941026"
-        }
-      ]
-    },
-    {
       "brand": "Nevera",
       "name": "Hugo Boss Man Eau De Toilette 100ml",
       "size": "100ml",
@@ -53911,6 +53939,90 @@
           "price": 79.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/14124570411038.jpg?v=1716470094"
+        }
+      ]
+    },
+    {
+      "brand": "Ahmed Al Maghribi",
+      "name": "Black Fume by Ahmed Al Maghribi 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 64.99,
+      "price_per_100ml": 64.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-black-fume.png?v=1796345297",
+      "description": "Black Fume by Ahmed Al Maghribi 100ml Eau De Parfum Spray Black Fume by Ahmed Al Maghribi is a deep and captivating fragrance that blends juicy raspberry with rich woods, smoky tobacco, and powerful oud. Dark, sensual, and sophisticated, it delivers a bold scent profile that feels mysterious, luxurious, and unforgettable. Designer: Ahmed Al Maghribi Year Introduced: 2026 Type: EDP Category: Unisex Fragrance Notes: Black Fume opens with the vibrant sweetness of raspberry, creating a rich fruity contrast against the darker notes to come. The heart unfolds into deep woody notes and smooth orris, adding an elegant, powdery character with refined depth. As it settles, oud intertwines with resinous labdanum, smoky tobacco, and modern ambroxan, leaving a warm, intense, and long-lasting trail that commands attention. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/black-fume-by-ahmed-al-maghribi-100ml-extrait-de-parfum",
+      "source_price": 64.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/black-fume-by-ahmed-al-maghribi-100ml-extrait-de-parfum",
+          "brand": "Ahmed Al Maghribi",
+          "name": "Black Fume by Ahmed Al Maghribi 100ml EDP",
+          "size": "100ml",
+          "price": 64.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-black-fume.png?v=1796345297"
+        }
+      ]
+    },
+    {
+      "brand": "Ahmed Al Maghribi",
+      "name": "Bloom Spectrum by Ahmed Al Maghribi 100ml Extrait De Parfum",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 64.99,
+      "price_per_100ml": 64.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-bloom-spectrum.png?v=1796336869",
+      "description": "Bloom Spectrum by Ahmed Al Maghribi 100ml Extrait De Parfum Spray Bloom Spectrum by Ahmed Al Maghribi is a sophisticated, unisex fragrance that perfectly balances fresh vibrancy, rich florals, and warm, lingering depth. Elegant, uplifting, and effortlessly magnetic, it’s ideal for those who want a signature scent that’s refined and memorable. Designer: Ahmed Al Maghribi Year Introduced: 2026 Type: Extrait De Parfum Category: Unisex Fragrance Notes: A radiant citrus–aromatic lift melts into a luminous floral bouquet, then settles into a plush oud-amber-vanilla trail with earthy vetiver depth. Bloom Spectrum opens with sparkling bergamot wrapped in calming lavender and a green basil twist—clean, bright, and uplifting. As it warms, the heart blooms into a classic trio of rose, jasmine, and lily, creating a smooth floral glow that feels elegant and confident. In the dry-down, an oud accord anchors the fragrance with refined warmth, softened by amber and creamy vanilla, while vetiver adds a subtle, earthy contrast that keeps the sweetness polished and modern. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/bloom-spectrum-by-ahmed-al-maghribi-100ml-extrait-de-parfum",
+      "source_price": 64.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/bloom-spectrum-by-ahmed-al-maghribi-100ml-extrait-de-parfum",
+          "brand": "Ahmed Al Maghribi",
+          "name": "Bloom Spectrum by Ahmed Al Maghribi 100ml Extrait De Parfum",
+          "size": "100ml",
+          "price": 64.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-bloom-spectrum.png?v=1796336869"
+        }
+      ]
+    },
+    {
+      "brand": "Ahmed Al Maghribi",
+      "name": "Endless by Ahmed Al Maghribi 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 64.99,
+      "price_per_100ml": 64.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-endless.png?v=1796339380",
+      "description": "Endless by Ahmed Al Maghribi 100ml Eau De Parfum Spray Endless by Ahmed Al Maghribi is a refined and captivating fragrance that combines juicy fruits, elegant florals, and smooth woody notes. Fresh yet sophisticated, it delivers a beautifully balanced scent that feels uplifting, versatile, and effortlessly luxurious. Designer: Ahmed Al Maghribi Year Introduced: 2020 Type: EDP Category: Unisex Fragrance Notes: The fragrance opens with a refreshing burst of Peach and Apple Blossom, creating an inviting and uplifting atmosphere. These fruity accords set the stage for the journey ahead, drawing you into its alluring embrace. At the heart of Endless, delicate notes of Banana Flower and Rose intertwine, adding a touch of floral elegance to the composition. These middle notes enhance the fragrance with their subtle sweetness, captivating the senses and adding depth to the olfactory experience. As the scent evolves, it settles into a warm and sensual base of Musk, Patchouli, and Sandalwood. The rich and earthy aroma of Patchouli blends seamlessly with the creamy sweetness of Sandalwood, while Musk provides a lingering trail of sophistication and allure, leaving a lasting impression wherever you go. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/endless-by-ahmed-al-maghribi-100ml-edp",
+      "source_price": 64.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/endless-by-ahmed-al-maghribi-100ml-edp",
+          "brand": "Ahmed Al Maghribi",
+          "name": "Endless by Ahmed Al Maghribi 100ml EDP",
+          "size": "100ml",
+          "price": 64.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-endless.png?v=1796339380"
         }
       ]
     },
@@ -62728,6 +62840,34 @@
       ]
     },
     {
+      "brand": "Ahmed Al Maghribi",
+      "name": "Chill Spectrum by Ahmed Al Maghribi 100ml Extrait De Parfum",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 69.99,
+      "price_per_100ml": 69.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-chill-spectrum.png?v=1796338300",
+      "description": "Chill Spectrum by Ahmed Al Maghribi 100ml Extrait De Parfum Spray Chill Spectrum by Ahmed Al Maghribi is a fresh, modern fragrance that blends zesty citrus, aromatic greens, and smooth woody-musky depth. Crisp and uplifting, it delivers an effortlessly clean scent profile that feels refreshing, refined, and versatile for everyday wear. Designer: Ahmed Al Maghribi Year Introduced: 2026 Type: Extrait De Parfum Category: Unisex Fragrance Notes: Chill Spectrum opens with a sparkling trio of Calabrian bergamot, grapefruit, and mandarin — crisp, juicy, and instantly uplifting, like a cool breeze on warm skin. The heart softens into luminous jasmine sambac, wrapped in creamy coconut lactone that adds a smooth, comforting touch, while a green grass note brings freshness and an open-air, relaxed feel. As it dries down, the scent becomes sleek and modern: ambroxan provides clean radiance and longevity, cashmeran adds a soft, cashmere-like texture, and sandalwood oil grounds everything in velvety warmth. The result is a fresh yet cozy signature that feels calm, confident, and quietly magnetic from day into night. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/chill-spectrum-by-ahmed-al-maghribi-100ml-extrait-de-parfum",
+      "source_price": 69.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/chill-spectrum-by-ahmed-al-maghribi-100ml-extrait-de-parfum",
+          "brand": "Ahmed Al Maghribi",
+          "name": "Chill Spectrum by Ahmed Al Maghribi 100ml Extrait De Parfum",
+          "size": "100ml",
+          "price": 69.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-chill-spectrum.png?v=1796338300"
+        }
+      ]
+    },
+    {
       "brand": "Ralph Lauren",
       "name": "RALPH Polo Red Mens EDP 200ml",
       "size": "200ml",
@@ -67226,6 +67366,62 @@
           "price": 74.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/171143/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Ahmed Al Maghribi",
+      "name": "Kaaf Noir by Ahmed Al Maghribi 100ml Extrait De Parfum",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 74.99,
+      "price_per_100ml": 74.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-kaaf-noir.png?v=1796344428",
+      "description": "Kaaf Noir by Ahmed Al Maghribi 100ml Extrait De Parfum Spray Kaaf Noir by Ahmed Al Maghribi is a striking unisex citrus-aromatic fragrance that blends vibrant freshness with understated sophistication. It’s crafted for those who want a scent that feels clean, modern, and effortlessly magnetic. Designer: Ahmed Al Maghribi Year Introduced: 2026 Type: Extrait De Parfum Category: Unisex Fragrance Notes: Kaaf Noir opens with a vivid rush of blood orange and Sicilian lemon, lifted by the crisp bite of juniper berries and a spicy thread of cardamom. The heart moves into a modern, diffusive aura where Iso E Super wraps lavender, geranium, clary sage, and luminous hedione in clean sophistication. It dries down to a smooth trail of vetiver, cedarwood, and patchouli, refined by weightless ambroxan and white musk—versatile, polished, and quietly magnetic from day to night. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/kaaf-noir-by-ahmed-al-maghribi-100ml-extrait-de-parfum",
+      "source_price": 74.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/kaaf-noir-by-ahmed-al-maghribi-100ml-extrait-de-parfum",
+          "brand": "Ahmed Al Maghribi",
+          "name": "Kaaf Noir by Ahmed Al Maghribi 100ml Extrait De Parfum",
+          "size": "100ml",
+          "price": 74.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-kaaf-noir.png?v=1796344428"
+        }
+      ]
+    },
+    {
+      "brand": "Ahmed Al Maghribi",
+      "name": "Kaaf Pink by Ahmed Al Maghribi 100ml Extrait De Parfum",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 74.99,
+      "price_per_100ml": 74.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-kaaf-pink.png?v=1796340834",
+      "description": "Kaaf Pink by Ahmed Al Maghribi 100ml Extrait De Parfum Spray Kaaf Pink by Ahmed Al Maghribi is a modern, elegant unisex fragrance that blends bright freshness with floral mystery and warm, addictive sweetness. Sophisticated yet playful, it’s perfect for those who want a signature scent that stands out with both charm and character. Designer: Ahmed Al Maghribi Year Introduced: 2026 Type: Extrait De Parfum Category: Unisex Fragrance Notes: Kaaf Pink opens with an invigorating trio of bergamot, pink pepper, and plum — fresh, spicy, and subtly sweet, creating an immediate burst of energy and modern elegance. The heart reveals a refined blend of lily of the valley, violet, and patchouli, adding floral depth, soft sweetness, and a mysterious edge that makes the scent unforgettable. As it settles, smooth sandalwood and earthy vetiver melt into rich caramel, leaving a warm, sensual trail that lingers beautifully on the skin. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/kaaf-pink-by-ahmed-al-maghribi-100ml-extrait-de-parfum",
+      "source_price": 74.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/kaaf-pink-by-ahmed-al-maghribi-100ml-extrait-de-parfum",
+          "brand": "Ahmed Al Maghribi",
+          "name": "Kaaf Pink by Ahmed Al Maghribi 100ml Extrait De Parfum",
+          "size": "100ml",
+          "price": 74.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-kaaf-pink.png?v=1796340834"
         }
       ]
     },
@@ -74771,6 +74967,62 @@
           "price": 79.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/VLJSucre100ml.jpg?v=1793155461"
+        }
+      ]
+    },
+    {
+      "brand": "Ahmed Al Maghribi",
+      "name": "Ghaf by Ahmed Al Maghribi 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 79.99,
+      "price_per_100ml": 79.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-ghaf.png?v=1796342026",
+      "description": "Ghaf by Ahmed Al Maghribi 100ml Eau De Parfum Spray Ghaf is a sophisticated perfume that combines aromatic freshness with rich leather, expressive florals, and deep oud. Its layered composition gradually unfolds from a fresh opening into a warm and captivating oriental base. Ghaf is crafted for those who appreciate fragrances that command attention with understated confidence. Its rich, complex layers create a refined and enduring trail that makes it a distinctive choice for any occasion. Designer: Ahmed Al Maghribi Year Introduced: 2026 Type: EDP Category: Unisex Fragrance Notes: The fragrance opens with lavender and leather, creating a distinctive contrast between aromatic freshness and smooth, refined depth. This intriguing combination leads into the rich floral heart of the fragrance. At the heart, harmonious accords of rose and jasmine bring an elegant floral character, while oud adds richness and depth to the composition. The combination creates a sophisticated signature scent with a distinctive oriental character. The fragrance settles into a warm base of amber, musk, and woody accords. These notes create a rich and smooth finish that lingers beautifully on the skin. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/ghaf-by-ahmed-al-maghribi-100ml-edp",
+      "source_price": 79.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/ghaf-by-ahmed-al-maghribi-100ml-edp",
+          "brand": "Ahmed Al Maghribi",
+          "name": "Ghaf by Ahmed Al Maghribi 100ml EDP",
+          "size": "100ml",
+          "price": 79.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-ghaf.png?v=1796342026"
+        }
+      ]
+    },
+    {
+      "brand": "Ahmed Al Maghribi",
+      "name": "Prometheus by Ahmed Al Maghribi 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 79.99,
+      "price_per_100ml": 79.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-prometheus.png?v=1796341488",
+      "description": "Prometheus by Ahmed Al Maghribi 100ml Eau De Parfum Spray Prometheus by Ahmed Al Maghribi is a bold, modern fragrance that combines fresh vibrancy, spicy warmth, and deep, luxurious complexity. Intense, captivating, and confidently elegant, it’s perfect for those who want a signature scent that commands attention. Designer: Ahmed Al Maghribi Year Introduced: 2025 Type: EDP Category: Unisex Fragrance Notes: Prometheus ignites with bergamot and pink pepper, then settles into aromatic woods—cedar, patchouli, and lavender—finished by clean musk, guaiac, and vetiver. A crisp citrus lift meets the dry sparkle of juniper and a peppery flash, creating an opening that feels sharp, modern, and confident. As it warms, lavender brings a smooth aromatic calm while cedarwood and patchouli add earthy structure. In the dry-down, musk turns everything polished and refined, with guaiac wood’s smoky-woody nuance and vetiver’s clean, elegant depth—leaving a composed signature that feels effortlessly powerful. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/prometheus-by-ahmed-al-maghribi-100ml-edp",
+      "source_price": 79.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/prometheus-by-ahmed-al-maghribi-100ml-edp",
+          "brand": "Ahmed Al Maghribi",
+          "name": "Prometheus by Ahmed Al Maghribi 100ml EDP",
+          "size": "100ml",
+          "price": 79.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ahmed-prometheus.png?v=1796341488"
         }
       ]
     },
@@ -88572,6 +88824,62 @@
       ]
     },
     {
+      "brand": "Rasasi",
+      "name": "Hawas Dreams by Rasasi 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 97.99,
+      "price_per_100ml": 97.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/hawas-dreams.png?v=1796354465",
+      "description": "Hawas Dreams by Rasasi 100ml Eau De Parfum Spray Soft, enchanting, and irresistibly feminine—Rasasi Hawas Dreams is an Eau de Parfum that wraps you in a world of delicate florals, warm sensuality, and quiet luxury. Designed for the woman who moves through life with grace and intention, this fragrance is a dream you never want to wake from. Designer: Rasasi Year Introduced: 2026 Type: EDP Category: Unisex Fragrance Notes: The top notes open with a fresh and sparkling blend of bergamot and bright citrus, greeting your senses with an uplifting, luminous energy that feels like the first rays of morning light—clean, radiant, and full of promise. At the heart, a lush bouquet of rose, jasmine, and soft peony blooms beautifully. This romantic floral core is tender yet captivating, evoking the feeling of walking through a sunlit garden in full bloom—feminine, graceful, and deeply alluring. The base settles into a warm and sensual foundation of soft musk, sandalwood, and creamy vanilla. This lingering dry-down is smooth, comforting, and quietly seductive, leaving a trail that feels like a warm embrace long after you have gone. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/hawas-dreams-by-rasasi-100ml-edp",
+      "source_price": 97.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/hawas-dreams-by-rasasi-100ml-edp",
+          "brand": "Rasasi",
+          "name": "Hawas Dreams by Rasasi 100ml EDP",
+          "size": "100ml",
+          "price": 97.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/hawas-dreams.png?v=1796354465"
+        }
+      ]
+    },
+    {
+      "brand": "Rasasi",
+      "name": "Hawas Love by Rasasi 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 97.99,
+      "price_per_100ml": 97.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/hawas-love.png?v=1796354831",
+      "description": "Hawas Love by Rasasi 100ml Eau De Parfum Spray Romantic, captivating, and deeply alluring—Rasasi Hawas Love is an Eau de Parfum crafted for the woman who wears her heart boldly and her confidence even bolder. This is a scent that wraps you in warmth, desire, and pure femininity from the very first moment it touches your skin. Designer: Rasasi Year Introduced: 2026 Type: EDP Category: Unisex Fragrance Notes: The opening is a sparkling burst of bright citrus and sweet fruity accords, immediately drawing you in with an irresistible freshness that feels both playful and sophisticated—like the first flutter of excitement when love is in the air. The heart blooms into a lush, romantic bouquet of rose, jasmine, and soft florals. Tender yet bold, this floral core is the beating heart of Hawas Love—feminine, passionate, and utterly enchanting. It's the kind of scent that makes people lean in closer. The base settles into a rich, sensual warmth of amber, musk, and creamy woods. Deep and lingering, this dry-down feels like a warm embrace—comforting, seductive, and impossible to forget long after you've left the room. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/hawas-love-by-rasasi-100ml-edp",
+      "source_price": 97.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/hawas-love-by-rasasi-100ml-edp",
+          "brand": "Rasasi",
+          "name": "Hawas Love by Rasasi 100ml EDP",
+          "size": "100ml",
+          "price": 97.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/hawas-love.png?v=1796354831"
+        }
+      ]
+    },
+    {
       "brand": "Christian Dior",
       "name": "Christian Dior Jadore Precious Body Mist 100ml for Women",
       "size": "100ml",
@@ -90101,6 +90409,62 @@
           "price": 29.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/157774/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Burberry",
+      "name": "Burberry Brit For Him Eau de Toilette 30ml Spray",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 29.99,
+      "price_per_100ml": 99.97,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57415/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/57415/burberry-brit-for-him-eau-de-toilette-30ml-spray",
+      "source_price": 29.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/57415/burberry-brit-for-him-eau-de-toilette-30ml-spray",
+          "brand": "Burberry",
+          "name": "Burberry Brit For Him Eau de Toilette 30ml Spray",
+          "size": "30ml",
+          "price": 29.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57415/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Sabrina",
+      "name": "Sabrina Carpenter Cherry Baby Eau De Parfum 30ml 3 Piece Set",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 29.99,
+      "price_per_100ml": 99.97,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/157775/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/157775/sabrina-carpenter-cherry-baby-eau-de-parfum-30ml-3-piece-set",
+      "source_price": 29.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/157775/sabrina-carpenter-cherry-baby-eau-de-parfum-30ml-3-piece-set",
+          "brand": "Sabrina",
+          "name": "Sabrina Carpenter Cherry Baby Eau De Parfum 30ml 3 Piece Set",
+          "size": "30ml",
+          "price": 29.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/157775/F2D_200.jpg"
         }
       ]
     },
@@ -96064,6 +96428,34 @@
       ]
     },
     {
+      "brand": "Dumont",
+      "name": "Nitro Gold by Dumont 100ml Extrait De Parfum",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 109.99,
+      "price_per_100ml": 109.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/dumont-nitro-gold.png?v=1796352644",
+      "description": "Nitro Gold by Dumont 100ml Extrait De Parfum Spray Discover the bold charm of Dumont Nitro Gold, a unisex fragrance that brings a bright, modern, and unforgettable scent experience. Nitro Gold is designed for those who appreciate bold fragrances with sweetness, warmth, and a distinctive signature. Designer: Dumont Year Introduced: 2026 Type: Extrait De Parfum Category: Men Fragrance Notes: This Extrait de Parfum Spray opens with a lively mix of pink pepper, grapefruit, tangerine, apple, black pepper, and pineapple, creating an energetic first impression that feels fresh, spicy, and full of life. At the heart of Nitro Gold, cedarwood blends with salt, marine notes, cognac, and vetiver to create a smooth and refined character. This rich middle layer adds depth and balance, giving the fragrance a clean yet warm feel that stands out with confidence. The base settles into a lasting finish of amberwood, musk, sandalwood, vanilla, and toffee. These notes wrap the fragrance in a soft, warm, and slightly sweet trail that lingers beautifully on the skin. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/nitro-gold-by-dumont-100ml-extrait-de-parfum",
+      "source_price": 109.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/nitro-gold-by-dumont-100ml-extrait-de-parfum",
+          "brand": "Dumont",
+          "name": "Nitro Gold by Dumont 100ml Extrait De Parfum",
+          "size": "100ml",
+          "price": 109.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/dumont-nitro-gold.png?v=1796352644"
+        }
+      ]
+    },
+    {
       "brand": "Versace",
       "name": "Versace Yellow Diamond EDT Spray 90ml",
       "size": "90ml",
@@ -99282,6 +99674,34 @@
           "price": 89,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/products/Mont-Blanc-Explorer-Platinum-EDP-60ml-for-Men.jpg?v=1781826676"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Ajwad Pink To Pink Creamy Elixir by Lattafa 60ml EDP",
+      "size": "60ml",
+      "size_ml": 60,
+      "price": 69.99,
+      "price_per_100ml": 116.65,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-ajwad-pink-to-pink-creamy-elixir.png?v=1796353382",
+      "description": "Ajwad Pink To Pink Creamy Elixir by Lattafa 60ml Eau De Parfum Spray A deliciously indulgent eau de parfum that blends juicy berries, decadent white chocolate, and creamy vanilla into an irresistibly smooth gourmand fragrance. Playful yet luxurious, Ajwad Pink 2 Pink Creamy Elixir wraps the senses in a rich veil of fruity sweetness and velvety warmth. Designer: Lattafa Year Introduced: 2026 Type: EDP Category: Unisex Fragrance Notes: Ajwad Pink to Pink Creamy Elixir is a Fruity Gourmand feminine fragrance that opens with a mouthwatering burst of frozen raspberry, its icy tanginess deepened by dark blackcurrant and softened by a juicy ripeness of pear, vibrant, playful, and instantly addictive. At its heart, white chocolate melts in like a silky drizzle, wrapping the fruits in a warm, milky sweetness that feels as indulgent as it is effortless. In the base, vanilla bean adds a natural, sun-warmed richness, while musk and amberwood create a soft, creamy trail that lingers long after the first spritz. Fresh yet indulgent, icy yet warm, Pink to Pink Creamy Elixir is the sweet little treat you'll reach for every single day. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/ajwad-pink-to-pink-creamy-elixir-by-lattafa-60ml-edp",
+      "source_price": 69.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/ajwad-pink-to-pink-creamy-elixir-by-lattafa-60ml-edp",
+          "brand": "Lattafa",
+          "name": "Ajwad Pink To Pink Creamy Elixir by Lattafa 60ml EDP",
+          "size": "60ml",
+          "price": 69.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-ajwad-pink-to-pink-creamy-elixir.png?v=1796353382"
         }
       ]
     },
@@ -107518,6 +107938,34 @@
       ]
     },
     {
+      "brand": "Clean",
+      "name": "Apple Blossom by Clean 60ml EDP",
+      "size": "60ml",
+      "size_ml": 60,
+      "price": 79.99,
+      "price_per_100ml": 133.32,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/clean-apple-blossom.png?v=1796335034",
+      "description": "Apple Blossom by Clean 60ml Eau De Parfum Spray Immerse yourself in a fragrance that captures the essence of nature's succulent green apples and their enchanting spring blossoms, wafting through the fresh air. Introducing Clean Classic Apple Blossom, a delightful blend of fruity and floral notes from Clean. Designer: Clean Year Introduced: 2023 Type: EDP Category: Unisex Fragrance Notes: Inspired by nature’s mouthwatering green apples and their fragrant spring blossoms that kiss the crisp air, Clean Apple Blossom delivers freshness for any time of the year. Succulent notes of apple, pear and grapefruit give this fragrance its addictive and signature personality. While a light touch of florals dipped in a pool of sheer Amberwood and musk add a softness that lingers on the skin. Top: Apple, Pear, Grapefruit. Middle: Peony, Freesia, Watery Jasmine. Dry Down: Orcanox (Musk), Amberwood, Musk Water. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/apple-blossom-by-clean-60ml-edp",
+      "source_price": 79.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/apple-blossom-by-clean-60ml-edp",
+          "brand": "Clean",
+          "name": "Apple Blossom by Clean 60ml EDP",
+          "size": "60ml",
+          "price": 79.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/clean-apple-blossom.png?v=1796335034"
+        }
+      ]
+    },
+    {
       "brand": "Karl Lagerfeld",
       "name": "Karl Lagerfeld Karl Paris 21 Rue Saint-Guillaume EDP 60ml",
       "size": "60ml",
@@ -110623,6 +111071,45 @@
           "price": 139.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/10459168505886.jpg?v=1778343046"
+        }
+      ]
+    },
+    {
+      "brand": "Rasasi",
+      "name": "Hawas Private Luceo by Rasasi 100ml Extrait De Parfum",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 139.99,
+      "price_per_100ml": 139.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/rasasi-hawas-private-luceo.png?v=1796355350",
+      "description": "Hawas Private Luceo by Rasasi 100ml Extrait De Parfum Spray A bright and sophisticated eau de parfum that blends sparkling citrus, invigorating ginger, aromatic spices, and elegant florals with a rich woody base. Fresh yet refined, Hawas Private Luceo delivers a confident fragrance journey that balances vibrant freshness with warm, earthy depth. Designer: Rasasi Year Introduced: 2026 Type: Extrait De Parfum Category: Unisex Fragrance Notes: Hawas Private Luceo opens with a vibrant burst of sparkling bergamot and zesty lemon, energized by the warm, invigorating character of ginger. The result is a crisp and uplifting introduction with a sophisticated aromatic edge. The heart unfolds with elegant magnolia, complemented by the warm spice of cardamom and nutmeg. This creates a refined floral-spicy accord that adds richness and complexity to the composition. As the fragrance settles, earthy patchouli and vetiver blend with smooth cedarwood and glowing amber, creating a warm, sophisticated base with depth and lasting presence. Hawas Private Luceo is a radiant fragrance journey of sparkling citrus, aromatic spice, elegant florals, and warm woody amber. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/hawas-private-luceo-by-rasasi-100ml-extrait-de-parfum",
+      "source_price": 139.99,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/hawas-private-luceo-by-rasasi-100ml-extrait-de-parfum",
+          "brand": "Rasasi",
+          "name": "Hawas Private Luceo by Rasasi 100ml Extrait De Parfum",
+          "size": "100ml",
+          "price": 139.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/rasasi-hawas-private-luceo.png?v=1796355350"
+        },
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/hawas-private-dulce-by-rasasi-100ml-extrait-de-parfum",
+          "brand": "Rasasi",
+          "name": "Hawas Private Dulce by Rasasi 100ml Extrait De Parfum",
+          "size": "100ml",
+          "price": 139.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/rasasi-hawas-private-dulce.png?v=1795491844"
         }
       ]
     },
@@ -121213,6 +121700,34 @@
           "price": 159.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/3349668628711.jpg?v=1794774940"
+        }
+      ]
+    },
+    {
+      "brand": "Ralph",
+      "name": "Ralph Lauren Polo 67 Eau De Parfum 75ml",
+      "size": "75ml",
+      "size_ml": 75,
+      "price": 119.99,
+      "price_per_100ml": 159.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/156071/2DB_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/156071/ralph-lauren-polo-67-eau-de-parfum-75ml",
+      "source_price": 119.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/156071/ralph-lauren-polo-67-eau-de-parfum-75ml",
+          "brand": "Ralph",
+          "name": "Ralph Lauren Polo 67 Eau De Parfum 75ml",
+          "size": "75ml",
+          "price": 119.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/156071/2DB_200.jpg"
         }
       ]
     },
@@ -133072,7 +133587,7 @@
       "price": 181,
       "price_per_100ml": 181,
       "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20045402-0.png?v=1794952358",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20045402-0.png?v=1796333251",
       "description": "FROM POLO TO FRAGRANCE THE FRAGRANCE L.12.12 Bleu opens with the zesty freshness of frozen yuzu. A vibrant aromatic heart of lavender &amp; geranium follows before revealing long-lasting notes of cedarwood. This fougere woody citrus composition combines freshness, intensity and sophistication. A contemporary signature designed for every moment. THE PACK The bottle features the polo shirt’s iconic 'petit piqué' code and is dressed in deep blue with a tone-on-tone embroidered crocodile. Silver gunmetal details highlight the intensity and modernity of the fragrance. These same codes appear on the outer pack, with vertical white lines inspired by the piping on the polo shirt. THE NAME L.12.12: L for Lacoste, 1 for the 'petit piqué' fabric, 2 for the short-sleeved model, 12 for the final version of the polo shirt chosen by René Lacoste. Each perfume is named after the color that inspired it, shaping a fragrance with its own unique identity. THE AD CAMPAIGN The L.12.12 Bleu campaign is set in the refined atmosphere of a Parisian dressing room. The iconic blue polo shirt becomes the symbol of modern elegance and the dynamism of the fragrance. The bright play of light enhances the deep blue of the bottle, visually conveying the sophistication and energy of L.12.12 Bleu. THE COLLECTION From polo to fragrance, L.12.12 Bleu joins the Lacoste wardrobe of scents where each fragrance reflects the spirit of the iconic polo shirt: elegant fragrance creations to suit every style. Alongside Blanc, Silver Grey and Noir, it introduces a new nuance and olfactory dimension to this emblematic collection.",
       "source_name": "life-pharmacy-shopify-suggest",
       "source_url": "https://www.lifepharmacy.co.nz/products/lacoste-l-12-12-bleu-edp-100ml",
@@ -133088,7 +133603,7 @@
           "size": "100ml",
           "price": 181,
           "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20045402-0.png?v=1794952358"
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20045402-0.png?v=1796333251"
         }
       ]
     },
@@ -183456,7 +183971,7 @@
       "price_per_100ml": 299.98,
       "currency": "NZD",
       "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/142329/F2D_200.jpg",
-      "description": "Burberry Goddess Parfum 50ml for Women Burberry Goddess Parfum 50ml for Women is a rich aromatic gourmand leather Parfum with lavender, raspberry, vanilla and leather. It gives the Goddess fragrance line a deeper, smoother and more textured finish while keeping warm vanilla at the centre. This 50ml Parfum is ideal for women who enjoy richer vanilla fragrances with aromatic lavender, fruity raspberry and a smooth leather dry-down. It suits evenings, cooler weather, autumn, winter, gifting and customers who want the strongest Goddess profile in a practical 50ml size. Buy Burberry perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Lavender and raspberry. Heart Note: Vanilla. Base Note: Leather. Scent Profile Burberry Goddess Parfum opens with lavender and raspberry for an aromatic, fruity and slightly brighter introduction. Vanilla adds warm gourmand smoothness, while leather gives the dry-down a richer, more textured and more powerful finish. Who Is It For? This Burberry women’s fragrance is ideal for customers who enjoy vanilla perfumes with more depth, texture and confidence. It is a strong choice for women who like lavender, raspberry, smooth leather and richer designer Parfum styles. When to Wear Daytime: Cooler daytime wear, polished weekends and richer fragrance styling. Evening: Dinners, date nights, celebrations, events and confident evening wear. Season: Best suited to autumn, winter and cooler New Zealand evenings. Occasion: A premium gifting choice for customers who enjoy richer vanilla and leather perfumes. Longevity & Sillage As a Parfum, Burberry Goddess Parfum is designed to feel richer, smoother and more concentrated than lighter formats. Longevity and projection can vary depending on skin chemistry, application, weather and storage conditions. More Burberry Goddess Fragrances to Explore Burberry Goddess Parfum 100ml — the same Goddess Parfum profile in the larger 100ml size. Burberry Goddess EDP 50ml — the original Goddess Eau de Parfum with lavender, cacao, ginger and vanilla. Burberry Goddess EDP Intense 50ml — a rich vanilla and patchouli interpretation. Burberry Goddess EDP 50ml 2pc Gift Set — a gift-ready Goddess option with fragrance and body lotion. Similar Designer Fragrances Billie Eilish EDP 100ml — a warm amber vanilla celebrity fragrance with sweet gourmand appeal. Carolina Herrera Good Girl Very Elixir EDP 80ml — a deeper sweet floral designer fragrance with cherry, almond, rose, vanilla and cocoa warmth. Coach Gold Parfum 90ml — a warm amber vanilla designer fragrance with fruit, vanilla, almond blossom and amber. Premium & Niche Alternatives Roja Parfums Amber Aoud Parfum 100ml — a luxury amber fragrance for customers wanting richer warmth and depth. Bond No. 9 Tribeca EDP 100ml — a premium amber vanilla gourmand with cacao, hazelnut, caramel, jasmine, cedar and ambroxan. Creed Centaurus EDP 50ml — a premium amber spicy fragrance with cardamom, cinnamon, sandalwood, jasmine, benzoin and bourbon vanilla. Explore More Fragrances Browse more Burberry perfumes , women’s perfumes , perfume gift sets and perfumes and fragrances from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Burberry Fragrance: Goddess Parfum Size: 50ml Concentration: Parfum Gender: Women Fragrance Family: Aromatic Gourmand Leather Format: Spray Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Burberry Goddess Parfum 50ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
+      "description": "Burberry Goddess is a story of self-discovery found through confidence, strength and kindness. In this new chapter, Emma Mackey now radiates the power within, creating an intense magnetism that captivates those around her. Inspired by the shades of a radiant sunset, Burberry Goddess Parfum is housed in a refillable bronzed square bottle. Its elegant light brown packaging with a gold label is inspired by Burberry’s signature gabardine fabric. The refill to this Burberry perfume is sold separately. At the top of the fragrance, a vibrant raspberry accord complements the radiant lavender essence from Burberry Goddess Eau de Parfum. The signature trio of vanilla extracts unveils its richness at the heart, while a suede leather accord brings more warmth, texture and sensuality to the gourmand vanilla base of this powerful scent.",
       "source_name": "chemist-warehouse-search-suggest",
       "source_url": "https://www.chemistwarehouse.co.nz/buy/142329/burberry-goddess-eau-de-parfum-50ml",
       "source_price": 149.99,
@@ -228581,7 +229096,7 @@
       "price": 55,
       "price_per_100ml": 550,
       "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/DSCN23442.jpg?v=1785974530",
+      "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/DSCN2381.jpg?v=1785974530",
       "description": "A scent inspired by the magic of the night sky. Aurora Skies opens with luminous jasmine and saffron, softened by warm cedarwood and ambergris, with a delicate touch of cotton candy adding an unexpected sweetness. Dreamy, captivating and a little otherworldly, this is a fragrance made for getting lost in the moment. Lovingly hand-poured in small batches in Aotearoa, our Eau de Parfum comes in 10ml 30ml and 100ml .",
       "source_name": "miller-road-shopify-suggest",
       "source_url": "https://millerroad.co.nz/products/aurora-skies-perfume",
@@ -228597,7 +229112,7 @@
           "size": "10ml",
           "price": 55,
           "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/DSCN23442.jpg?v=1785974530"
+          "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/DSCN2381.jpg?v=1785974530"
         },
         {
           "retailer_slug": "miller-road",
@@ -228998,7 +229513,7 @@
       "price": 55,
       "price_per_100ml": 550,
       "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/10_copy.png?v=1794348867",
+      "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/Xmas_website_photos.png?v=1794347428",
       "description": "A scent inspired by the magic of the night sky. Aurora Skies opens with luminous jasmine and saffron, softened by warm cedarwood and ambergris, with a delicate touch of cotton candy adding an unexpected sweetness. Dreamy, captivating and a little otherworldly, this is a fragrance made for getting lost in the moment. Compact & Convenient. Easy-to-use roller format that fits seamlessly into bags and pockets. Our Organic Coconut oil-based formula offers a long-lasting, moisturising, alcohol free fragrance. Buy any 3 x 10ml perfumes and save 20% plus receive a FREE cosmetic bag - perfect for carrying your scents on the go! This gift will be automatically applied to your cart . The cosmetic bag is exclusive to this offer and cannot be purchased separately.",
       "source_name": "miller-road-shopify-suggest",
       "source_url": "https://millerroad.co.nz/products/aurora-skies-perfume-oil-roller-ball",
@@ -229014,7 +229529,7 @@
           "size": "10ml",
           "price": 55,
           "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/10_copy.png?v=1794348867"
+          "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/Xmas_website_photos.png?v=1794347428"
         }
       ]
     },
@@ -229026,7 +229541,7 @@
       "price": 55,
       "price_per_100ml": 550,
       "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/ROLLER_BALL_Box.png?v=1789079454",
+      "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/4_4b827e9c-d80c-4c2a-b9eb-27eeb7889e89.png?v=1796336486",
       "description": "Get swept up in an uplifting bouquet of freshly cut bamboo, blooming white lily, and tropical jasmine. A touch of musk, and the scent of fir trees brings a hint of nostalgia to this modern fragrance. Compact & Convenient. Easy-to-use roller format that fits seamlessly into bags and pockets. Our Organic Coconut oil-based formula offers a long-lasting, moisturising, alcohol free fragrance. Buy any 3 x 10ml perfumes and save 20% plus receive a FREE cosmetic bag - perfect for carrying your scents on the go! This gift will be automatically applied to your cart . The cosmetic bag is exclusive to this offer and cannot be purchased separately.",
       "source_name": "miller-road-shopify-suggest",
       "source_url": "https://millerroad.co.nz/products/bamboo-white-lily-perfume-oil-roller-ball",
@@ -229042,7 +229557,7 @@
           "size": "10ml",
           "price": 55,
           "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/ROLLER_BALL_Box.png?v=1789079454"
+          "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/4_4b827e9c-d80c-4c2a-b9eb-27eeb7889e89.png?v=1796336486"
         }
       ]
     },
@@ -229054,7 +229569,7 @@
       "price": 55,
       "price_per_100ml": 550,
       "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/9_copy.png?v=1794348922",
+      "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/ROLLERBALL_e8543e2c-23b5-4ef3-80dd-8666032615c5.png?v=1787011823",
       "description": "Crashing waves, white sand beaches stretching on forever, and the warmth of the sun on your skin. Beach captures the feeling of a perfect summer’s day, with fresh ocean air, sea salt and crisp fruits that transport you straight to the coast. Compact & Convenient. Easy-to-use roller format that fits seamlessly into bags and pockets. Our Organic Coconut oil-based formula offers a long-lasting, moisturising, alcohol free fragrance. Buy any 3 x 10ml perfumes and save 20% plus receive a FREE cosmetic bag - perfect for carrying your scents on the go! This gift will be automatically applied to your cart . The cosmetic bag is exclusive to this offer and cannot be purchased separately.",
       "source_name": "miller-road-shopify-suggest",
       "source_url": "https://millerroad.co.nz/products/beach-perfume-oil-roller-ball",
@@ -229070,7 +229585,7 @@
           "size": "10ml",
           "price": 55,
           "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/9_copy.png?v=1794348922"
+          "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/ROLLERBALL_e8543e2c-23b5-4ef3-80dd-8666032615c5.png?v=1787011823"
         },
         {
           "retailer_slug": "miller-road",
@@ -229081,7 +229596,7 @@
           "size": "10ml",
           "price": 55,
           "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/ROLLER_BAL_Box.png?v=1789081272"
+          "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/Peach_10_core_-_004_2.jpg?v=1796334853"
         }
       ]
     },
@@ -229177,7 +229692,7 @@
       "price": 55,
       "price_per_100ml": 550,
       "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/1_c45cfc98-3f2e-495d-9568-2d341f4d3b0b.png?v=1789959226",
+      "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/DSCF1768_2.jpg?v=1791845878",
       "description": "Find yourself in a crowded speakeasy in the West Village, where cedarwood-panelled walls set the scene for an intoxicating blend of warm woods, bright citrus and soft violet. New York is bold, mysterious and effortlessly cool, with layers of sandalwood, cedarwood, cardamom and moss softened by jasmine, violet and orris. Compact & Convenient. Easy-to-use roller format that fits seamlessly into bags and pockets. Our Organic Coconut oil-based formula offers a long-lasting, moisturising, alcohol free fragrance. Buy any 3 x 10ml perfumes and save 20% plus receive a FREE cosmetic bag - perfect for carrying your scents on the go! This gift will be automatically applied to your cart . The cosmetic bag is exclusive to this offer and cannot be purchased separately.",
       "source_name": "miller-road-shopify-suggest",
       "source_url": "https://millerroad.co.nz/products/new-york-perfume-oil-roller-ball",
@@ -229193,7 +229708,7 @@
           "size": "10ml",
           "price": 55,
           "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/1_c45cfc98-3f2e-495d-9568-2d341f4d3b0b.png?v=1789959226"
+          "image_url": "https://cdn.shopify.com/s/files/1/0308/7745/0299/files/DSCF1768_2.jpg?v=1791845878"
         }
       ]
     },
@@ -241251,10 +241766,5 @@
       ]
     }
   ],
-  "errors": [
-    {
-      "retailer_slug": "chemist-warehouse-nz",
-      "error": "chemist-warehouse-nz returned no usable product responses. Last error: HTTP 403 from www.chemistwarehouse.co.nz"
-    }
-  ]
+  "errors": []
 }
