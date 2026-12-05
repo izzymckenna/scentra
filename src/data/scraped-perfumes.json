@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T03:57:39.514Z",
-  "count": 5245,
+  "generated_at": "2026-12-05T11:33:00.266Z",
+  "count": 5262,
   "cheapest": {
     "brand": "VV Love",
     "name": "VV Love Hello Mist Body Mist 250ml",
@@ -189,34 +189,6 @@
           "price": 13.49,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/5-67.jpg?v=1748562595"
-        }
-      ]
-    },
-    {
-      "brand": "VV Love",
-      "name": "VV Love Fragrance Mist Innocent Dream 250ml",
-      "size": "250ml",
-      "size_ml": 250,
-      "price": 5.39,
-      "price_per_100ml": 2.16,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwcc37ea76/images/hi-res/FE/6C/R2917383_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-innocent-dream-250ml/R2917383.html",
-      "source_price": 5.39,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-innocent-dream-250ml/R2917383.html",
-          "brand": "VV Love",
-          "name": "VV Love Fragrance Mist Innocent Dream 250ml",
-          "size": "250ml",
-          "price": 5.39,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwcc37ea76/images/hi-res/FE/6C/R2917383_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -640,29 +612,29 @@
     },
     {
       "brand": "VV Love",
-      "name": "VV Love Body Mist Plum & Orchid 150ml",
-      "size": "150ml",
-      "size_ml": 150,
-      "price": 5.39,
-      "price_per_100ml": 3.59,
+      "name": "VV Love Fragrance Mist Innocent Dream 250ml",
+      "size": "250ml",
+      "size_ml": 250,
+      "price": 8.99,
+      "price_per_100ml": 3.6,
       "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw3930504b/images/hi-res/69/68/R2935371_40.jpg?sw=292&sh=292",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwcc37ea76/images/hi-res/FE/6C/R2917383_30.jpg?sw=292&sh=292",
       "description": null,
       "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-plum-orchid-150ml/R2935371.html",
-      "source_price": 5.39,
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-innocent-dream-250ml/R2917383.html",
+      "source_price": 8.99,
       "source_count": 1,
       "sources": [
         {
           "retailer_slug": "the-warehouse",
           "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-plum-orchid-150ml/R2935371.html",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-innocent-dream-250ml/R2917383.html",
           "brand": "VV Love",
-          "name": "VV Love Body Mist Plum & Orchid 150ml",
-          "size": "150ml",
-          "price": 5.39,
+          "name": "VV Love Fragrance Mist Innocent Dream 250ml",
+          "size": "250ml",
+          "price": 8.99,
           "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw3930504b/images/hi-res/69/68/R2935371_40.jpg?sw=292&sh=292"
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwcc37ea76/images/hi-res/FE/6C/R2917383_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -3500,6 +3472,34 @@
       ]
     },
     {
+      "brand": "VV Love",
+      "name": "VV Love Body Mist Plum & Orchid 150ml",
+      "size": "150ml",
+      "size_ml": 150,
+      "price": 8.99,
+      "price_per_100ml": 5.99,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw3930504b/images/hi-res/69/68/R2935371_40.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-plum-orchid-150ml/R2935371.html",
+      "source_price": 8.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-plum-orchid-150ml/R2935371.html",
+          "brand": "VV Love",
+          "name": "VV Love Body Mist Plum & Orchid 150ml",
+          "size": "150ml",
+          "price": 8.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw3930504b/images/hi-res/69/68/R2935371_40.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
       "brand": "Revlon",
       "name": "CHARLIE Body Spray Black 75ml",
       "size": "75ml",
@@ -4463,45 +4463,6 @@
       ]
     },
     {
-      "brand": "VV Love",
-      "name": "VV Love Summer Island Fragrance Mist Set 4 Pack",
-      "size": null,
-      "size_ml": null,
-      "price": 7.19,
-      "price_per_100ml": null,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw5c10d543/images/hi-res/0B/BB/R3030297_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-summer-island-fragrance-mist-set-4-pack/R3030297.html",
-      "source_price": 7.19,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-summer-island-fragrance-mist-set-4-pack/R3030297.html",
-          "brand": "VV Love",
-          "name": "VV Love Summer Island Fragrance Mist Set 4 Pack",
-          "size": null,
-          "price": 7.19,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw5c10d543/images/hi-res/0B/BB/R3030297_30.jpg?sw=292&sh=292"
-        },
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-summer-island-fragrance-mist-set-6-pack/R3030288.html",
-          "brand": "VV Love",
-          "name": "VV Love Summer Island Fragrance Mist Set 6 Pack",
-          "size": null,
-          "price": 10.19,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw178c8061/images/hi-res/4B/6C/R3030288_30.jpg?sw=292&sh=292"
-        }
-      ]
-    },
-    {
       "brand": "Ariana Grande",
       "name": "Ariana Grande Cloud Body Mist 236ml",
       "size": "236ml",
@@ -4809,7 +4770,7 @@
       "price_per_100ml": 7.2,
       "currency": "NZD",
       "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/100573/F2D_200.jpg",
-      "description": null,
+      "description": "Ariana Grande Sweet Like Candy Body Mist is an irresistible floral fragrance featuring delicious gourmand notes of marshmallow and vanilla. A sweet, powdery, fun fragrance for the young at heart. Middle Notes: Honeysuckle, Plumeria, Jasmine. Base Notes: Cashmere Accord, Vanilla, Marshmallow.",
       "source_name": "chemist-warehouse-search-suggest",
       "source_url": "https://www.chemistwarehouse.co.nz/buy/100573/ariana-grande-sweet-like-candy-body-mist-236ml",
       "source_price": 16.99,
@@ -8897,6 +8858,45 @@
           "price": 10,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/73370/2DF_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Summer Island Fragrance Mist Set 4 Pack",
+      "size": null,
+      "size_ml": null,
+      "price": 10.19,
+      "price_per_100ml": null,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw178c8061/images/hi-res/4B/6C/R3030288_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-summer-island-fragrance-mist-set-6-pack/R3030288.html",
+      "source_price": 10.19,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-summer-island-fragrance-mist-set-6-pack/R3030288.html",
+          "brand": "VV Love",
+          "name": "VV Love Summer Island Fragrance Mist Set 6 Pack",
+          "size": null,
+          "price": 10.19,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw178c8061/images/hi-res/4B/6C/R3030288_30.jpg?sw=292&sh=292"
+        },
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-summer-island-fragrance-mist-set-4-pack/R3030297.html",
+          "brand": "VV Love",
+          "name": "VV Love Summer Island Fragrance Mist Set 4 Pack",
+          "size": null,
+          "price": 11.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw5c10d543/images/hi-res/0B/BB/R3030297_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -43437,34 +43437,6 @@
     },
     {
       "brand": "Calvin Klein",
-      "name": "Calvin Klein CK Free EDT 100ml for Men",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 54.99,
-      "price_per_100ml": 54.99,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/ck_free_grande_a6943d4d-0366-4554-b3ce-ce2bb164b03d.jpg?v=1606948948",
-      "description": "CK Free is a modern, masculine fragrance for men, which arrived on the market in August 2009. Fragrance Notes: The woody aromatic scent has top notes of Thailand star anise, jackfruit, absinthe and juniper berry; a heart of suede, tobacco leaves, coffee absolute and South African buchu, and a drydown of patchouli absolute, oakwood, Texan cedarwood and Costa Rican ironwood.",
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/calvin-klein-ck-free-edt-100ml-for-men",
-      "source_price": 54.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/calvin-klein-ck-free-edt-100ml-for-men",
-          "brand": "Calvin Klein",
-          "name": "Calvin Klein CK Free EDT 100ml for Men",
-          "size": "100ml",
-          "price": 54.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/ck_free_grande_a6943d4d-0366-4554-b3ce-ce2bb164b03d.jpg?v=1606948948"
-        }
-      ]
-    },
-    {
-      "brand": "Calvin Klein",
       "name": "CK Everyone EDT 100ml",
       "size": "100ml",
       "size_ml": 100,
@@ -46584,6 +46556,34 @@
     },
     {
       "brand": "Calvin Klein",
+      "name": "Calvin Klein CK Free EDT 100ml for Men",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 59.99,
+      "price_per_100ml": 59.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/ck_free_grande_a6943d4d-0366-4554-b3ce-ce2bb164b03d.jpg?v=1606948948",
+      "description": "CK Free is a modern, masculine fragrance for men, which arrived on the market in August 2009. Fragrance Notes: The woody aromatic scent has top notes of Thailand star anise, jackfruit, absinthe and juniper berry; a heart of suede, tobacco leaves, coffee absolute and South African buchu, and a drydown of patchouli absolute, oakwood, Texan cedarwood and Costa Rican ironwood.",
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/calvin-klein-ck-free-edt-100ml-for-men",
+      "source_price": 59.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/calvin-klein-ck-free-edt-100ml-for-men",
+          "brand": "Calvin Klein",
+          "name": "Calvin Klein CK Free EDT 100ml for Men",
+          "size": "100ml",
+          "price": 59.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/ck_free_grande_a6943d4d-0366-4554-b3ce-ce2bb164b03d.jpg?v=1606948948"
+        }
+      ]
+    },
+    {
+      "brand": "Calvin Klein",
       "name": "CK Truth for Women EDP 100ml",
       "size": "100ml",
       "size_ml": 100,
@@ -49319,6 +49319,34 @@
           "price": 59.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/CKEternityMomentEDPSpray100ml.png?v=1676905711"
+        }
+      ]
+    },
+    {
+      "brand": "Others",
+      "name": "Pride by Rue Broca 100ml EDP for Men",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 59.99,
+      "price_per_100ml": 59.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/afnan-rue-broca-pride-men.png?v=1796428246",
+      "description": "Pride by Rue Broca 100ml Eau De Parfum Spray for Men A strong, fresh and sporty fragrance designed to embody masculine strength and vigour. It is made for a modern man who is passionate, courageous, and born to rule. Designer: Rue Broca Year Introduced: 2015 Type: EDP Category: Men Fragrance Notes: Pride Pour Homme by Rue Broca is a confident and modern masculine fragrance with a perfect balance of freshness and woody depth. It opens with crisp apple blended with aromatic lavender and geranium for a clean, uplifting start. The heart introduces smooth sandalwood, earthy patchouli, and warm dry amber, adding strength and sophistication. The base settles into a rich, long-lasting trail of cedarwood, musk, and oakmoss, delivering a timeless and elegant finish. Ideal for daily wear and all occasions. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/pride-by-rue-broca-100ml-edp-for-men",
+      "source_price": 59.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/pride-by-rue-broca-100ml-edp-for-men",
+          "brand": "Others",
+          "name": "Pride by Rue Broca 100ml EDP for Men",
+          "size": "100ml",
+          "price": 59.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/afnan-rue-broca-pride-men.png?v=1796428246"
         }
       ]
     },
@@ -54028,6 +54056,62 @@
     },
     {
       "brand": "Lattafa",
+      "name": "Eclat De Lune by Alhambra 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 64.99,
+      "price_per_100ml": 64.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/alhambra-eclat-de-lune.png?v=1796428670",
+      "description": "Eclat De Lune by Alhambra 100ml Eau De Parfum Spray for Women Éclat De Lune by Maison Alhambra is a luxurious and radiant fragrance that captures the luminous beauty of moonlight. This enchanting scent blends sparkling freshness, floral elegance, and rich, sensual undertones, creating an unforgettable olfactory experience. Designer: Alhambra Year Introduced: 2025 Type: EDP Category: Women Fragrance Notes: The fragrance opens with a vibrant burst of bergamot, juicy blackcurrant, and the delicate sweetness of orange blossom, evoking a sense of refined freshness. At its heart, an elegant bouquet of jasmine, pot marigold, and tuberose unfolds, adding depth and floral sophistication to the composition. The base is a sumptuous blend of warm cedarwood, earthy patchouli, and creamy vanilla, enriched by soft white musk and the sweet indulgence of praline. Together, these notes create a long-lasting, velvety trail of elegance and allure. Éclat De Lune is perfect for those who seek a fragrance that shines as brightly as their presence, ideal for both day and evening wear. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/eclat-de-lune-by-alhambra-100ml-edp",
+      "source_price": 64.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/eclat-de-lune-by-alhambra-100ml-edp",
+          "brand": "Lattafa",
+          "name": "Eclat De Lune by Alhambra 100ml EDP",
+          "size": "100ml",
+          "price": 64.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/alhambra-eclat-de-lune.png?v=1796428670"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Infini Intoxicating Cherry by Alhambra 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 64.99,
+      "price_per_100ml": 64.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/alhambra-infini-intoxicating-cherry.png?v=1796431182",
+      "description": "Infini Intoxicating Cherry by Alhambra 100ml Eau De Parfum Spray Infini Intoxicating Cherry by Maison Alhambra is a rich and provocative scent crafted for those who love bold, spicy warmth with a luxurious edge. This eau de parfum blends fiery spices with deep, woody accords, creating a fragrance that is both captivating and sophisticated. Designer: Alhambra Year Introduced: 2025 Type: EDP Category: Unisex Fragrance Notes: Infini Intoxicating Cherry by Maison Alhambra is an eau de parfum that combines juicy fruits, warm spices, and deep oriental richness into a long-lasting, sophisticated composition. The fragrance opens with cherry, pink pepper, and black pepper, creating a vibrant and spicy-fruity introduction. Its heart reveals cognac and jasmine, adding aromatic depth and floral sophistication. The base of tobacco, vanilla, and amber provides warmth and sensuality, leaving a rich and enduring trail. Infini Intoxicating Cherry Eau de Parfum is a distinctive fragrance that balances fruity brightness, spicy warmth, and oriental depth for a captivating signature. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/infini-intoxicating-cherry-by-alhambra-100ml-edp",
+      "source_price": 64.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/infini-intoxicating-cherry-by-alhambra-100ml-edp",
+          "brand": "Lattafa",
+          "name": "Infini Intoxicating Cherry by Alhambra 100ml EDP",
+          "size": "100ml",
+          "price": 64.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/alhambra-infini-intoxicating-cherry.png?v=1796431182"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
       "name": "Lattafa Pride Nebras EDP 100ml",
       "size": "100ml",
       "size_ml": 100,
@@ -57662,6 +57746,34 @@
           "price": 67.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/zimaya-rose-of-dreams.png?v=1794531005"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Kismet Lunar Magic by Alhambra 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 67.99,
+      "price_per_100ml": 67.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/alhambra-kismet-lunar-magic.png?v=1796439107",
+      "description": "Kismet Lunar Magic by Alhambra 100ml Eau De Parfum Spray Experience the enchanting warmth of Maison Alhambra Kismet Lunar Magic, a luxurious fragrance that blends rich cognac, aromatic cinnamon and sophisticated woods with creamy vanilla and delicious praline. Warm, sensual and beautifully captivating, Kismet Lunar Magic delivers an irresistible combination of boozy richness, sweet spices and smooth gourmand notes. Perfect for those who appreciate deep, comforting fragrances with an elegant and mysterious character. Designer: Alhambra Year Introduced: 2026 Type: EDP Category: Unisex Fragrance Notes: Kismet Lunar Magic opens with a deep woody accord infused with rich cognac, creating a warm and intoxicating introduction. The heart develops into a spicy-sweet blend of cinnamon and tonka, layered with oak for added depth and character. As it settles, creamy sandalwood, vanilla, and praline create a smooth, gourmand finish that lingers with warmth and elegance. Kismet Lunar Magic is a seductive fragrance journey of boozy warmth, sweet spice, and creamy woods. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/kismet-lunar-magic-by-alhambra-100ml-edp",
+      "source_price": 67.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/kismet-lunar-magic-by-alhambra-100ml-edp",
+          "brand": "Lattafa",
+          "name": "Kismet Lunar Magic by Alhambra 100ml EDP",
+          "size": "100ml",
+          "price": 67.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/alhambra-kismet-lunar-magic.png?v=1796439107"
         }
       ]
     },
@@ -67426,6 +67538,62 @@
       ]
     },
     {
+      "brand": "Ard Al Zaafaran",
+      "name": "Shams Al Emarat Khususi by Ard Al Zaafaran 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 74.99,
+      "price_per_100ml": 74.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ard-al-zaafaran-shams-al-emarat-khususi.png?v=1796427731",
+      "description": "Shams Al Emarat Khususi by Ard Al Zaafaran 100ml Eau De Parfum Spray Shams Al Emarat Khususi is a fragrance that evolves beautifully throughout the day, blending vibrant freshness with opulent depth. It is a scent that speaks of quiet confidence, elegance, and luxury, perfect for those who appreciate an intricate balance of modern freshness and classic, rich oriental accords. Designer: Ard Al Zaafaran Year Introduced: 2004 Type: EDP Category: Unisex Fragrance Notes: Shams Al Emarat Khususi is a luxurious, multifaceted fragrance that opens with a burst of citrus—saffron, bergamot, mandarin, and lemon—brightened by a touch of freesia and melon. The heart unveils a blend of patchouli, cashmeran, and delicate florals like violet, jasmine, and lily of the valley, with a hint of orris adding depth. The base is a warm, creamy mix of amber, sandalwood, and cedarwood, rounded off by rich leather, soft musk, and a touch of rose. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/shams-al-emarat-khususi-by-ard-al-zaafaran-100ml-edp",
+      "source_price": 74.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/shams-al-emarat-khususi-by-ard-al-zaafaran-100ml-edp",
+          "brand": "Ard Al Zaafaran",
+          "name": "Shams Al Emarat Khususi by Ard Al Zaafaran 100ml EDP",
+          "size": "100ml",
+          "price": 74.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ard-al-zaafaran-shams-al-emarat-khususi.png?v=1796427731"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Ameerat Al Arab Sugar Crown by Asdaaf 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 74.99,
+      "price_per_100ml": 74.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/asdaaf-ameerat-al-arab-sugar-crown.png?v=1796438087",
+      "description": "Ameerat Al Arab Sugar Crown by Asdaaf 100ml Eau De Parfum Spray Ameerat Al Arab Sugar Crown by Asdaaf is a Floral Fruity Gourmand fragrance for women. A sweet and playful fragrance that blends candied fruits with airy florals and a rich creamy base. Sweet yet sophisticated, this scent feels like a luxurious dessert with a floral twist — comforting, feminine, and effortlessly captivating. Designer: Asdaaf Year Introduced: 2026 Type: EDP Category: Women Fragrance Notes: Ameerat Al Arab Sugar Crown opens with a bright, sugary blend of candied orange and juicy pear — sparkling, sweet, and instantly uplifting. As it unfolds, a whimsical heart of jasmine and cotton candy emerges, blending delicate florals with a soft, airy sweetness that feels playful yet elegant. The fragrance settles into a rich, creamy base of vanilla cream and tonka bean, deepened by the warmth of labdanum and the earthy touch of patchouli, creating a smooth, indulgent trail that lingers beautifully on the skin. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/ameerat-al-arab-sugar-crown-by-asdaaf-100ml-edp",
+      "source_price": 74.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/ameerat-al-arab-sugar-crown-by-asdaaf-100ml-edp",
+          "brand": "Lattafa",
+          "name": "Ameerat Al Arab Sugar Crown by Asdaaf 100ml EDP",
+          "size": "100ml",
+          "price": 74.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/asdaaf-ameerat-al-arab-sugar-crown.png?v=1796438087"
+        }
+      ]
+    },
+    {
       "brand": "Versace",
       "name": "Versace Eros PH EDT 200ml",
       "size": "200ml",
@@ -75027,6 +75195,34 @@
       ]
     },
     {
+      "brand": "Lattafa",
+      "name": "Jean Lowe Summer Vibes by Alhambra 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 79.99,
+      "price_per_100ml": 79.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/alhambra-jean-lowe-summer-vibes.png?v=1796429271",
+      "description": "Jean Lowe Summer Vibes by Alhambra 100ml Eau De Parfum Spray Jean Lowe Summer Vibes by Maison Alhambra is a vibrant citrus aromatic fragrance that captures the carefree energy of sun-soaked days and Mediterranean escapes. This refreshing fragrance blends sparkling citrus fruits, aromatic herbs, and juicy fruits into a modern signature full of freshness and effortless elegance. Designer: Alhambra Year Introduced: 2026 Type: EDP Category: Unisex Fragrance Notes: Maison Alhambra Jean Lowe Summer Vibes Eau de Parfum is a vibrant celebration of sunshine, fresh air, and carefree moments. It opens with an exhilarating blend of blackcurrant, coriander, lemon, citron, orange, and cool mint, creating a sparkling burst of citrus freshness with a crisp aromatic twist. As the fragrance unfolds, a refined heart of May rose, juicy apricot, basil, and carrot seeds adds a unique balance of soft florals, fruity sweetness, and green sophistication. The base settles into the smooth richness of fig, succulent dates, and velvety ambrette, leaving behind a warm, subtly sweet trail that lingers effortlessly. Bright, uplifting, and endlessly versatile, Jean Lowe Summer Vibes captures the essence of endless summer days in a fragrance that's both refreshing and irresistibly refined. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/jean-lowe-summer-vibes-by-alhambra-100ml-edp",
+      "source_price": 79.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/jean-lowe-summer-vibes-by-alhambra-100ml-edp",
+          "brand": "Lattafa",
+          "name": "Jean Lowe Summer Vibes by Alhambra 100ml EDP",
+          "size": "100ml",
+          "price": 79.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/alhambra-jean-lowe-summer-vibes.png?v=1796429271"
+        }
+      ]
+    },
+    {
       "brand": "Delta Goodrem",
       "name": "Dream by Delta Goodrem EDP 30ml",
       "size": "30ml",
@@ -78795,6 +78991,34 @@
           "price": 84.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/rasasi-hawas-gold-digger.png?v=1795492666"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Love In Paris by Lattafa 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 84.99,
+      "price_per_100ml": 84.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-love-in-paris.png?v=1796436848",
+      "description": "Love In Paris by Lattafa 100ml Eau De Parfum Spray Fall into a love story with Love In Paris by Lattafa Pride, a fragrance that captures the magic of sweet moments, warm embraces and unforgettable nights. Rich, playful and deeply comforting, this scent blends gourmand indulgence with soft elegance for a truly captivating experience. Designer: Lattafa Year Introduced: 2026 Type: EDP Category: Unisex Fragrance Notes: The fragrance opens with the delicious aroma of caramelised apple, combining juicy fruit with golden sweetness. It feels warm, inviting and instantly addictive, as a sweet treat enjoyed on a romantic evening. At the heart, pomarose adds a modern fruity-floral twist with hints of apple and rose, while maple syrup brings rich, syrupy sweetness. Benzoin enhances the warmth with a soft, resinous depth, creating a cosy and indulgent core. The dry-down is smooth, warm and long-lasting. Roasted tonka bean adds creamy, slightly nutty sweetness, patchouli brings depth, amber adds a glowing warmth, and cashmeran wraps everything in a soft, velvety finish. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/love-in-paris-by-lattafa-100ml-edp",
+      "source_price": 84.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/love-in-paris-by-lattafa-100ml-edp",
+          "brand": "Lattafa",
+          "name": "Love In Paris by Lattafa 100ml EDP",
+          "size": "100ml",
+          "price": 84.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-love-in-paris.png?v=1796436848"
         }
       ]
     },
@@ -84082,6 +84306,90 @@
       ]
     },
     {
+      "brand": "Lattafa",
+      "name": "Jouri by Lattafa 100ml EDP for Women",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 89.99,
+      "price_per_100ml": 89.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-jouri.png?v=1796436306",
+      "description": "Jouri by Lattafa 100ml Eau De Parfum Spray for Women Jouri by Lattafa is a bright fruity floral fragrance that combines playful fruits, luminous flowers, and creamy sweetness into an effortlessly feminine signature. Vibrant yet soft, the fragrance moves from a joyful fruity opening into an elegant floral heart before settling into a warm and addictive vanilla base. Designer: Lattafa Year Introduced: 2026 Type: EDP Category: Women Fragrance Notes: A bright opening with playful contrast Pitaya brings a fruity and slightly unexpected freshness, lifted by the sparkle of orange and wrapped in the sweet indulgence of candied cherry. The effect is joyful with a fruity touch. At the heart, the composition softens into a floral bloom. Peony takes the lead, airy and luminous, giving the fragrance its feminine elegance. It blends seamlessly with the creamy warmth of frangipani, while raspberry adds a subtle fruity echo. Water Lily introduces a fresh and watery nuance. In the base, the scent becomes warmer and more comforting. Vanilla wraps the skin in a smooth, addictive sweetness, balanced by the depth of patchouli. A soft veil of tonka rounds the trail, leaving a feminine signature that feels easy to wear. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/jouri-by-lattafa-100ml-edp",
+      "source_price": 89.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/jouri-by-lattafa-100ml-edp",
+          "brand": "Lattafa",
+          "name": "Jouri by Lattafa 100ml EDP for Women",
+          "size": "100ml",
+          "price": 89.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-jouri.png?v=1796436306"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Maahir Honor by Lattafa 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 89.99,
+      "price_per_100ml": 89.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-maahir-honor.png?v=1796357031",
+      "description": "Maahir Honor by Lattafa 100ml Eau De Parfum Spray The latest addition to Lattafa’s Maahir collection… Maahir Honour. A fragrance that ignites the senses with a bright dynamic rush of citrus, botanical notes with refined intensity of white flowers. Maahir Honour is a fragrance that commands as much attention as a white stallion balancing raw power with effortless elegance. Designer: Lattafa Year Introduced: 2026 Type: EDP Category: Unisex Fragrance Notes: Maahir Honor opens with a crisp burst of bergamot and lemon, uplifted by refreshing mint and aromatic thyme. As it settles, the scent unfolds into a refined heart of moringa blossom, jasmine, rosemary, and lavender—clean, herbal, and softly floral. It dries down into a smooth blend of musk, cedarwood, and amber, leaving a warm, polished, and effortlessly sophisticated trail. Maahir Honor is fresh, aromatic confidence wrapped in warm woods and soft musk. Top notes: Bergamot, Sweet Lemon, Mint, Thyme. Heart notes: Lavender, Rosemary, Jasmine, Arabian Moringa. Base notes: Musk, Cedarwood, Amber. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/maahir-honor-by-lattafa-100ml-edp",
+      "source_price": 89.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/maahir-honor-by-lattafa-100ml-edp",
+          "brand": "Lattafa",
+          "name": "Maahir Honor by Lattafa 100ml EDP",
+          "size": "100ml",
+          "price": 89.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-maahir-honor.png?v=1796357031"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Taureau De Combat by Lattafa 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 89.99,
+      "price_per_100ml": 89.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-taureau-de-combat.png?v=1796429947",
+      "description": "Taureau De Combat by Lattafa 100ml Eau De Parfum Spray Taureau De Combat by Lattafa Pride is a distinguished fragrance that embodies strength and sophistication. A bold, warm, and commanding scent that radiates strength and refined sensuality. This fragrance is designed for those who appreciate complexity and timeless refinement. Designer: Lattafa Year Introduced: 2026 Type: EDP Category: Unisex Fragrance Notes: Taureau De Combat opens with a deep, resinous glow of amber, spiced with the aromatic bite of cardamom and the warm sweetness of cinnamon. A smooth note of benzoin adds a rich, balsamic depth, setting a luxurious and inviting tone from the very first spray. The heart introduces a velvety blend of cashmere and heliotrope, offering a soft, almost powdery embrace. Jasmine adds a whisper of floral elegance, while tobacco brings a smoky, masculine richness that enhances the fragrance’s commanding character. In the base, vanilla and tonka bean weave a creamy, addictive sweetness, balanced by the earthy sophistication of patchouli. The result is a fragrance that is both powerful and magnetic, perfect for leaving a lasting impression. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/taureau-de-combat-by-lattafa-100ml-edp",
+      "source_price": 89.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/taureau-de-combat-by-lattafa-100ml-edp",
+          "brand": "Lattafa",
+          "name": "Taureau De Combat by Lattafa 100ml EDP",
+          "size": "100ml",
+          "price": 89.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-taureau-de-combat.png?v=1796429947"
+        }
+      ]
+    },
+    {
       "brand": "Delta Goodrem",
       "name": "Delta By Delta Goodrem EDP 30ml for Women",
       "size": "30ml",
@@ -88876,6 +89184,118 @@
           "price": 97.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/hawas-love.png?v=1796354831"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Badee Al Oud Black Exposed by Lattafa 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 97.99,
+      "price_per_100ml": 97.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-black-exposed.png?v=1796437432",
+      "description": "Bade'e Al Oud Black Exposed by Lattafa 100ml Eau De Parfum Spray Discover the darker side of indulgence with Black Exposed Badee Al Oud by Lattafa, a bold and seductive fragrance that combines spicy warmth, irresistible gourmand sweetness and deep resinous richness. From its intriguing pink pepper and toffee opening to its creamy cocoa heart and sensual vanilla base, this is a fragrance made to turn heads and leave a mysterious trail behind. Designer: Lattafa Year Introduced: 2026 Type: EDP Category: Unisex Fragrance Notes: Bade'e Al Oud Black Exposed is an Oriental Ambery fragrance that opens with a striking, smoky depth - olibanum laying down a rich, resinous darkness, sharpened by a subtle spark of pink pepper and then unexpectedly softened by warm, indulgent toffee. The contrast is immediate and magnetic. At the heart, orris brings a soft powdery elegance that tempers the intensity, while cocoa adds a dark, velvety richness and healingwood deepens the composition into something quietly intimate and textured. In the base, vanilla wraps everything in a smooth, comforting warmth, while labdanum and edenolide leave a deep, ambery trail that feels like a second skin, enveloping, lasting, and impossible to ignore. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/badee-al-oud-black-exposed-by-lattafa-100ml-edp",
+      "source_price": 97.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/badee-al-oud-black-exposed-by-lattafa-100ml-edp",
+          "brand": "Lattafa",
+          "name": "Badee Al Oud Black Exposed by Lattafa 100ml EDP",
+          "size": "100ml",
+          "price": 97.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-black-exposed.png?v=1796437432"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Beyond Precious by Lattafa 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 97.99,
+      "price_per_100ml": 97.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-beyond-precious.png?v=1796440299",
+      "description": "Beyond Precious by Lattafa 100ml Eau De Parfum Spray Beyond Precious by Lattafa is a floral fruity fragrance that combines sparkling bergamot, juicy pear, luminous white florals, and a warm vanilla-tonka base into an elegant feminine signature. Soft and graceful yet confidently present, the fragrance balances fruity freshness with delicate florals and comforting sweetness. Designer: Lattafa Year Introduced: 2026 Type: EDP Category: Women Fragrance Notes: Beyond Precious is a Floriental Fruity feminine fragrance that opens with a bright, intimate lift of bergamot and neroli, softened by the gentle sweetness of ripe pear - effortless and immediately familiar. At its heart, jasmine and orange flower unfold into a soft, luminous floral, while angelica adds an airy, almost weightless quality that keeps everything feeling close to the skin and quietly graceful. In the base, tonka bean and vanilla bring a tender warmth, while immortelle deepens the dry-down into something rich yet understated, a scent that settles without fading. Confident yet never loud, precious in the most personal sense, Beyond Precious is the kind of fragrance you choose once and carry with you, always. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/beyond-precious-by-lattafa-100ml-edp",
+      "source_price": 97.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/beyond-precious-by-lattafa-100ml-edp",
+          "brand": "Lattafa",
+          "name": "Beyond Precious by Lattafa 100ml EDP",
+          "size": "100ml",
+          "price": 97.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-beyond-precious.png?v=1796440299"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Creative Art by Lattafa 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 97.99,
+      "price_per_100ml": 97.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-creative-art.png?v=1796356352",
+      "description": "Creative Art by Lattafa 100ml Eau De Parfum Spray Make a statement with Creative Art by Lattafa Pride, a sophisticated fragrance built around aromatic spices, earthy patchouli and rich, glowing resins. Bold yet refined, Creative Art beautifully captures the pure essence of creative energy and modern elegance. Designer: Lattafa Year Introduced: 2026 Type: EDP Category: Unisex Fragrance Notes: Creative Art opens with aromatic cardamom and black pepper, creating an immediate burst of warm, vibrant spice. Resinous elemi adds a fresh balsamic edge, while bergamot and lemon provide sparkling citrus brightness. The heart becomes richer and more distinctive as earthy patchouli meets the warm spice of cumin and saffron. Geranium introduces an aromatic green-floral quality, while jasmine adds a smoother floral elegance. Together, these notes create a layered heart that balances spice, earthiness and refined florals. As the fragrance settles, frankincense brings a smoky, resinous depth that gives the fragrance its mysterious character. Vanilla and benzoin soften the composition with creamy, balsamic sweetness, while amber adds a rich golden warmth, creating a smooth and enveloping finish. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/creative-art-by-lattafa-100ml-edp",
+      "source_price": 97.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/creative-art-by-lattafa-100ml-edp",
+          "brand": "Lattafa",
+          "name": "Creative Art by Lattafa 100ml EDP",
+          "size": "100ml",
+          "price": 97.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-creative-art.png?v=1796356352"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Khamrah Mira by Lattafa 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 97.99,
+      "price_per_100ml": 97.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-khamrah-mira.png?v=1796439572",
+      "description": "Khamrah Mira by Lattafa 100ml Eau De Parfum Spray Khamrah Mira by Lattafa is a sweet, floral and warm gourmand eau de parfum. It takes the cosy Khamrah character and adds juicy fruit and soft white florals. Bold, luxurious and wonderfully comforting, Khamrah Mira has been crafted for elegant women, with white florals and deep amber-like warmth. Designer: Lattafa Year Introduced: 2026 Type: EDP Category: Women Fragrance Notes: The fragrance opens with the juicy tartness of red currant and the bright citrus character of mandarin, warmed by the inviting spice of cinnamon. This creates a vibrant yet comforting introduction with a distinctly gourmand character. At the heart, radiant jasmine sambac and orange flower are joined by Rosyfolia and the creamy, nutty richness of chestnut. The combination creates a smooth and luxurious floral-gourmand heart with plenty of depth. As it dries down, rich benzoin resin blends with roasted tonka absolute, creamy Madagascar vanilla and the indulgent character of Cocoa Pulse. Soft musk completes the composition, leaving a warm, sweet and irresistibly smooth trail. Khamrah Mira is a decadent fragrance journey of spiced red fruits, creamy florals, roasted gourmand accords, and velvety vanilla. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/khamrah-mira-by-lattafa-100ml-edp",
+      "source_price": 97.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/khamrah-mira-by-lattafa-100ml-edp",
+          "brand": "Lattafa",
+          "name": "Khamrah Mira by Lattafa 100ml EDP",
+          "size": "100ml",
+          "price": 97.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-khamrah-mira.png?v=1796439572"
         }
       ]
     },
@@ -130025,6 +130445,62 @@
       ]
     },
     {
+      "brand": "Lattafa",
+      "name": "Atlas Canyon by Lattafa 55ml EDP",
+      "size": "55ml",
+      "size_ml": 55,
+      "price": 97.99,
+      "price_per_100ml": 178.16,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-atlas-canyon.png?v=1796435519",
+      "description": "Atlas Canyon by Lattafa 55ml Eau De Parfum Spray Atlas Canyon by Lattafa is a breathtakingly crisp, fiercely majestic, and undeniably luxurious fragrance designed for those who want to project an aura of rugged sophistication, natural elegance, and effortless high-status charm. Bold, free, and built to last. Atlas Canyon is for those who move through the world with curiosity and confidence. Designer: Lattafa Year Introduced: 2026 Type: EDP Category: Unisex Fragrance Notes: Atlas Canyon is a Hesperidic Ambery unisex fragrance that opens with an energizing rush of bergamot, zesty lemon and a sharp kick of ginger which is bright, sun-warmed and instantly alive with the spirit of wide-open landscapes. At its heart, delicate lily of the valley blooms alongside fresh sea notes, adding a luminous, airy lift that evokes the feeling of standing at the edge of something vast. The base settles into a rich, earthy depth of patchouli and oakmoss, anchored by the warm radiance of Ambroxan and a soft trail of musk, powerful yet refined, like sunlight absorbed into ancient stone. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/atlas-canyon-by-lattafa-55ml-edp",
+      "source_price": 97.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/atlas-canyon-by-lattafa-55ml-edp",
+          "brand": "Lattafa",
+          "name": "Atlas Canyon by Lattafa 55ml EDP",
+          "size": "55ml",
+          "price": 97.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-atlas-canyon.png?v=1796435519"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Atlas Glacial Valley by Lattafa 55ml EDP",
+      "size": "55ml",
+      "size_ml": 55,
+      "price": 97.99,
+      "price_per_100ml": 178.16,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-atlas-glacial-valley.png?v=1796435923",
+      "description": "Atlas Glacial Valley by Lattafa 55ml Eau De Parfum Spray Atlas Glacial Valley by Lattafa is a breathtakingly crisp, fiercely invigorating, and undeniably luxurious fragrance designed for those who want to project an aura of pure icy sophistication, modern freshness, and effortless high-status charm. Pure, serene, and endlessly captivating. A fragrance that lingers like the memory of an unforgettable escape. Designer: Lattafa Year Introduced: 2026 Type: EDP Category: Unisex Fragrance Notes: Atlas Glacial Valley is an Oriental Marine unisex fragrance that opens with a luminous, crystal-clear burst of pineapple and fig that is sharpened by a cool breath of mint. Radiant, pure, and instantly transporting. A graceful heart of jasmine unfolds alongside deep patchouli and briny sea salt, capturing the serene beauty of light dancing across frozen water. The base draws everything into a warm, enveloping embrace of vanilla, amber, moss and musk. Soft yet lasting, like golden sunlight melting across a glacial horizon. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/atlas-glacial-valley-by-lattafa-55ml-edp",
+      "source_price": 97.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/atlas-glacial-valley-by-lattafa-55ml-edp",
+          "brand": "Lattafa",
+          "name": "Atlas Glacial Valley by Lattafa 55ml EDP",
+          "size": "55ml",
+          "price": 97.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/lattafa-atlas-glacial-valley.png?v=1796435923"
+        }
+      ]
+    },
+    {
       "brand": "Mont Blanc",
       "name": "Montblanc Signature Elixir EDP 90ml",
       "size": "90ml",
@@ -142110,7 +142586,7 @@
       "price_per_100ml": 194.99,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/prada-paradigme-100ml_64f0dd91-f9af-4b2a-90e9-1fd3b6dcdf86.png?v=1785815769",
-      "description": "Paradigme by Prada 100ml Eau De Parfum Spray for Men Paradigme, the new signature masculine fragrance by Prada. A fragrance that transcends traditional preconceptions by asking \"What if there's another way?\" A question as an invitation to experiment and open new perspectives. Paradigme Eau de Parfum expresses sophistication and avant-garde in an unexpected masculine ambery woody scent, a long-lasting fragrance with captivating projection. Designer: Prada Year Introduced: 2025 Type: EDP Category: Men Fragrance Notes: Paradigme Eau de Parfum rethinks the traditional way to create a fragrance. Our master perfumers Marie Salamagne, Bruno Jovanovic, and Nicolas Bonneville decided to open a new olfactive paradigm by inverting the traditional fragrance composition architecture, tracing from the bottom up in a reversed pyramid; a symbolic echo of the iconic Prada triangle itself. The result is an avant-garde yet highly sophisticated Ambery Woody signature oscillating between enveloping warmth and exhilarating freshness. Opening on the warm sensuality of ambery woods composed of Peru Balm and Benzoin resin and vigorous Guaiac wood. At the heart, an iconic green Bourbon Geranium this time reinvented with floral rosy facets unfolding on a fusing Calabrian Bergamot Heart and airy musks uplifting the entire composition. The obsession for this composition was audacity, the audacity to challenge classicism propose a new model, more sensual and magnetic - Marie Salamagne, Master Perfumer. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "description": "Paradigme Le Parfum by Prada 100ml Parfum Spray for Men Paradigme Le Parfum redefines intensity with a hyper-lasting scent that encourages you to embrace new perspectives and create your own path. Featuring its iconic ambery woody signature, this masculine fragrance is crafted to make a lasting impression, inspire confidence and leave you feeling your best all day long. Designer: Prada Year Introduced: 2026 Type: Parfum Category: Men Fragrance Notes: Paradigme Le Parfum, the new intense masculine fragrance by Prada. This ambery woody fragrance opens with the warm sensuality of Peru balsam, benzoin resin and vibrant guaiac wood. Enhanced by Amberever, a next-generation ingredient known for its exceptional intensity, diffusion and lasting power, it delivers a bold and long-lasting scent. At the heart, a masculine take on leathery vanilla is blended with gourmand geranium, revealing subtle floral and rosy facets for a distinctive signature. Designed to last up to 12 hours, Paradigme Le Parfum offers an intensely sensual fragrance that projects instantly, leaving a confident and unforgettable impression throughout the day. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
       "source_name": "perfume-nz-shopify-suggest",
       "source_url": "https://www.perfumenz.co.nz/products/paradigme-by-prada-100ml-edp-for-men",
       "source_price": 194.99,
@@ -147923,84 +148399,6 @@
       ]
     },
     {
-      "brand": "Maison Crivelli",
-      "name": "Maison Crivelli Fleur Diamantine EDP 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 200,
-      "price_per_100ml": 200,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_21_2eb93702-e07d-4de9-a68d-2956dd3595b8.jpg?v=1728893091",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/maison-crivelli-fleur-diamantine-edp-100ml",
-      "source_price": 200,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/maison-crivelli-fleur-diamantine-edp-100ml",
-          "brand": "Maison Crivelli",
-          "name": "Maison Crivelli Fleur Diamantine EDP 100ml",
-          "size": "100ml",
-          "price": 200,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_21_2eb93702-e07d-4de9-a68d-2956dd3595b8.jpg?v=1728893091"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/maisonc-fleur-diamantine-edp-100ml",
-          "brand": "Maison Crivelli",
-          "name": "Maison Crivelli Fleur Diamantine EDP 100ml",
-          "size": "100ml",
-          "price": 299.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_21_2eb93702-e07d-4de9-a68d-2956dd3595b8.jpg?v=1728893091"
-        }
-      ]
-    },
-    {
-      "brand": "Maison Crivelli",
-      "name": "Maison Crivelli Lys Solaberg EDP 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 200,
-      "price_per_100ml": 200,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_9_5c0a356f-ba6d-417d-8ab9-1614d43b02d4.jpg?v=1728892662",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/maison-crivelli-lys-solaberg-edp-100ml",
-      "source_price": 200,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/maison-crivelli-lys-solaberg-edp-100ml",
-          "brand": "Maison Crivelli",
-          "name": "Maison Crivelli Lys Solaberg EDP 100ml",
-          "size": "100ml",
-          "price": 200,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_9_5c0a356f-ba6d-417d-8ab9-1614d43b02d4.jpg?v=1728892662"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/maisonc-lys-solaberg-edp-100ml",
-          "brand": "Maison Crivelli",
-          "name": "Maison Crivelli Lys Solaberg EDP 100ml",
-          "size": "100ml",
-          "price": 299.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_9_5c0a356f-ba6d-417d-8ab9-1614d43b02d4.jpg?v=1728892662"
-        }
-      ]
-    },
-    {
       "brand": "Marc Jacobs",
       "name": "Marc Jacobs Daisy Dream EDT 100ml",
       "size": "100ml",
@@ -148793,7 +149191,7 @@
       "price_per_100ml": 204.99,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/armani-acqua-di-gio-intense-100ml.png?v=1785806667",
-      "description": "Acqua Di Gio Intense by Giorgio Armani 100ml Eau De Parfum Spray for Men Introducing Acqua Di Gio Eau De Parfum Intense by Giorgio Armani, the powerful fragrance that captures the elemental intensity of the moment the sea meets the earth. Conjuring an invigorating sensation of freshness, this new fragrance reinterprets Acqua Di Giò’s signature blend, amplifying the sensual intensity of woods and surge of aquatic freshness. The result is an olfactive journey that’s more powerful, enduring, and captivating than ever before. Designer: Giorgio Armani Year Introduced: 2026 Type: EDP Category: Men Fragrance Notes: Acqua di Giò Intense is a sublime, deeper reinterpretation of the iconic men’s fragrance, created for the man who seeks to express an authentic and sophisticated masculinity. The opening bursts with the vibrant freshness of Calabrian bergamot and crisp green apple, awakening the senses and preparing them for an invigorating heart. Here, an enveloping blend of marine notes and aromatic clary sage comes together, evoking the power and freshness of the ocean. As it settles, the fragrance reveals an unforgettable trail. Amber and woody accords intertwine harmoniously, creating a warm, long-lasting sillage that enhances the depth and remarkable longevity of this olfactory composition. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "description": "Conjuring an invigorating sensation of freshness, this new fragrance reinterprets Acqua Di Giò’s signature blend, amplifying the sensual intensity of woods and surge of aquatic freshness. The result is an olfactive journey that’s more powerful, enduring, and captivating than ever before. Fusing a vibrant bergamot heart, an invigorating aquatic accord, and powerful woody and ambery notes, this new fragrance delivers an enduringly intense sillage. Its potent depth is reflected in a flacon encased in deep black lacquering.",
       "source_name": "perfume-nz-shopify-suggest",
       "source_url": "https://www.perfumenz.co.nz/products/acqua-di-gio-intense-by-giorgio-armani-100ml-edp",
       "source_price": 204.99,
@@ -181553,7 +181951,7 @@
       "price_per_100ml": 296,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Dolce---Gabbana-Devotion-Intense-50ML-EDP-for-Women-8057971188284.jpg?v=1781827651",
-      "description": "My Devotion by Dolce & Gabbana 50ml Eau De Parfum Intense Spray for Women Dolce & Gabbana My Devotion Eau de Parfum Intense is a tribute to personal dedication and authenticity. A fragrance that reflects the uniqueness of its wearer through a harmonious contrast of radiant notes and enveloping accents. Designer: Dolce & Gabbana Year Introduced: 2025 Type: EDP Category: Women Fragrance Notes: Dolce & Gabbana My Devotion Eau de Parfum Intense is a feminine fragrance with a familiar yet refined allure. The fragrance opens with the soft, elegant signature of Pear Blossom, intertwined with the vibrant fruity note of Blackcurrant. At the heart, a radiant bouquet of Peony blooms, revealing green nuances and delicate sweetness. In the dry down, warm and sensual facets of Madagascar Vanilla take center stage, leaving a lasting impression of elegance and depth. Encased in a glossy pink bottle adorned with a golden Sacred Heart, a precious design that embodies the timeless elegance and refined craftsmanship of Dolce & Gabbana. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "description": "Dolce & Gabbana My Devotion EDP Intense 50ml for Women Dolce & Gabbana My Devotion EDP Intense 50ml for Women is a floral fruity Eau de Parfum Intense with pear blossom, blackcurrant, peony, orange blossom, Madagascar vanilla, ambroxan and amberwood. It opens with pear blossom and blackcurrant, moves into peony and orange blossom, then settles into Madagascar vanilla, ambroxan and amberwood. This 50ml Eau de Parfum Intense is ideal for women who enjoy floral fruity fragrances with fresh pear and blackcurrant brightness, soft floral warmth and a smooth vanilla base. My Devotion EDP Intense suits regular wear, gifting and customers wanting the My Devotion Intense profile in a versatile everyday size. Buy Dolce & Gabbana perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Pear Blossom and Blackcurrant. Heart Notes: Peony and Orange Blossom. Base Notes: Madagascar Vanilla, Ambroxan and Amberwood. Scent Profile My Devotion EDP Intense opens with fresh pear blossom and blackcurrant before peony and orange blossom add a soft feminine floral heart. The dry-down settles into Madagascar vanilla, ambroxan and amberwood for a warm, enveloping floral fruity finish. Who Is It For? This Dolce & Gabbana women's perfume is ideal for customers who enjoy floral fruity fragrances with fresh pear and blackcurrant brightness, soft floral warmth and a smooth vanilla base. It is a strong choice for customers wanting a versatile everyday Dolce & Gabbana Eau de Parfum Intense with regular wear and gifting versatility. When to Wear Daytime: Brunch, shopping, travel and polished feminine styling. Evening: Dinners, date nights, celebrations and dressed-up events. Season: Wearable year-round, particularly suited to spring and summer in New Zealand. Occasion: A gifting choice for customers who enjoy fresh floral fruity designer women's perfumes. Longevity & Sillage As an Eau de Parfum Intense, My Devotion EDP Intense is designed to feel richer and warmer than lighter everyday sprays. Longevity and sillage vary by skin chemistry, application, weather and storage. More Dolce & Gabbana My Devotion Fragrances to Explore Dolce & Gabbana My Devotion EDP Intense 30ml — the travel-size 30ml My Devotion Intense option. Dolce & Gabbana My Devotion EDP Intense 100ml — the full-size 100ml My Devotion Intense for customers wanting the larger bottle. Dolce & Gabbana Devotion Intense EDP 100ml — the original Devotion Intense with hazelnut, orange blossom and vanilla. Dolce & Gabbana Devotion Intense EDP 50ml — the 50ml Devotion Intense option. Similar Designer Fragrances Dolce & Gabbana Devotion EDP 100ml — a warm floral vanilla designer fragrance with a softer, lighter profile. Dolce & Gabbana Devotion EDP 50ml — the 50ml Devotion option for customers wanting a lighter floral vanilla direction. Explore More Fragrances Browse more Dolce & Gabbana perfumes , women's perfumes and perfumes and fragrances from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Dolce & Gabbana Fragrance: My Devotion EDP Intense Size: 50ml Concentration: Eau de Parfum Intense Gender: Women Fragrance Family: Floral Fruity Launch Year: 2025 Perfumer: Olivier Cresp Format: Spray Packaging: Brand-new original retail packaging unless otherwise stated What's Included: One Dolce & Gabbana My Devotion EDP Intense 50ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck, chest and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on skin chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality or fragrance performance.",
       "source_name": "gadgets-online-shopify-suggest",
       "source_url": "https://www.gadgetsonline.co.nz/products/dolce-gabbana-devotion-intense-50ml-edp-for-women",
       "source_price": 148,
@@ -183971,7 +184369,7 @@
       "price_per_100ml": 299.98,
       "currency": "NZD",
       "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/142329/F2D_200.jpg",
-      "description": "Burberry Goddess is a story of self-discovery found through confidence, strength and kindness. In this new chapter, Emma Mackey now radiates the power within, creating an intense magnetism that captivates those around her. Inspired by the shades of a radiant sunset, Burberry Goddess Parfum is housed in a refillable bronzed square bottle. Its elegant light brown packaging with a gold label is inspired by Burberry’s signature gabardine fabric. The refill to this Burberry perfume is sold separately. At the top of the fragrance, a vibrant raspberry accord complements the radiant lavender essence from Burberry Goddess Eau de Parfum. The signature trio of vanilla extracts unveils its richness at the heart, while a suede leather accord brings more warmth, texture and sensuality to the gourmand vanilla base of this powerful scent.",
+      "description": "Burberry Goddess Parfum 50ml for Women Burberry Goddess Parfum 50ml for Women is a rich aromatic gourmand leather Parfum with lavender, raspberry, vanilla and leather. It gives the Goddess fragrance line a deeper, smoother and more textured finish while keeping warm vanilla at the centre. This 50ml Parfum is ideal for women who enjoy richer vanilla fragrances with aromatic lavender, fruity raspberry and a smooth leather dry-down. It suits evenings, cooler weather, autumn, winter, gifting and customers who want the strongest Goddess profile in a practical 50ml size. Buy Burberry perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Lavender and raspberry. Heart Note: Vanilla. Base Note: Leather. Scent Profile Burberry Goddess Parfum opens with lavender and raspberry for an aromatic, fruity and slightly brighter introduction. Vanilla adds warm gourmand smoothness, while leather gives the dry-down a richer, more textured and more powerful finish. Who Is It For? This Burberry women’s fragrance is ideal for customers who enjoy vanilla perfumes with more depth, texture and confidence. It is a strong choice for women who like lavender, raspberry, smooth leather and richer designer Parfum styles. When to Wear Daytime: Cooler daytime wear, polished weekends and richer fragrance styling. Evening: Dinners, date nights, celebrations, events and confident evening wear. Season: Best suited to autumn, winter and cooler New Zealand evenings. Occasion: A premium gifting choice for customers who enjoy richer vanilla and leather perfumes. Longevity & Sillage As a Parfum, Burberry Goddess Parfum is designed to feel richer, smoother and more concentrated than lighter formats. Longevity and projection can vary depending on skin chemistry, application, weather and storage conditions. More Burberry Goddess Fragrances to Explore Burberry Goddess Parfum 100ml — the same Goddess Parfum profile in the larger 100ml size. Burberry Goddess EDP 50ml — the original Goddess Eau de Parfum with lavender, cacao, ginger and vanilla. Burberry Goddess EDP Intense 50ml — a rich vanilla and patchouli interpretation. Burberry Goddess EDP 50ml 2pc Gift Set — a gift-ready Goddess option with fragrance and body lotion. Similar Designer Fragrances Billie Eilish EDP 100ml — a warm amber vanilla celebrity fragrance with sweet gourmand appeal. Carolina Herrera Good Girl Very Elixir EDP 80ml — a deeper sweet floral designer fragrance with cherry, almond, rose, vanilla and cocoa warmth. Coach Gold Parfum 90ml — a warm amber vanilla designer fragrance with fruit, vanilla, almond blossom and amber. Premium & Niche Alternatives Roja Parfums Amber Aoud Parfum 100ml — a luxury amber fragrance for customers wanting richer warmth and depth. Bond No. 9 Tribeca EDP 100ml — a premium amber vanilla gourmand with cacao, hazelnut, caramel, jasmine, cedar and ambroxan. Creed Centaurus EDP 50ml — a premium amber spicy fragrance with cardamom, cinnamon, sandalwood, jasmine, benzoin and bourbon vanilla. Explore More Fragrances Browse more Burberry perfumes , women’s perfumes , perfume gift sets and perfumes and fragrances from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Burberry Fragrance: Goddess Parfum Size: 50ml Concentration: Parfum Gender: Women Fragrance Family: Aromatic Gourmand Leather Format: Spray Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Burberry Goddess Parfum 50ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
       "source_name": "chemist-warehouse-search-suggest",
       "source_url": "https://www.chemistwarehouse.co.nz/buy/142329/burberry-goddess-eau-de-parfum-50ml",
       "source_price": 149.99,
@@ -184037,6 +184435,84 @@
           "price": 149.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/87384/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Maison Crivelli",
+      "name": "Maison Crivelli Fleur Diamantine EDP 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 299.99,
+      "price_per_100ml": 299.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_21_2eb93702-e07d-4de9-a68d-2956dd3595b8.jpg?v=1728893091",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/maison-crivelli-fleur-diamantine-edp-100ml",
+      "source_price": 299.99,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maison-crivelli-fleur-diamantine-edp-100ml",
+          "brand": "Maison Crivelli",
+          "name": "Maison Crivelli Fleur Diamantine EDP 100ml",
+          "size": "100ml",
+          "price": 299.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_21_2eb93702-e07d-4de9-a68d-2956dd3595b8.jpg?v=1728893091"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maisonc-fleur-diamantine-edp-100ml",
+          "brand": "Maison Crivelli",
+          "name": "Maison Crivelli Fleur Diamantine EDP 100ml",
+          "size": "100ml",
+          "price": 299.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_21_2eb93702-e07d-4de9-a68d-2956dd3595b8.jpg?v=1728893091"
+        }
+      ]
+    },
+    {
+      "brand": "Maison Crivelli",
+      "name": "Maison Crivelli Lys Solaberg EDP 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 299.99,
+      "price_per_100ml": 299.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_9_5c0a356f-ba6d-417d-8ab9-1614d43b02d4.jpg?v=1728892662",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/maison-crivelli-lys-solaberg-edp-100ml",
+      "source_price": 299.99,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maison-crivelli-lys-solaberg-edp-100ml",
+          "brand": "Maison Crivelli",
+          "name": "Maison Crivelli Lys Solaberg EDP 100ml",
+          "size": "100ml",
+          "price": 299.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_9_5c0a356f-ba6d-417d-8ab9-1614d43b02d4.jpg?v=1728892662"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maisonc-lys-solaberg-edp-100ml",
+          "brand": "Maison Crivelli",
+          "name": "Maison Crivelli Lys Solaberg EDP 100ml",
+          "size": "100ml",
+          "price": 299.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_9_5c0a356f-ba6d-417d-8ab9-1614d43b02d4.jpg?v=1728892662"
         }
       ]
     },
@@ -198262,7 +198738,7 @@
       "price_per_100ml": 359.98,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/carolina-good-girl-jasmine-absolute-50ml.png?v=1785882813",
-      "description": "Good Girl Jasmine Absolute by Carolina Herrera 50ml Eau De Parfum Spray for Women Good Girl Jasmine Absolute is a bold evolution of the iconic Good Girl scent, elevating the House’s most emblematic flower – jasmine. Richer, warmer, and more indulgent than ever, it reveals a luminous, gourmand side of femininity: radiant, sensual, and irresistibly confident. Designer: Carolina Herrera Year Introduced: 2025 Type: EDP Category: Women Fragrance Notes: Good Girl Jasmine Absolute is an ambery gourmand jasmine perfume that pays tribute to Carolina Herrera’s signature bloom. Bright mandarin and juicy blackcurrant introduce a burst of freshness, revealing a floral heart of radiant jasmine and smooth almond. At the base, edible notes of caramelised toffee and roasted tonka bean melt into warm benzoin, creating a creamy, addictive warmth that embodies bold, confident femininity. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "description": "Carolina Herrera Good Girl Jasmine Absolute EDP 50ml for Women Carolina Herrera Good Girl Jasmine Absolute EDP 50ml for Women is a floral fruity gourmand Eau de Parfum with blackcurrant, mandarin, jasmine, bitter almond, toffee and tonka bean. This 50ml women’s fragrance is ideal for customers who enjoy sweet floral designer perfumes with juicy fruit, jasmine, almond, toffee and tonka warmth. It suits evenings, date nights, gifting, cooler weather and feminine fragrance styling. Buy Carolina Herrera perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Blackcurrant and mandarin. Heart Notes: Jasmine and bitter almond. Base Notes: Toffee and tonka bean. Scent Profile Good Girl Jasmine Absolute opens with juicy blackcurrant and mandarin before jasmine and bitter almond create a floral gourmand heart. Toffee and tonka bean add a sweet, warm and polished dry-down. Who Is It For? This Carolina Herrera women’s perfume is ideal for customers who enjoy floral fruity gourmand fragrances, jasmine, almond, toffee, tonka bean and sweet feminine warmth. When to Wear Daytime: Cooler-day wear, weekends, brunch and polished feminine styling. Evening: Dinners, date nights, celebrations and dressed-up occasions. Season: Best suited to autumn, winter and cooler New Zealand evenings. Occasion: A gifting-friendly Good Girl option for customers wanting a jasmine-led fragrance. Longevity & Sillage As an Eau de Parfum, Good Girl Jasmine Absolute is designed for a sweet floral gourmand scent impression. Longevity and projection can vary depending on skin chemistry, application, weather and storage conditions. More Carolina Herrera Good Girl Fragrances to Explore Carolina Herrera Good Girl Jasmine Absolute EDP 30ml — the same jasmine-led scent in a smaller size. Carolina Herrera Good Girl Jasmine Absolute EDP 80ml — the largest Jasmine Absolute size. Carolina Herrera Good Girl EDP 80ml — the iconic warm floral amber gourmand Good Girl scent. Similar Designer Fragrances Carolina Herrera Good Girl Blush Elixir EDP 80ml — a richer floral amber Good Girl option. Carolina Herrera Very Good Girl Elixir EDP 50ml — a cherry, rose and vanilla Good Girl direction. Women’s Perfume Collection — explore more feminine designer fragrances. Premium & Niche Alternatives Byredo La Tulipe EDP 100ml — a premium fresh floral fragrance. Byredo Rose Of No Man’s Land EDP 100ml — a premium rose-led alternative. Byredo Blanche EDP 100ml — a clean premium floral musk option. Explore More Fragrances Browse more Carolina Herrera perfumes , women’s perfumes , perfumes and fragrances and perfume gift sets from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Carolina Herrera Fragrance: Good Girl Jasmine Absolute Size: 50ml Concentration: Eau de Parfum Gender: Women Fragrance Family: Floral Fruity Gourmand Format: Spray Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Carolina Herrera Good Girl Jasmine Absolute EDP 50ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
       "source_name": "perfume-nz-shopify-suggest",
       "source_url": "https://www.perfumenz.co.nz/products/good-girl-jasmine-absolute-by-carolina-herrera-50ml-edp",
       "source_price": 179.99,
@@ -241766,5 +242242,10 @@
       ]
     }
   ],
-  "errors": []
+  "errors": [
+    {
+      "retailer_slug": "chemist-warehouse-nz",
+      "error": "chemist-warehouse-nz returned no usable product responses. Last error: HTTP 403 from www.chemistwarehouse.co.nz"
+    }
+  ]
 }
