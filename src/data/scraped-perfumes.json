@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T11:27:23.800Z",
-  "count": 5262,
+  "generated_at": "2026-12-07T12:45:01.821Z",
+  "count": 5275,
   "cheapest": {
     "brand": "VV Love",
     "name": "VV Love Hello Mist Body Mist 250ml",
@@ -3669,29 +3669,29 @@
     },
     {
       "brand": "VV Love",
-      "name": "VV Love Exotic EDP Charming Vanilla",
-      "size": null,
-      "size_ml": null,
-      "price": 5.99,
-      "price_per_100ml": null,
+      "name": "VV Love Body Mist Chestnut & Vanilla 150ml",
+      "size": "150ml",
+      "size_ml": 150,
+      "price": 8.99,
+      "price_per_100ml": 5.99,
       "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwe8ced173/images/hi-res/27/FB/R3103664_30.jpg?sw=292&sh=292",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw2773ea20/images/hi-res/5B/7D/R2935368_30.jpg?sw=292&sh=292",
       "description": null,
       "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-exotic-edp-charming-vanilla/R3103664.html",
-      "source_price": 5.99,
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-chestnut-vanilla-150ml/R2935368.html",
+      "source_price": 8.99,
       "source_count": 1,
       "sources": [
         {
           "retailer_slug": "the-warehouse",
           "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-exotic-edp-charming-vanilla/R3103664.html",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-chestnut-vanilla-150ml/R2935368.html",
           "brand": "VV Love",
-          "name": "VV Love Exotic EDP Charming Vanilla",
-          "size": null,
-          "price": 5.99,
+          "name": "VV Love Body Mist Chestnut & Vanilla 150ml",
+          "size": "150ml",
+          "price": 8.99,
           "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwe8ced173/images/hi-res/27/FB/R3103664_30.jpg?sw=292&sh=292"
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw2773ea20/images/hi-res/5B/7D/R2935368_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -8109,6 +8109,34 @@
       ]
     },
     {
+      "brand": "VV Love",
+      "name": "VV Love Exotic EDP Charming Vanilla",
+      "size": null,
+      "size_ml": null,
+      "price": 9.99,
+      "price_per_100ml": null,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwe8ced173/images/hi-res/27/FB/R3103664_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-exotic-edp-charming-vanilla/R3103664.html",
+      "source_price": 9.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-exotic-edp-charming-vanilla/R3103664.html",
+          "brand": "VV Love",
+          "name": "VV Love Exotic EDP Charming Vanilla",
+          "size": null,
+          "price": 9.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwe8ced173/images/hi-res/27/FB/R3103664_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
       "brand": "Daise",
       "name": "Daise Fragrance Body Mist Violet & Berry",
       "size": null,
@@ -9424,67 +9452,6 @@
     },
     {
       "brand": "MCoBeauty",
-      "name": "MCoBeauty Fragrance Mist No.2",
-      "size": null,
-      "size_ml": null,
-      "price": 10.99,
-      "price_per_100ml": null,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd0faa107/images/hi-res/1C/32/R2919954_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.3/R2919954.html",
-      "source_price": 10.99,
-      "source_count": 4,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.3/R2919954.html",
-          "brand": "MCoBeauty",
-          "name": "MCoBeauty Fragrance Mist No.3",
-          "size": null,
-          "price": 10.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd0faa107/images/hi-res/1C/32/R2919954_30.jpg?sw=292&sh=292"
-        },
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.2/R2919953.html",
-          "brand": "MCoBeauty",
-          "name": "MCoBeauty Fragrance Mist No.2",
-          "size": null,
-          "price": 21.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc97b5b29/images/hi-res/F7/0E/R2919953_30.jpg?sw=292&sh=292"
-        },
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.1/R2919952.html",
-          "brand": "MCoBeauty",
-          "name": "MCoBeauty Fragrance Mist No.1",
-          "size": null,
-          "price": 21.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd159b380/images/hi-res/4A/01/R2919952_30.jpg?sw=292&sh=292"
-        },
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.4/R2919955.html",
-          "brand": "MCoBeauty",
-          "name": "MCoBeauty Fragrance Mist No.4",
-          "size": null,
-          "price": 21.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw5473a159/images/hi-res/16/69/R2919955_30.jpg?sw=292&sh=292"
-        }
-      ]
-    },
-    {
-      "brand": "MCoBeauty",
       "name": "MCoBeauty Fragrance Mist Blissful Lychee",
       "size": null,
       "size_ml": null,
@@ -9938,7 +9905,7 @@
       "price": 29.99,
       "price_per_100ml": 12,
       "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dweb7a2147/images/hi-res/B5/E9/R2200643_30.jpg?sw=292&sh=292",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw8ef288ad/images/hi-res/B5/E9/R2200643_30.jpg?sw=292&sh=292",
       "description": null,
       "source_name": "the-warehouse-fragrance-page",
       "source_url": "https://www.thewarehouse.co.nz/p/victorias-secret-new-edition-coconut-passion-fragrance-mist-250ml/R2200643.html",
@@ -9954,7 +9921,7 @@
           "size": "250ml",
           "price": 29.99,
           "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dweb7a2147/images/hi-res/B5/E9/R2200643_30.jpg?sw=292&sh=292"
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw8ef288ad/images/hi-res/B5/E9/R2200643_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -11066,28 +11033,6 @@
         {
           "retailer_slug": "the-warehouse",
           "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.7-90ml/R2984875.html",
-          "brand": "MCoBeauty",
-          "name": "MCoBeauty Fragrance Mist No.7 90ml",
-          "size": "90ml",
-          "price": 10.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw4f15ef45/images/hi-res/81/D7/R2984875_40.jpg?sw=292&sh=292"
-        },
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.0-90ml/R2947854.html",
-          "brand": "MCoBeauty",
-          "name": "MCoBeauty Fragrance Mist No.0 90ml",
-          "size": "90ml",
-          "price": 10.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw1ff7f125/images/hi-res/96/E7/R2947854_30.jpg?sw=292&sh=292"
-        },
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
           "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.-10-90ml/R3032450.html",
           "brand": "MCoBeauty",
           "name": "MCoBeauty Fragrance Mist No. 10 90ml",
@@ -11205,6 +11150,28 @@
           "price": 15.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/14229044789278.jpg?v=1751555503"
+        },
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.0-90ml/R2947854.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.0 90ml",
+          "size": "90ml",
+          "price": 21.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw1ff7f125/images/hi-res/96/E7/R2947854_30.jpg?sw=292&sh=292"
+        },
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.7-90ml/R2984875.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.7 90ml",
+          "size": "90ml",
+          "price": 21.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw4f15ef45/images/hi-res/81/D7/R2984875_40.jpg?sw=292&sh=292"
         },
         {
           "retailer_slug": "unichem",
@@ -22080,6 +22047,67 @@
           "price": 5.49,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/C01837_1.jpg?v=1793128334"
+        }
+      ]
+    },
+    {
+      "brand": "MCoBeauty",
+      "name": "MCoBeauty Fragrance Mist No.2",
+      "size": null,
+      "size_ml": null,
+      "price": 21.99,
+      "price_per_100ml": null,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc97b5b29/images/hi-res/F7/0E/R2919953_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.2/R2919953.html",
+      "source_price": 21.99,
+      "source_count": 4,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.2/R2919953.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.2",
+          "size": null,
+          "price": 21.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc97b5b29/images/hi-res/F7/0E/R2919953_30.jpg?sw=292&sh=292"
+        },
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.3/R2919954.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.3",
+          "size": null,
+          "price": 21.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd0faa107/images/hi-res/1C/32/R2919954_30.jpg?sw=292&sh=292"
+        },
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.1/R2919952.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.1",
+          "size": null,
+          "price": 21.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd159b380/images/hi-res/4A/01/R2919952_30.jpg?sw=292&sh=292"
+        },
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.4/R2919955.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.4",
+          "size": null,
+          "price": 21.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw5473a159/images/hi-res/16/69/R2919955_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -64763,6 +64791,34 @@
       ]
     },
     {
+      "brand": "Tommy Bahama",
+      "name": "Maritime by Tommy Bahama 75ml EDC for Men",
+      "size": "75ml",
+      "size_ml": 75,
+      "price": 54.99,
+      "price_per_100ml": 73.32,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/tommy-bahama-maritime-75ml.png?v=1796602800",
+      "description": "Maritime by Tommy Bahama 75ml Eau De Cologne Spray for Men Drawing inspiration from the pleasure of sailing, Maritime is an ode to the dynamism and power of the sea. A fresh, invigorating fragrance for the spirited explorer, the new fragrance blends aromatic botanicals with intriguing complexity for a scent that evokes warm trade winds over crystal clear waters. Designer: Tommy Bahama Year Introduced: 2016 Type: EDC Category: Men Fragrance Notes: This captivating scent draws in the wearer with zesty top notes of citrusy bergamot, sweet lavender, fresh pink pepper, and clary sage, followed by a floral bouquet of water lily, jasmine, violet leaf, geranium, and ambergris. The fragrance is rounded out with cedarwood, sandalwood, musk, and moss, to create a long-lasting and invigorating scent reminiscent of sea air. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/maritime-by-tommy-bahama-75ml-edc-for-men",
+      "source_price": 54.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/maritime-by-tommy-bahama-75ml-edc-for-men",
+          "brand": "Tommy Bahama",
+          "name": "Maritime by Tommy Bahama 75ml EDC for Men",
+          "size": "75ml",
+          "price": 54.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/tommy-bahama-maritime-75ml.png?v=1796602800"
+        }
+      ]
+    },
+    {
       "brand": "Britney Spears",
       "name": "BRITNEY SPEARS FESTIVE FANTASY 30ML EDT",
       "size": "30ml",
@@ -75223,6 +75279,34 @@
       ]
     },
     {
+      "brand": "Others",
+      "name": "Jean Marie Farina by Roger & Gallet 100ml EDC",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 79.99,
+      "price_per_100ml": 79.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/roger-gallet-jean-marie-farina.png?v=1796605305",
+      "description": "Jean Marie Farina by Roger & Gallet 100ml Eau De Cologne Spray The original Eau de Cologne, the legendary perfect balance between the dazzling freshness of citrusy notes and the elegance of aromatics. Unchanged since its creation in 1806, the Jean Marie Farina Eau de Cologne combines the distilled essences of 13 medicinal plants known for their wellbeing properties for body and mind. Designer: Roger & Gallet Year Introduced: 1806 Type: EDC Category: Unisex Fragrance Notes: This fragrance has something timeless, eternal and moving. The Jean Marie Farina Eau de Cologne offers a reunion with oneself, it is an immersion in a delicious and invigorating feeling of well-being that you could never get tired of. In 1806, Jean Marie Farina created a fragrance with unprecedented Mediterranean freshness, combining for the first time the dazzling freshness of citrus essences with the elegance of aromatics. A kept secret scent which in an instant, will put out of fashion all the others. Petit grain, lavender, rosemary, thyme, enriched with lemon essential oils, give Jean Marie Farina Eau de Cologne a unique freshness that you want to gorge yourself on. Its new bottle adorned with gold and an invigorating red bears the traditional signature of Jean Marie Farina. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/jean-marie-farina-by-roger-gallet-100ml-edc",
+      "source_price": 79.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/jean-marie-farina-by-roger-gallet-100ml-edc",
+          "brand": "Others",
+          "name": "Jean Marie Farina by Roger & Gallet 100ml EDC",
+          "size": "100ml",
+          "price": 79.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/roger-gallet-jean-marie-farina.png?v=1796605305"
+        }
+      ]
+    },
+    {
       "brand": "Delta Goodrem",
       "name": "Dream by Delta Goodrem EDP 30ml",
       "size": "30ml",
@@ -84390,6 +84474,34 @@
       ]
     },
     {
+      "brand": "Mont Blanc",
+      "name": "Montblanc Emblem EDT Men 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 89.99,
+      "price_per_100ml": 89.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/montblanc-emblem-eau-de-toilette-100ml_500x_4ba338d0-5a96-4ab5-952e-99ae90ce6f12.webp?v=1765937794",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/montblanc-emblem-edt-spray-100ml",
+      "source_price": 89.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/montblanc-emblem-edt-spray-100ml",
+          "brand": "Mont Blanc",
+          "name": "Montblanc Emblem EDT Men 100ml",
+          "size": "100ml",
+          "price": 89.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/montblanc-emblem-eau-de-toilette-100ml_500x_4ba338d0-5a96-4ab5-952e-99ae90ce6f12.webp?v=1765937794"
+        }
+      ]
+    },
+    {
       "brand": "Delta Goodrem",
       "name": "Delta By Delta Goodrem EDP 30ml for Women",
       "size": "30ml",
@@ -85668,34 +85780,6 @@
           "price": 94.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_3_fd616628-46f6-42ac-9c18-2f8e52290cbe.jpg?v=1773003743"
-        }
-      ]
-    },
-    {
-      "brand": "Mont Blanc",
-      "name": "Montblanc Emblem EDT Men 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 94.99,
-      "price_per_100ml": 94.99,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/montblanc-emblem-eau-de-toilette-100ml_500x_4ba338d0-5a96-4ab5-952e-99ae90ce6f12.webp?v=1765937794",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/montblanc-emblem-edt-spray-100ml",
-      "source_price": 94.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/montblanc-emblem-edt-spray-100ml",
-          "brand": "Mont Blanc",
-          "name": "Montblanc Emblem EDT Men 100ml",
-          "size": "100ml",
-          "price": 94.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/montblanc-emblem-eau-de-toilette-100ml_500x_4ba338d0-5a96-4ab5-952e-99ae90ce6f12.webp?v=1765937794"
         }
       ]
     },
@@ -131927,7 +132011,7 @@
       "price_per_100ml": 179.99,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/marc-daisy-wild-eau-so-extra.png?v=1785897355",
-      "description": "Daisy Wild Eau So Extra by Marc Jacobs 100ml Eau De Parfum Spray for Women Embrace the untamed beauty of nature with Daisy Wild Eau So Extra Eau de Parfum, a scent as free-spirited as a wildflower bouquet. This fragrance blends the unexpected scent of Chocolate Daisy, a real flower with a naturally rich, chocolatey floral aroma, with creamy Banana and radiant Pear Nectar for a vibrant, fruity twist. Designer: Marc Jacobs Year Introduced: 2026 Type: EDP Category: Women Fragrance Notes: Playful and wild, Marc Jacobs Daisy Wild Eau So Extra Eau de Parfum blends the rare chocolatey floral of a real Chocolate Daisy with creamy Banana, juicy Pear Nectar, and a warm swirl of Vanilla and Amber. A floral gourmand that feels youthful, joyful, and effortlessly sophisticated capturing the sweetness of nostalgia and the thrill of the unexpected. Marc Jacobs Daisy Wild Eau So Extra adds an extra layer of sophistication through its cap and bottle design. Taking inspiration from a wildflower bouquet now blooming in vibrant shades, the bottle is crowned in a mix of yellow, pink, purple, and green flowers, while playful stems remain, peeking through a bottle in a deeper-shade and adorned with a gold logo. The result is a bottle and cap that feel precious and elevated, yet still playful and spirited. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings",
+      "description": null,
       "source_name": "perfume-nz-shopify-suggest",
       "source_url": "https://www.perfumenz.co.nz/products/daisy-wild-eau-so-extra-by-marc-jacobs-100ml-edp",
       "source_price": 179.99,
@@ -141603,7 +141687,7 @@
       "price_per_100ml": 194.99,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/carolina-bad-boy-cobalt-absolute.png?v=1785893743",
-      "description": "Bad Boy Cobalt Absolute by Carolina Herrera 100ml Eau De Parfum Absolute Spray for Men Bad Boy Cobalt Absolute is the most luxurious and seductive Bad Boy yet. This daring fragrance explores a deeper expression of modern masculinity, where smooth refinement meets magnetic intensity. Rich, sensual and unapologetically bold, it captures the strength of Bad Boy with an elevated, more opulent signature. Designer: Carolina Herrera Year Introduced: 2025 Type: EDP Category: Men Fragrance Notes: Bad Boy Cobalt Absolute is seduction at full power. Sleek, smoldering and impossible to resist, he’s not trying to be sexy – he just is. Charged with intensity, he’s Cobalt turned all the way up. Bad Boy Cobalt Absolute opens with the freshness of blue lavender and blue sage, balanced by the mineral richness of white truffle. As the fragrance deepens, the base notes become a masterclass in sensuality – golden vanilla and oakwood linger on the skin, radiating warmth, confidence and masculine sophistication. The iconic lightning bolt is reimagined in deep cobalt blue, pulsing with electric energy and adorned with a golden ridged plate – a sculptural detail that catches the light with dramatic precision. It’s the most ornate design in the Bad Boy collection to date, a striking symbol of sophistication and modern luxury. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "description": "Bad Boy Cobalt Absolute deepens the contrasts of masculinity that define every Bad Boy fragrance, where strength meets sensitivity and power meets elegance, creating a richer, more sophisticated expression of luxury and sensuality.",
       "source_name": "perfume-nz-shopify-suggest",
       "source_url": "https://www.perfumenz.co.nz/products/bad-boy-cobalt-absolute-by-carolina-herrera-100ml-edp",
       "source_price": 194.99,
@@ -150146,7 +150230,7 @@
       "price_per_100ml": 206.65,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/jean-paul-le-male-in-blue.png?v=1785896694",
-      "description": "Le Male In Blue by Jean Paul Gaultier 75ml Eau De Parfum Spray for Men In deep blue, the Gaultier sailor charts a new course. Le Male In Blue, a new wave in a limited edition that turns the tides. Clad in metallic blue streaked with translucent black, it becomes a mighty wave ready to rock the boat. The wave unfolds, carried by its spicy aromatic trail. Iconic lavender is swept away by a blue intensity. Metallic anise flares like a sail thrown to the wind, its strength sealed in by profoundly potent benzoin. So, who will tame this wave, divert it and make it an object of legend? Only a true sailor is up to the task. Le Male In Blue: a limited edition for those who face the wave without backing down. Designer: Jean Paul Gaultier Year Introduced: 2026 Type: EDP Category: Men Fragrance Notes: Le Male In Blue surges straight ahead. Its spicy aromatic trail charts the course and invokes the wave. Iconic lavender makes the first move, before being swept away by the blue intensity. Invigorating metallic anise flares like a sail thrown to the wind, its strength sealed in by deep benzoin. This is a fragrance tailored to the dauntless sailor. The iconic silhouette is clad in deep, metallic blue with translucent streaks of black, molded directly onto the glass. Its transparent, marine-inspired forms hint at the strength that lies beneath. Le Male In Blue does not follow the wave; it calls it forth. Bathed in an intense hue of blue, the slightest movement beckons us to dive in. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "description": "Jean Paul Gaultier Le Male In Blue EDP 75ml for Men Jean Paul Gaultier Le Male In Blue EDP 75ml for Men is a 2026 limited-edition spicy aromatic Eau de Parfum built around blue lavender, a metallic anise accord and deep benzoin. It gives the iconic Le Male style a bolder blue character, balancing aromatic freshness with smooth resinous warmth. This 75ml Eau de Parfum suits men who enjoy lavender-led fragrances with a distinctive spicy edge and a warm, confident dry-down. Its fresh-to-warm profile works for daytime, evenings, social occasions and signature wear, particularly through spring, autumn and cooler summer evenings. Shop Jean Paul Gaultier perfumes from Gadgets Online NZ, a New Zealand-owned retailer operating since 2008, with our Onehunga, Auckland store, NZ-wide delivery and Auckland pickup when stock and order status allow. This fragrance is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Key Aromatic Note: Blue lavender. Spicy Accord: Anise accord. Warm Base Note: Benzoin. Scent Profile Le Male In Blue opens with the familiar aromatic clarity of lavender, intensified by a cool blue character. Metallic anise adds a crisp spicy twist before deep benzoin anchors the composition with smooth, resinous warmth. The result is spicy, aromatic and confident without losing the recognisable Le Male identity. Who Is It For? This Jean Paul Gaultier men’s perfume is recommended for customers who enjoy aromatic lavender fragrances, modern spice and warm benzoin. It is a strong choice for Le Male fans wanting a limited-edition Eau de Parfum with a fresher, more streamlined direction. When to Wear Daytime: Work, weekends, travel and polished casual wear. Evening: Dinners, dates, social events and relaxed nights out. Season: Well suited to spring, autumn and cooler summer evenings in New Zealand. Occasion: Everyday signature wear, gifting and limited-edition collecting. Longevity & Sillage As an Eau de Parfum with lavender, anise and benzoin, Le Male In Blue is designed to offer a defined aromatic trail with warm depth. Longevity and projection can vary depending on skin chemistry, application, weather and storage conditions. More Jean Paul Gaultier Fragrances to Explore Jean Paul Gaultier Le Male Le Parfum EDP Intense 125ml — a smooth amber-woody Le Male interpretation with cardamom and vanilla. Jean Paul Gaultier Le Male Elixir Parfum 125ml — a warmer, sweeter Le Male direction with rich intensity. Jean Paul Gaultier Ultra Male EDT Intense 125ml — a bold aromatic-sweet option with strong evening character. Similar Designer Fragrances Dior Sauvage EDP 100ml — a fresh spicy aromatic Eau de Parfum with warm vanilla depth. Chanel Bleu De Chanel EDP 100ml — a refined woody aromatic fragrance with polished versatility. Yves Saint Laurent Y EDP 100ml — a modern aromatic fougère with crisp freshness and woody warmth. Premium & Niche Alternatives Nishane Hacivat X Extrait de Parfum 50ml — a bright premium citrus-chypre woody alternative. Parfums de Marly Layton EDP 125ml — a premium aromatic fragrance with lavender, fruit and warm vanilla character. Xerjoff Naxos EDP 100ml — a luxurious lavender-led aromatic fragrance with honeyed warmth. Explore More Fragrances Browse more Jean Paul Gaultier perfumes , men’s perfumes and perfumes and fragrances from Gadgets Online NZ. Why Buy From Gadgets Online NZ? New Zealand-owned retailer operating since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Jean Paul Gaultier Fragrance: Le Male In Blue Size: 75ml Concentration: Eau de Parfum Gender: Men Fragrance Family: Spicy Aromatic Launch Year: 2026 Format: Retail spray bottle Edition: Limited Edition Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Jean Paul Gaultier Le Male In Blue EDP 75ml retail spray bottle with presentation tin Fragrance Care Tips Apply to pulse points such as the wrists, neck and behind the ears. Avoid rubbing the fragrance after application, as this can affect how the scent develops. Store the bottle in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on skin chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
       "source_name": "perfume-nz-shopify-suggest",
       "source_url": "https://www.perfumenz.co.nz/products/le-male-in-blue-by-jean-paul-gaultier-75ml-edp",
       "source_price": 154.99,
@@ -151897,7 +151981,7 @@
       ]
     },
     {
-      "brand": "YVES SAINT LAURENT",
+      "brand": "Yves Saint Laurent",
       "name": "Yves Saint Laurent Y EDP Intense Men 100ml",
       "size": "100ml",
       "size_ml": 100,
@@ -151915,7 +151999,7 @@
           "retailer_slug": "bargain-chemist",
           "source_name": "bargain-chemist-shopify-suggest",
           "source_url": "https://www.bargainchemist.co.nz/products/ysl-y-intense-edp-100ml",
-          "brand": "YVES SAINT LAURENT",
+          "brand": "Yves Saint Laurent",
           "name": "Yves Saint Laurent Y EDP Intense Men 100ml",
           "size": "100ml",
           "price": 209.99,
@@ -160829,6 +160913,34 @@
           "price": 229.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/22e8d9f4-cd8c-42d0-a51c-828ca64cc1f4.jpg?v=1780688370"
+        }
+      ]
+    },
+    {
+      "brand": "Yves Saint Laurent",
+      "name": "Yves Saint Laurent Myself EDP 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 229.99,
+      "price_per_100ml": 229.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/3614273852814.jpg?v=1794774945",
+      "description": "The new masculine refillable fragrance by Yves Saint Laurent. WHAT IT IS The expression of the man you are, with all your nuances. A statement of modern masculinity, embracing all his facets and emotions. The first YSL BEAUTY woody floral for a contrasted trail of modernity. At first, a fresh & vibrant accord made of bergamot heart from Calabria and vert de bergamot. At heart, a raw & beating orange blossom absolute heart from Tunisia crafted for YSL beauty. At last, a sensual & textured woods accord made of Indonesian patchouli heart and Ambrofix. WHAT IT DOES A YSL silhouette in a bottle. Sleek. Fluid. A black lacquered monolith in nuances where you can see yourself. At its heart, embedded in the glass, is the iconic YSL Cassandre logotype. YSL Beauty is committed to reducing its impact on the environment. All formats of MYSLF are refillable, allowing for less packaging material. For light intensity: Spray in a cloud around your head and shoulders, let the fragrance fall gently around you. For medium intensity: Spray in a Y-shape across your body, beginning at one shoulder and finishing at the other. If you are wearing jewellery it is a great alternative to spraying your neck. For added intensity: Apply perfume directly to your pulse points and / or hot spots (wrist, inner elbow and lower neck). Here the heat of your body will allow the fragrance to reveal its full trail. Include shoulders and back to intensify your perfume trail. Flammable until dry. Keep away from flames and heat. Avoid applying near the eyes. In case of contact, rinse them immediately and thoroughly. . ?",
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/yves-saint-laurent-myself-edp-100ml",
+      "source_price": 229.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/yves-saint-laurent-myself-edp-100ml",
+          "brand": "Yves Saint Laurent",
+          "name": "Yves Saint Laurent Myself EDP 100ml",
+          "size": "100ml",
+          "price": 229.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/3614273852814.jpg?v=1794774945"
         }
       ]
     },
@@ -172959,6 +173071,90 @@
       ]
     },
     {
+      "brand": "Others",
+      "name": "Resala by Arabian Oud 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 264.99,
+      "price_per_100ml": 264.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/arabian-oud-resala.png?v=1796612075",
+      "description": "Resala by Arabian Oud 100ml Eau De Parfum Spray A journey through the sweetness of Arabian Elegance. Experience the enchanting blend of traditional Arabian notes in Resala. This luxurious fragrance captures the spirit of timeless elegance, making it perfect for any occasion. Designer: Arabian Oud Year Introduced: 2018 Type: EDP Category: Unisex Fragrance Notes: Like a love letter to the Orient, this modern fragrance blends opulent saffron, rich oud, and dark chocolate, creating a scent that speaks directly to the heart. The woody composition is elegantly rounded off with a touch of vanilla, adding a subtle sweetness that completes this bold and confident aroma. Resala is much more than just a fragrance, it's a sensory experience that transports you to faraway lands, awakening unique memories and emotions with every spray. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/resala-by-arabian-oud-100ml-edp",
+      "source_price": 264.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/resala-by-arabian-oud-100ml-edp",
+          "brand": "Others",
+          "name": "Resala by Arabian Oud 100ml EDP",
+          "size": "100ml",
+          "price": 264.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/arabian-oud-resala.png?v=1796612075"
+        }
+      ]
+    },
+    {
+      "brand": "Others",
+      "name": "Scherzo by Miller Harris 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 264.99,
+      "price_per_100ml": 264.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/miller-harris-scherzo.png?v=1796609282",
+      "description": "Scherzo by Miller Harris 100ml Eau De Parfum Spray Scherzo Eau de Parfum recreates the heady glamour of 1930s French Riviera. It is named after the musical term, meaning a small musical composition, often vigorous and playful in nature. Launched in 2018, Scherzo fragrance is inspired by a passage of text in F. Scott Fitzgerald’s Tender is the Night. The resulting perfume has gone on to become an instant classic and a global bestseller bursting with fruits, flowers and shimmering sunshine. Designer: Miller Harris Year Introduced: 2018 Type: EDP Category: Unisex Fragrance Notes: An intensely vibrant scent, full of colour, depth and a rush of sweetness, Scherzo captures a multitude of blooms: dark red rose, clouds of peony, sunny yellow narcissus and crisp white pittosporum. The sweetness of tangerine is offset by the intoxicating purple richness of davana, which adds a twist of liquor to the scent. The base shimmers with oud, earthy patchouli and a sprinkling of sugar to capture the feeling of a confectioner’s window. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/scherzo-by-miller-harris-100ml-edp",
+      "source_price": 264.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/scherzo-by-miller-harris-100ml-edp",
+          "brand": "Others",
+          "name": "Scherzo by Miller Harris 100ml EDP",
+          "size": "100ml",
+          "price": 264.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/miller-harris-scherzo.png?v=1796609282"
+        }
+      ]
+    },
+    {
+      "brand": "Others",
+      "name": "Tea Tonique by Miller Harris 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 264.99,
+      "price_per_100ml": 264.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/miller-harris-tea-tonique.png?v=1796612671",
+      "description": "Tea Tonique by Miller Harris 100ml Eau De Parfum Spray Tea Tonique is inspired by a trip to a tea plantation: early morning mist rolling over rows of neatly planted shrubs. Leaving the busy noisy city behind and imagine yourself early morning in a beautiful, limitless tea plantation. As night gives way to dawn you stand with your bare feet gently damp with dew, gazing out calmly observing the delicate mists rising. You bend down and pick a small bunch of aromatic leaves, gently rubbing them in your hands then inhaling the uplifting fragrance. Designer: Miller Harris Year Introduced: 2015 Type: EDP Category: Unisex Fragrance Notes: Like a morning mist over a tea plantation, sparkling with citrus freshness and the coolness of green leaves. Tea Tonique captivates the senses. An infusion of Italian bergamot and floral earl grey, the earthy intensity of maté and the smoky facets of birch give Tea Tonique its unique character . A truly masterful and instantly uplifting tea fragrance, Tea Tonique is inspired by a trip to a tea plantation: early morning mist rolling over rows of neatly planted shrubs, bringing with it a sparkling and refreshing zest from the crisp leaves. The cooling spice of nutmeg provides contrast to this delicate and uplifting perfume. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/tea-tonique-by-miller-harris-100ml-edp",
+      "source_price": 264.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/tea-tonique-by-miller-harris-100ml-edp",
+          "brand": "Others",
+          "name": "Tea Tonique by Miller Harris 100ml EDP",
+          "size": "100ml",
+          "price": 264.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/miller-harris-tea-tonique.png?v=1796612671"
+        }
+      ]
+    },
+    {
       "brand": "Jimmy Choo",
       "name": "Jimmy Choo I Want Choo With Love 60ml",
       "size": "60ml",
@@ -181748,6 +181944,34 @@
       ]
     },
     {
+      "brand": "Others",
+      "name": "Madawi by Arabian Oud 90ml EDP",
+      "size": "90ml",
+      "size_ml": 90,
+      "price": 264.99,
+      "price_per_100ml": 294.43,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/arabian-oud-madawi.png?v=1796607345",
+      "description": "Madawi by Arabian Oud 90ml Eau De Parfum Spray Indulge in the exquisite blend of velvety florals and warm amber, capturing the essence of grace and sophistication. Madawi envelops you in a regal aura, celebrating the beauty of femininity with every enchanting spritz. Designer: Arabian Oud Year Introduced: 2017 Type: EDP Category: Unisex Fragrance Notes: This fragrance embodies timeless elegance, blending the rich scents of the East and West in perfect harmony. Its enduring base of seductive musk and wild rose evokes deep romance, while vibrant top notes of peach and fruity flowers bring a fresh, modern twist. The result is a captivating and irresistible fragrance that appeals to all. Conceived by Sheikh Abdulaziz Al-Jasser, the visionary founder of Arabian Oud, Madawi was crafted as a heartfelt tribute to his mother. It captures the authenticity of the past while immersing you in the present with its every detail. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/madawi-by-arabian-oud-90ml-edp",
+      "source_price": 264.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/madawi-by-arabian-oud-90ml-edp",
+          "brand": "Others",
+          "name": "Madawi by Arabian Oud 90ml EDP",
+          "size": "90ml",
+          "price": 264.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/arabian-oud-madawi.png?v=1796607345"
+        }
+      ]
+    },
+    {
       "brand": "Chanel",
       "name": "Coco Chanel by Chanel 100ml EDT for Women",
       "size": "100ml",
@@ -184435,6 +184659,34 @@
           "price": 149.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/87384/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Giorgio Armani",
+      "name": "Power Of You by Giorgio Armani 50ml EDP",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 149.99,
+      "price_per_100ml": 299.98,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/armani-power-of-you-50ml_25063d47-0fa6-46aa-a86b-9bc5b2876d80.png?v=1796596689",
+      "description": "Power Of You by Giorgio Armani 50ml Eau De Parfum Spray for Women Power Of You Eau de Parfum embodies a new and irresistible gourmand temptation, transforming the meeting of a fresh, tangy passion fruit accord and warm, sensual vanilla into an intense and enveloping olfactory experience. The juicy vibrancy of the fruit blends with the creamy softness of vanilla, creating a luminous and sophisticated trail. A composition designed for a magnetic and determined woman, able to assert her presence and command the moment with natural confidence. Designer: Giorgio Armani Year Introduced: 2026 Type: EDP Category: Women Fragrance Notes: As the fragrance opens, it unveils the vibrant, captivating maracuja-passion fruit accord, evoking the fruit's purest essence. At the very heart of the composition, the fragrance finds its radiant soul, a transparent frangipani accord reverberates through the fragrance. A profound, sensual depth then emerges. Creamy, addictive vanilla absolute from Madagascar, is beautifully woven with the nuanced, caramel-like sweetness of benzoin resinoid. More than a scent, a fragrance that instantly owns the space of its radiant halo, inspiring others to embrace their own power to light up the room. Power of You, a day to night Exotic Radiance. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/power-of-you-by-giorgio-armani-50ml-edp",
+      "source_price": 149.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/power-of-you-by-giorgio-armani-50ml-edp",
+          "brand": "Giorgio Armani",
+          "name": "Power Of You by Giorgio Armani 50ml EDP",
+          "size": "50ml",
+          "price": 149.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/armani-power-of-you-50ml_25063d47-0fa6-46aa-a86b-9bc5b2876d80.png?v=1796596689"
         }
       ]
     },
@@ -191806,7 +192058,7 @@
       "price_per_100ml": 329.98,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/jean-paul-la-belle-rosea-50ml.png?v=1785894266",
-      "description": "La Belle Rosea by Jean Paul Gaultier 50ml Eau De Parfum Spray for Women La Belle Rosea emerges radiant, her bare chest adorned with a golden rose and a garnet stone. Each glimmer reflects endlessly, elusive and captivating. Yet it is her trail that bewilders most. The freshness of an aquatic accord glides across her skin. Then a peony accord opens, luminous, cut like a precious gem. Finally, vanilla unfolds, sensual. A floral-aquatic fragrance like a jewel that enhances the skin and draws every gaze. Designer: Jean Paul Gaultier Year Introduced: 2026 Type: EDP Category: Women Fragrance Notes: In a sublimated Garden of Eden, La Belle Rosea appears — free, radiant. She steps forward with confidence, draped in a precious trail. A floral-aquatic fragrance, faceted like a jewel. From the very first notes, a crystal-clear freshness glides across the skin, carried by a crystalline aquatic accord. Then a peony accord unfolds — dazzling, cut like a precious gem. Finally, vanilla blossoms, sensual and captivating. A floral-aquatic fragrance that embraces the skin without ever letting go. Magnetic, La Belle Rosea shines without ever apologising. La Belle Rosea reveals her curves in a precious bottle, lit by the gleam of a pink-orange juice. Her naked silhouette is adorned with a golden floral jewel, set with a garnet stone. A sculptural creation, sensual and provocative. Her case? A rose-toned metal box engraved with golden scrolls and crowned by a garnet stone. An object of desire, guarding a radiant fragrance, ready to unleash La Belle’s blazing sensuality. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "description": "Jean Paul Gaultier La Belle Rosea EDP 50ml for Women Jean Paul Gaultier La Belle Rosea EDP 50ml for Women is a floral aquatic fragrance that combines sparkling aquatic notes and bergamot with peony, rose and violet before settling into vanilla, musk and cedarwood. The opening feels crystalline and refreshing, while the floral heart adds romantic softness and the base creates warmth and sensual depth. La Belle Rosea balances watery freshness with luminous flowers and a smooth musky-vanilla dry-down. This 50ml Eau de Parfum is well suited to women who enjoy modern designer fragrances with an airy opening, floral elegance and polished day-to-evening versatility. Buy Jean Paul Gaultier perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Aquatic notes and bergamot. Heart Notes: Peony, rose and violet. Base Notes: Vanilla, musk and cedarwood. Scent Profile La Belle Rosea opens with clear aquatic freshness and bright bergamot. Peony, rose and violet then create a soft, romantic floral heart before vanilla, musk and cedarwood settle into a warm, smooth and gently woody base. The overall profile is aquatic, floral, musky and softly sweet. Who Is It For? This Jean Paul Gaultier women’s perfume is ideal for customers who enjoy aquatic freshness, peony, rose, violet, vanilla and musk. It is a strong choice for someone seeking a fresher La Belle interpretation with modern floral character in a versatile 50ml format. When to Wear Daytime: Work, lunches, weekends, travel and polished everyday wear. Evening: Dates, dinners, celebrations and social occasions. Season: Especially suited to spring and summer, with versatility through mild autumn weather. Occasion: Signature scent wear, fragrance rotation and gifting. Longevity & Sillage As an Eau de Parfum built around aquatic notes, bergamot, soft florals, vanilla, musk and cedarwood, La Belle Rosea is designed to create a luminous fresh-floral impression before settling into a smooth and softly enveloping trail. Longevity and projection can vary depending on skin chemistry, application, weather and storage conditions. More Jean Paul Gaultier La Belle Fragrances to Explore Jean Paul Gaultier La Belle Rosea EDP 100ml — the same floral-aquatic fragrance in a larger presentation. Jean Paul Gaultier La Belle EDP 50ml — the original pear-and-vanilla gourmand signature. Jean Paul Gaultier La Belle Paradise Garden EDP 50ml — a blue lotus, iris and vanilla interpretation. Similar Designer Fragrances Carolina Herrera Good Girl Blush EDP 80ml — bergamot, peony, ylang-ylang and vanilla closely reflect Rosea’s bright floral softness. Carolina Herrera Very Good Girl EDP 80ml — litchi, redcurrant, rose, vanilla and vetiver offer a richer rose-led interpretation. Giorgio Armani My Way Nectar EDP 90ml — pear, citrus, tuberose, orange blossom, vanilla and musk provide a bright floral-fruity alternative with a soft base. Premium & Niche Alternatives Chanel Chance Eau Tendre EDP 50ml — grapefruit, quince, rose, jasmine and musk offer a refined airy floral-fruity direction. Chanel Chance EDP 100ml — pink pepper, jasmine, iris, musk, patchouli and vanilla provide a more structured premium floral interpretation. Byredo Blanche EDP 100ml — violet, peony, musk and woods provide a clean niche floral-musk alternative. Explore More Fragrances Browse more Jean Paul Gaultier perfumes , women’s perfumes , perfumes and fragrances and perfume gift sets from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Jean Paul Gaultier Fragrance: La Belle Rosea Size: 50ml Concentration: Eau de Parfum Gender: Women Fragrance Family: Floral Aquatic Format: Spray Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Jean Paul Gaultier La Belle Rosea EDP 50ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
       "source_name": "perfume-nz-shopify-suggest",
       "source_url": "https://www.perfumenz.co.nz/products/la-belle-rosea-by-jean-paul-gaultier-50ml-edp",
       "source_price": 164.99,
@@ -211659,12 +211911,23 @@
       "price_per_100ml": 406,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jean_Paul_Gaultier_Divine_Couture_EDP_50ml.jpg?v=1781828221",
-      "description": "Jean Paul Gaultier Divine Couture EDP 50ml for Women Jean Paul Gaultier Divine Couture EDP 50ml for Women is a vibrant floral fruity gourmand fragrance that layers juicy raspberry and bright citrus over luminous solar notes, ylang-ylang, jasmine and creamy meringue before settling into vanilla, amber, benzoin and coumarin. The opening feels colourful and sparkling, while the dry-down becomes smoother, sweeter and more enveloping. Raspberry gives Divine Couture its distinctive fruit character, jasmine and ylang-ylang add floral radiance, and meringue with vanilla creates the fragrance’s polished gourmand signature. This 50ml Eau de Parfum is well suited to women who enjoy expressive designer fragrances with fruit, florals and creamy sweetness. Buy Jean Paul Gaultier perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Mount Eden, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Raspberry, citruses and bergamot. Heart Notes: Solar notes, ylang-ylang, jasmine and meringue. Base Notes: Vanilla, amber, benzoin and coumarin. Scent Profile Divine Couture opens with juicy raspberry, citrus and bergamot, creating a bright and immediately fruity first impression. Solar notes, ylang-ylang and jasmine bring luminosity through the heart, while meringue adds a creamy gourmand texture. Vanilla, amber, benzoin and coumarin settle into a smooth, warm and softly sweet base. The overall profile is fruity, floral, radiant and gourmand. Who Is It For? This Jean Paul Gaultier women’s perfume is ideal for customers who enjoy raspberry, jasmine, ylang-ylang, meringue, vanilla and amber. It is a strong choice for someone seeking a playful yet polished designer fragrance with a bright fruit opening and a creamy finish in a versatile 50ml format. When to Wear Daytime: Weekends, lunches, celebrations and confident everyday wear. Evening: Dinners, date nights, parties and social occasions. Season: Versatile through spring, autumn and winter, with lighter application in warmer weather. Occasion: Signature scent wear, fragrance rotation and gifting. Longevity & Sillage As an Eau de Parfum built around raspberry, solar florals, jasmine, meringue, vanilla, amber and benzoin, Divine Couture is designed to create a vivid fruity-floral impression before settling into a creamy and softly enveloping trail. Longevity and projection can vary depending on skin chemistry, application, weather and storage conditions. More Jean Paul Gaultier Divine Fragrances to Explore Jean Paul Gaultier Divine Couture EDP 100ml — the same fruity floral-gourmand fragrance in a larger presentation. Jean Paul Gaultier Divine EDP 50ml — the original luminous floral-gourmand Divine signature. Jean Paul Gaultier Divine Le Parfum EDP Intense 50ml — a warmer solar-floral interpretation with amber and benzoin. Similar Designer Fragrances Carolina Herrera Good Girl Blush Elixir EDP 80ml — bergamot, ylang-ylang, rose, vanilla and patchouli offer a similarly rich floral-gourmand direction. Giorgio Armani My Way Nectar EDP 90ml — pear, citrus, tuberose, orange blossom, vanilla and musk provide a bright fruity-floral alternative. Carolina Herrera Good Girl EDP 80ml — jasmine, tuberose, tonka bean and cacao create a deeper floral-gourmand interpretation for evening wear. Premium & Niche Alternatives Creed Delphinus EDP 100ml — iris, almond, incense, vanilla, tonka bean and leather provide a refined niche floral-gourmand alternative. Chanel Coco Mademoiselle Intense EDP 100ml — citrus, rose, jasmine, patchouli, vanilla and tonka bean provide a deeper premium gourmand-floral finish. Chanel Allure EDP 100ml — citrus, peach, jasmine, rose, vanilla and sandalwood create a polished premium fruity-floral amber direction. Explore More Fragrances Browse more Jean Paul Gaultier perfumes , women’s perfumes , perfumes and fragrances and perfume gift sets from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Mount Eden, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Jean Paul Gaultier Fragrance: Divine Couture Size: 50ml Concentration: Eau de Parfum Gender: Women Fragrance Family: Floral Fruity Gourmand Format: Spray Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Jean Paul Gaultier Divine Couture EDP 50ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
+      "description": "Jean Paul Gaultier Divine Couture EDP 50ml for Women Jean Paul Gaultier Divine Couture EDP 50ml for Women is a vibrant floral fruity gourmand fragrance that layers juicy raspberry and bright citrus over luminous solar notes, ylang-ylang, jasmine and creamy meringue before settling into vanilla, amber, benzoin and coumarin. The opening feels colourful and sparkling, while the dry-down becomes smoother, sweeter and more enveloping. Raspberry gives Divine Couture its distinctive fruit character, jasmine and ylang-ylang add floral radiance, and meringue with vanilla creates the fragrance’s polished gourmand signature. This 50ml Eau de Parfum is well suited to women who enjoy expressive designer fragrances with fruit, florals and creamy sweetness. Buy Jean Paul Gaultier perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Raspberry, citruses and bergamot. Heart Notes: Solar notes, ylang-ylang, jasmine and meringue. Base Notes: Vanilla, amber, benzoin and coumarin. Scent Profile Divine Couture opens with juicy raspberry, citrus and bergamot, creating a bright and immediately fruity first impression. Solar notes, ylang-ylang and jasmine bring luminosity through the heart, while meringue adds a creamy gourmand texture. Vanilla, amber, benzoin and coumarin settle into a smooth, warm and softly sweet base. The overall profile is fruity, floral, radiant and gourmand. Who Is It For? This Jean Paul Gaultier women’s perfume is ideal for customers who enjoy raspberry, jasmine, ylang-ylang, meringue, vanilla and amber. It is a strong choice for someone seeking a playful yet polished designer fragrance with a bright fruit opening and a creamy finish in a versatile 50ml format. When to Wear Daytime: Weekends, lunches, celebrations and confident everyday wear. Evening: Dinners, date nights, parties and social occasions. Season: Versatile through spring, autumn and winter, with lighter application in warmer weather. Occasion: Signature scent wear, fragrance rotation and gifting. Longevity & Sillage As an Eau de Parfum built around raspberry, solar florals, jasmine, meringue, vanilla, amber and benzoin, Divine Couture is designed to create a vivid fruity-floral impression before settling into a creamy and softly enveloping trail. Longevity and projection can vary depending on skin chemistry, application, weather and storage conditions. More Jean Paul Gaultier Divine Fragrances to Explore Jean Paul Gaultier Divine Couture EDP 100ml — the same fruity floral-gourmand fragrance in a larger presentation. Jean Paul Gaultier Divine EDP 50ml — the original luminous floral-gourmand Divine signature. Jean Paul Gaultier Divine Le Parfum EDP Intense 50ml — a warmer solar-floral interpretation with amber and benzoin. Similar Designer Fragrances Carolina Herrera Good Girl Blush Elixir EDP 80ml — bergamot, ylang-ylang, rose, vanilla and patchouli offer a similarly rich floral-gourmand direction. Giorgio Armani My Way Nectar EDP 90ml — pear, citrus, tuberose, orange blossom, vanilla and musk provide a bright fruity-floral alternative. Carolina Herrera Good Girl EDP 80ml — jasmine, tuberose, tonka bean and cacao create a deeper floral-gourmand interpretation for evening wear. Premium & Niche Alternatives Creed Delphinus EDP 100ml — iris, almond, incense, vanilla, tonka bean and leather provide a refined niche floral-gourmand alternative. Chanel Coco Mademoiselle Intense EDP 100ml — citrus, rose, jasmine, patchouli, vanilla and tonka bean provide a deeper premium gourmand-floral finish. Chanel Allure EDP 100ml — citrus, peach, jasmine, rose, vanilla and sandalwood create a polished premium fruity-floral amber direction. Explore More Fragrances Browse more Jean Paul Gaultier perfumes , women’s perfumes , perfumes and fragrances and perfume gift sets from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Jean Paul Gaultier Fragrance: Divine Couture Size: 50ml Concentration: Eau de Parfum Gender: Women Fragrance Family: Floral Fruity Gourmand Format: Spray Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Jean Paul Gaultier Divine Couture EDP 50ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
       "source_name": "gadgets-online-shopify-suggest",
-      "source_url": "https://www.gadgetsonline.co.nz/products/jean-paul-gaultier-divine-couture-edp-50ml?_pos=6&_psq=Jean+Paul+Gaultier&_psid=bc0149668&_ss=e",
+      "source_url": "https://www.gadgetsonline.co.nz/products/jean-paul-gaultier-divine-couture-edp-50ml",
       "source_price": 203,
-      "source_count": 4,
+      "source_count": 5,
       "sources": [
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/jean-paul-gaultier-divine-couture-edp-50ml",
+          "brand": "Jean Paul Gaultier",
+          "name": "Jean Paul Gaultier Divine Couture EDP 50ml",
+          "size": "50ml",
+          "price": 203,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jean_Paul_Gaultier_Divine_Couture_EDP_50ml.jpg?v=1781828221"
+        },
         {
           "retailer_slug": "gadgets-online",
           "source_name": "gadgets-online-shopify-suggest",
@@ -213683,6 +213946,34 @@
           "price": 424.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/products/creed-himalaya-100ml---2.png?v=1573340361"
+        }
+      ]
+    },
+    {
+      "brand": "Gritti",
+      "name": "Duchessa by Gritti 100ml Extrait De Parfum",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 424.99,
+      "price_per_100ml": 424.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/gritti-duchessa.png?v=1796608015",
+      "description": "Duchessa by Gritti 100ml Extrait De Parfum Spray for Women Duchessa by Gritti is rooted in the elegance and grandeur of Italian nobility. The fragrance embodies the aura of a duchess, regal and poised, with a magnetic presence that captivates those around her. The blend of opulent ingredients—cherry, almond, and saffron—draws from the rich heritage of Italian luxury, while the smoky, gourmand facets evoke the lavish feasts and celebrations of royalty. Designer: Gritti Year Introduced: 2023 Type: EDP Category: Women Fragrance Notes: The Gritti woman, her sensuality, freedom, innate passion. The essence of the femme fatale, mysterious and seductive. Pure addiction: the liqueur-like sweetness of black cherries, a powdery touch of almond, the gourmand undertones of cocoa, the irresistible tartness of orange peel. Duchessa’s heart is dark and mischievous, adorned with blooming jasmine and the warmth of cloves. A terra incognita with a seducing, balsamic, intoxicating scent that invites a journey of the senses. Top notes: Black cherry, Bitter orange, Saffron flower. Heart notes: Jasmine, Cloves, Cocoa. Base notes: Iris, Almond, Brown sugar. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/duchessa-by-gritti-100ml-extrait-de-parfum",
+      "source_price": 424.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/duchessa-by-gritti-100ml-extrait-de-parfum",
+          "brand": "Gritti",
+          "name": "Duchessa by Gritti 100ml Extrait De Parfum",
+          "size": "100ml",
+          "price": 424.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/gritti-duchessa.png?v=1796608015"
         }
       ]
     },
@@ -219626,6 +219917,34 @@
           "price": 74.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/3616305433626.jpg?v=1772742750"
+        }
+      ]
+    },
+    {
+      "brand": "Yves Saint Laurent",
+      "name": "Black Opium Neon by Yves Saint Laurent 30ml EDP",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 139.99,
+      "price_per_100ml": 466.63,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ysl-black-opum-neon-30ml.png?v=1796595817",
+      "description": "Black Opium Neon by Yves Saint Laurent 30ml Eau De Parfum Spray for Women Dive into the spellbinding seduction of Black Opium Eau de Parfum Neon, an indulgent and vibrant twist on the classic Eau de Parfum. The opening notes of adrenaline-rich coffee are softened by an orange blossom heart and brightened by mesmerizing Dragon Fruit Accord. Designer: YSL Year Introduced: 2019 Type: EDP Category: Women Fragrance Notes: Like a vibrant shot of neon light, Black Opium Neon Eau de Parfum makes you feel the speed of light and glow till the end of night. When the signature dark coffee collides with the unexpected and audacious dragon fruit, a vibrant and luminous addiction is created that flashes through the night. Black Opium Neon opens with juicy bites of pear and luminescent dragon fruit, before a heart of heady jasmine, orange blossom and its signature electrifying coffee note, which gives the fragrance its classic punk attitude. As it warms on the skin a familiar base of creamy vanilla and white musk reveals a sophisticated trail that will win the heart of any Black Opium lover. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/black-opium-neon-by-yves-saint-laurent-30ml-edp",
+      "source_price": 139.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/black-opium-neon-by-yves-saint-laurent-30ml-edp",
+          "brand": "Yves Saint Laurent",
+          "name": "Black Opium Neon by Yves Saint Laurent 30ml EDP",
+          "size": "30ml",
+          "price": 139.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ysl-black-opum-neon-30ml.png?v=1796595817"
         }
       ]
     },
@@ -227802,6 +228121,62 @@
           "price": 264.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/superz-memories-gold.png?v=1796250459"
+        }
+      ]
+    },
+    {
+      "brand": "Others",
+      "name": "Flamingo Fizz by Superz 50ml Extrait De Parfum",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 264.99,
+      "price_per_100ml": 529.98,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/superz-flamingo-fizz---2.png?v=1796610661",
+      "description": "Flamingo Fizz by Superz. Budapest 50ml Extrait De Parfum Spray Unique and mesmerizing, Flamingo Fizz is a vibrant and uplifting fragrance filled with life and energy that enchants everyone! Flamingo Fizz is a versatile fragrance, perfect for summer days but also surprising in the cooler months thanks to its sweet, citrus and floral notes. Ideal for those who love to stand out with charm and cheerfulness. Designer: Superz. Budapest Year Introduced: 2023 Type: Extrait De Parfum Category: Women Fragrance Notes: Flamingo Fizz is a truly special and captivating perfume. With its unique and exciting ingredients, it creates a fragrance that exudes vibrancy and energy. The blend of grapefruit, berry fruits, and the fizz of champagne immediately enchants the senses. Orange blossom, jasmine, and rose further enhance its sensuality, while amber and musk add mysterious depth to the scent. Designed for women who love life's sparkling moments and are always ready for new challenges, Flamingo Fizz is a versatile fragrance that encapsulates all the joys of summer. Yet, don’t let the seasons limit you—its sweet notes make it perfect for the cooler months as well. Let this fragrance accompany you on all of life’s adventures, making every moment unforgettable. Experience the effervescence of life with Flamingo Fizz! ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/flamingo-fizz-by-superz-50ml-extrait-de-parfum",
+      "source_price": 264.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/flamingo-fizz-by-superz-50ml-extrait-de-parfum",
+          "brand": "Others",
+          "name": "Flamingo Fizz by Superz 50ml Extrait De Parfum",
+          "size": "50ml",
+          "price": 264.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/superz-flamingo-fizz---2.png?v=1796610661"
+        }
+      ]
+    },
+    {
+      "brand": "Others",
+      "name": "Space Cake by Superz 50ml Extrait De Parfum",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 264.99,
+      "price_per_100ml": 529.98,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/superz-space-cake.png?v=1796611337",
+      "description": "Space Cake by Superz. Budapest 50ml Extrait De Parfum Spray Imagine letting go. No direction, no gravity, no such thing as too much. You’re drifting through a cosmic patisserie, where the air tastes sweet, the mood is edible, and everything around you feels wrapped in something surreal. This is the world of Space Cake, the third and boldest creation in the Celestial Collection. Designer: Superz. Budapest Year Introduced: 2026 Type: Extrait De Parfum Category: Unisex Fragrance Notes: This scent does not follow rules. It opens with the herbal sharpness of cannabis, the neon joy of gummy bears, and the glowing sweetness of caramelized sugar, balanced by the earthy punch of magic mushroom. Then come creamy Irish butter, warm milk, soft heliotrope, and a subtle trace of jasmine tea. Like a dessert imagined on another planet, crafted from flavors no one has ever tasted before. The base reveals tonka bean, vanilla sauce, amber, and a sensual, almost hypnotic musk. It pulses softly like the afterglow of a distant star, a little dangerous, deeply inviting. The scent of Christmas cookie is not nostalgic, it bends time, pulling you back to somewhere familiar you can’t quite place. And then there is the moon powder. Not something you explain, but something you remember. Like a dream you carry without words. This fragrance does not rest on your skin. It lifts you, carries you, and releases you into something beautifully undefined. Space Cake is for those who never tried to fit in. For those who aren’t afraid to lose shape in order to imagine something new. Who knew that scent can become a space where structure fades and creativity takes the lead. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/space-cake-by-superz-50ml-extrait-de-parfum",
+      "source_price": 264.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/space-cake-by-superz-50ml-extrait-de-parfum",
+          "brand": "Others",
+          "name": "Space Cake by Superz 50ml Extrait De Parfum",
+          "size": "50ml",
+          "price": 264.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/superz-space-cake.png?v=1796611337"
         }
       ]
     },
