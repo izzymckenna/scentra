@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T12:45:01.821Z",
-  "count": 5275,
+  "generated_at": "2026-12-08T13:59:09.681Z",
+  "count": 5307,
   "cheapest": {
     "brand": "VV Love",
     "name": "VV Love Hello Mist Body Mist 250ml",
@@ -267,6 +267,62 @@
           "price": 6,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/23_0068cbf6-1b0f-4320-b0dc-3bed4c933125.jpg?v=1710391202"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Men's Body Mist Bravo Hero 60ml",
+      "size": "60ml",
+      "size_ml": 60,
+      "price": 1.49,
+      "price_per_100ml": 2.48,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw04db33f4/images/hi-res/AE/41/R3113518_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-mens-body-mist-bravo-hero-60ml/R3113518.html",
+      "source_price": 1.49,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-mens-body-mist-bravo-hero-60ml/R3113518.html",
+          "brand": "VV Love",
+          "name": "VV Love Men's Body Mist Bravo Hero 60ml",
+          "size": "60ml",
+          "price": 1.49,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw04db33f4/images/hi-res/AE/41/R3113518_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Women's Body Mist Lovely Dream 60ml",
+      "size": "60ml",
+      "size_ml": 60,
+      "price": 1.49,
+      "price_per_100ml": 2.48,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw93498649/images/hi-res/2D/FC/R3113527_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-womens-body-mist-lovely-dream-60ml/R3113527.html",
+      "source_price": 1.49,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-womens-body-mist-lovely-dream-60ml/R3113527.html",
+          "brand": "VV Love",
+          "name": "VV Love Women's Body Mist Lovely Dream 60ml",
+          "size": "60ml",
+          "price": 1.49,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw93498649/images/hi-res/2D/FC/R3113527_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -3994,6 +4050,62 @@
           "price": 324.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/products/chanel_no.5_l_eau.jpg?v=1520729664"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Men's EDT 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 1.99,
+      "price_per_100ml": 6.63,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw952b3d1c/images/hi-res/5A/31/R3118939_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-mens-edt-30ml/R3118939.html",
+      "source_price": 1.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-mens-edt-30ml/R3118939.html",
+          "brand": "VV Love",
+          "name": "VV Love Men's EDT 30ml",
+          "size": "30ml",
+          "price": 1.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw952b3d1c/images/hi-res/5A/31/R3118939_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Women's EDT 30ml Assorted",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 1.99,
+      "price_per_100ml": 6.63,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwbcacdd18/images/hi-res/3D/A8/R3120961_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-womens-edt-30ml-assorted/R3120961.html",
+      "source_price": 1.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-womens-edt-30ml-assorted/R3120961.html",
+          "brand": "VV Love",
+          "name": "VV Love Women's EDT 30ml Assorted",
+          "size": "30ml",
+          "price": 1.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwbcacdd18/images/hi-res/3D/A8/R3120961_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -8547,6 +8659,34 @@
           "price": 9.99,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw43ff430a/images/hi-res/2A/D3/R3054365_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "Daise",
+      "name": "Daise Fragrance Body Mist",
+      "size": null,
+      "size_ml": null,
+      "price": 9.99,
+      "price_per_100ml": null,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw47375343/images/hi-res/C8/23/R3067050_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/daise-fragrance-body-mist/R3067050.html",
+      "source_price": 9.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/daise-fragrance-body-mist/R3067050.html",
+          "brand": "Daise",
+          "name": "Daise Fragrance Body Mist",
+          "size": null,
+          "price": 9.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw47375343/images/hi-res/C8/23/R3067050_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -14283,34 +14423,6 @@
       ]
     },
     {
-      "brand": "VV Love",
-      "name": "VV Love Men's EDT 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 3.99,
-      "price_per_100ml": 13.3,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw952b3d1c/images/hi-res/5A/31/R3118939_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-mens-edt-30ml/R3118939.html",
-      "source_price": 3.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-mens-edt-30ml/R3118939.html",
-          "brand": "VV Love",
-          "name": "VV Love Men's EDT 30ml",
-          "size": "30ml",
-          "price": 3.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw952b3d1c/images/hi-res/5A/31/R3118939_30.jpg?sw=292&sh=292"
-        }
-      ]
-    },
-    {
       "brand": "Bulk Frag",
       "name": "JOVAN Musk Men Cologne Spray 88ml",
       "size": "88ml",
@@ -14729,6 +14841,62 @@
           "price": 14,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/883ff4c5634cb360de83137d6e81f9bb8eb148765631a53bb967f179bbca01ba.webp?v=1684986337"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Ladies Classic 35ml EDT Giftset",
+      "size": "35ml",
+      "size_ml": 35,
+      "price": 4.99,
+      "price_per_100ml": 14.26,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwed2ab8e8/images/hi-res/E2/DC/R3067226_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-ladies-classic-35ml-edt-giftset/R3067226.html",
+      "source_price": 4.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-ladies-classic-35ml-edt-giftset/R3067226.html",
+          "brand": "VV Love",
+          "name": "VV Love Ladies Classic 35ml EDT Giftset",
+          "size": "35ml",
+          "price": 4.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwed2ab8e8/images/hi-res/E2/DC/R3067226_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Ladies Modern 35ml EDT Giftset",
+      "size": "35ml",
+      "size_ml": 35,
+      "price": 4.99,
+      "price_per_100ml": 14.26,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw1c61b684/images/hi-res/7B/32/R3067225_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-ladies-modern-35ml-edt-giftset/R3067225.html",
+      "source_price": 4.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-ladies-modern-35ml-edt-giftset/R3067225.html",
+          "brand": "VV Love",
+          "name": "VV Love Ladies Modern 35ml EDT Giftset",
+          "size": "35ml",
+          "price": 4.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw1c61b684/images/hi-res/7B/32/R3067225_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -22369,6 +22537,34 @@
       ]
     },
     {
+      "brand": "MCoBeauty",
+      "name": "MCoBeauty Fragrance Mist Night Spot",
+      "size": null,
+      "size_ml": null,
+      "price": 21.99,
+      "price_per_100ml": null,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw8c7a5c3f/images/hi-res/10/81/R3064366_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-night-spot/R3064366.html",
+      "source_price": 21.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-night-spot/R3064366.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist Night Spot",
+          "size": null,
+          "price": 21.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw8c7a5c3f/images/hi-res/10/81/R3064366_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
       "brand": "Jovan",
       "name": "Jovan White Musk Cologne for Women 59ml",
       "size": "59ml",
@@ -25091,62 +25287,6 @@
           "price": 35,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/6499296_00_W460_H600__60368.1609716112.jpg?v=1693800259"
-        }
-      ]
-    },
-    {
-      "brand": "VV Love",
-      "name": "VV Love Ladies Classic 35ml EDT Giftset",
-      "size": "35ml",
-      "size_ml": 35,
-      "price": 9.99,
-      "price_per_100ml": 28.54,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwed2ab8e8/images/hi-res/E2/DC/R3067226_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-ladies-classic-35ml-edt-giftset/R3067226.html",
-      "source_price": 9.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-ladies-classic-35ml-edt-giftset/R3067226.html",
-          "brand": "VV Love",
-          "name": "VV Love Ladies Classic 35ml EDT Giftset",
-          "size": "35ml",
-          "price": 9.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwed2ab8e8/images/hi-res/E2/DC/R3067226_30.jpg?sw=292&sh=292"
-        }
-      ]
-    },
-    {
-      "brand": "VV Love",
-      "name": "VV Love Ladies Modern 35ml EDT Giftset",
-      "size": "35ml",
-      "size_ml": 35,
-      "price": 9.99,
-      "price_per_100ml": 28.54,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw1c61b684/images/hi-res/7B/32/R3067225_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-ladies-modern-35ml-edt-giftset/R3067225.html",
-      "source_price": 9.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-ladies-modern-35ml-edt-giftset/R3067225.html",
-          "brand": "VV Love",
-          "name": "VV Love Ladies Modern 35ml EDT Giftset",
-          "size": "35ml",
-          "price": 9.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw1c61b684/images/hi-res/7B/32/R3067225_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -89550,6 +89690,34 @@
       ]
     },
     {
+      "brand": "Calvin Klein",
+      "name": "Calvin Klein One EDT 100ml Set 2pcs",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 98,
+      "price_per_100ml": 98,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044777-0.jpg?v=1796686688",
+      "description": "This gift set contains: CK ONE EDT 100ML, SHOWER GEL 100ML",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/calvin-klein-one-edt-100ml-set-2pcs",
+      "source_price": 98,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/calvin-klein-one-edt-100ml-set-2pcs",
+          "brand": "Calvin Klein",
+          "name": "Calvin Klein One EDT 100ml Set 2pcs",
+          "size": "100ml",
+          "price": 98,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044777-0.jpg?v=1796686688"
+        }
+      ]
+    },
+    {
       "brand": "Abercrombie & Fitch",
       "name": "Abercrombie & Fitch 100 Passion Men EDT 100ml",
       "size": "100ml",
@@ -95537,6 +95705,34 @@
           "price": 219,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/15357747167262.jpg?v=1770808423"
+        }
+      ]
+    },
+    {
+      "brand": "Hugo Boss",
+      "name": "Hugo Boss Hugo Man EDT 125ml Set 3pcs",
+      "size": "125ml",
+      "size_ml": 125,
+      "price": 137,
+      "price_per_100ml": 109.6,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044776-0.jpg?v=1796686688",
+      "description": "This gift set contains: HUGO MAN EDT 125ML, SHOWER GEL 50ML, DEODORANT STICK 75ML",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-hugo-man-edt-125ml-set-3pcs",
+      "source_price": 137,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-hugo-man-edt-125ml-set-3pcs",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss Hugo Man EDT 125ml Set 3pcs",
+          "size": "125ml",
+          "price": 137,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044776-0.jpg?v=1796686688"
         }
       ]
     },
@@ -103968,6 +104164,45 @@
           "price": 124,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20045424-0.png?v=1789421613"
+        }
+      ]
+    },
+    {
+      "brand": "Calvin Klein",
+      "name": "Calvin Klein Eternity Women EDP 100ml Set 3pcs",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 124,
+      "price_per_100ml": 124,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044779-0.jpg?v=1796682053",
+      "description": "This gift set contains: CK ETERNITY WOMEN EDP 100ML , BODY LOTION 100ML ,PEN SPRAY 10ML",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/calvin-klein-eternity-women-edp-100ml-set-3pcs",
+      "source_price": 124,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/calvin-klein-eternity-women-edp-100ml-set-3pcs",
+          "brand": "Calvin Klein",
+          "name": "Calvin Klein Eternity Women EDP 100ml Set 3pcs",
+          "size": "100ml",
+          "price": 124,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044779-0.jpg?v=1796682053"
+        },
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/calvin-klein-eternity-men-edt-100ml-set-3pcs",
+          "brand": "Calvin Klein",
+          "name": "Calvin Klein Eternity Men EDT 100ml Set 3pcs",
+          "size": "100ml",
+          "price": 124,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044778-0.jpg?v=1796686980"
         }
       ]
     },
@@ -129535,6 +129770,34 @@
       ]
     },
     {
+      "brand": "Hugo Boss",
+      "name": "Hugo Boss Bottled EDT 100ml Set 3pcs",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 176,
+      "price_per_100ml": 176,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044773-0.jpg?v=1796686507",
+      "description": "This gift set contains: BOSS BOTTLED EDT 100ML, SHOWER GEL 100ML, DEODORANT SPRAY 150ML",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-bottled-edt-100ml-set-3pcs",
+      "source_price": 176,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-bottled-edt-100ml-set-3pcs",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss Bottled EDT 100ml Set 3pcs",
+          "size": "100ml",
+          "price": 176,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044773-0.jpg?v=1796686507"
+        }
+      ]
+    },
+    {
       "brand": "Marc Jacobs",
       "name": "Marc Jacobs Daisy EDT 30ml LE",
       "size": "30ml",
@@ -130944,6 +131207,34 @@
           "price": 179,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/montblanc-explorer-infinite-edp-100ml-inf100-0_7620331d-8b55-45e4-b93f-0a775fc843c1.png?v=1796257006"
+        }
+      ]
+    },
+    {
+      "brand": "Michael Kors",
+      "name": "Michael Kors Pour Homme Absolu EDP 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 179,
+      "price_per_100ml": 179,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MichaelKorsPourHommeAbsoluEDP100ml.jpg?v=1781827868",
+      "description": "Michael Kors Pour Homme Absolu EDP 100ml for Men Michael Kors Pour Homme Absolu EDP 100ml is an aromatic woody citrus fragrance for men, built around crisp lemon, clean lavandin and a warm cedarwood foundation. This deeper Pour Homme interpretation keeps a bright, streamlined structure while adding confident woody warmth. The 100ml bottle suits work, dinners, travel, signature wear and gifting. Buy Michael Kors perfumes from Gadgets Online NZ, a New Zealand-owned business operating since 2008, with NZ-wide delivery, our Onehunga, Auckland retail store, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Lemon. Heart Notes: Lavandin. Base Notes: Cedarwood. Scent Profile A vivid lemon opening brings crisp citrus energy before aromatic lavandin adds a clean herbal centre. Warm cedarwood anchors the composition with a dry, structured and confident finish. Who Is It For? Recommended for men who enjoy modern citrus-aromatic fragrances, clean lavandin and warm cedarwood with a direct, sophisticated character. When to Wear Daytime: Work, business settings, travel and polished daytime wear. Evening: Dinners, social events, date nights and confident smart-casual occasions. Season: Well suited to spring, summer and mild autumn conditions, with cedarwood depth that also works indoors year-round. Gifting: A sophisticated men’s fragrance gift for birthdays, Father’s Day, Christmas, anniversaries and celebrations. Longevity & Sillage As an Eau de Parfum, Michael Kors Pour Homme Absolu EDP 100ml is designed to provide a lasting aromatic woody citrus scent impression with a noticeable opening and a smoother dry-down. Actual longevity, projection and note perception vary depending on skin chemistry, application, temperature, humidity and storage conditions. More Michael Kors Fragrances to Explore Michael Kors Pour Homme EDP 100ml — a fresh aromatic aquatic fragrance with bergamot, lavandin, sea-wave accord and vetiver. Michael Kors Pour Homme EDP 100ml 4-Piece Gift Set — a complete fragrance, grooming and travel set built around Pour Homme EDP. Similar Designer Fragrances Hugo Boss Bottled Parfum 100ml — a refined woody-amber men’s fragrance with incense, orris, cedarwood and leather. Givenchy Gentleman Reserve Privée EDP 100ml — a warm iris, amber and woody alternative with a rich evening character. Dior Homme Intense EDP 100ml — an elegant iris-led woody fragrance with a smooth powdery direction. Premium & Niche Alternatives Tom Ford Ombré Leather EDP 100ml — a leather-focused luxury fragrance with dry woods and stronger evening presence. Parfums de Marly Herod EDP 125ml — a rich tobacco, spice and vanilla fragrance with a luxurious warm-woody profile. Xerjoff Naxos EDP 100ml — a premium aromatic fragrance with citrus, honeyed warmth and tobacco depth. Explore More Fragrances Browse more Michael Kors perfumes , men’s perfumes , perfume gift sets and perfumes and fragrances from Gadgets Online NZ. Why Buy From Gadgets Online NZ? New Zealand-owned business operating since 2008. Onehunga, Auckland retail store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Michael Kors Fragrance: Pour Homme Absolu Size: 100ml Concentration: Eau de Parfum Gender: Men Fragrance Family: Aromatic Woody Citrus Format: Retail spray bottle Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Michael Kors Pour Homme Absolu EDP 100ml retail spray bottle. Fragrance Care Tips Apply the fragrance lightly to pulse points such as the neck and wrists. Avoid rubbing the fragrance after application, as this can affect how the scent develops. Store the bottle upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Product imagery may include digitally enhanced backgrounds; the bottle, box, branding, colour and product design remain unchanged. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
+      "source_name": "gadgets-online-shopify-suggest",
+      "source_url": "https://www.gadgetsonline.co.nz/products/michael-kors-pour-homme-absolu-edp-100ml",
+      "source_price": 179,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/michael-kors-pour-homme-absolu-edp-100ml",
+          "brand": "Michael Kors",
+          "name": "Michael Kors Pour Homme Absolu EDP 100ml",
+          "size": "100ml",
+          "price": 179,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MichaelKorsPourHommeAbsoluEDP100ml.jpg?v=1781827868"
         }
       ]
     },
@@ -140980,6 +141271,34 @@
           "price": 193,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20036698-0.jpg?v=1759702658"
+        }
+      ]
+    },
+    {
+      "brand": "Hugo Boss",
+      "name": "Hugo Boss The Scent EDT 100ml Set 3pcs",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 193,
+      "price_per_100ml": 193,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044774-0.jpg?v=1796686507",
+      "description": "This gift set contains: BOSS THE SCENT EDT 100ML, PEN SPRAY 10ML , SHOWER GEL 100ML",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-the-scent-edt-100ml-set-3pcs",
+      "source_price": 193,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-the-scent-edt-100ml-set-3pcs",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss The Scent EDT 100ml Set 3pcs",
+          "size": "100ml",
+          "price": 193,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044774-0.jpg?v=1796686507"
         }
       ]
     },
@@ -163345,6 +163664,34 @@
       ]
     },
     {
+      "brand": "Gucci",
+      "name": "Gucci Guilty Pour Homme EDT 90ml Set 3pcs",
+      "size": "90ml",
+      "size_ml": 90,
+      "price": 213,
+      "price_per_100ml": 236.67,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044675-0.jpg?v=1796681813",
+      "description": "Give the gift of a timeless scent this holiday season with this Gucci Guilty Pour Homme Eau de Toilette gift set. Gucci Guilty Pour Homme Eau de Toilette for Men is a decadent aromatic fougère for the man seeking self-expression through sensuality, mystery, and intrigue. The cologne opens with top notes of spicy pepper and sparkling Italian lemon. Heart notes of lavender and orange blossom absolute – a scent traditionally used as a symbol of romance and innocence in women's fragrances – bring an unexpected twist, embodying the fearless boldness of the modern, unconventional man. The scent deepens into base notes of sensual patchouli imbued with woody facets and hints of leather, before settling into the masculine richness of cedarwood. The bottle is partially wrapped in cool-toned metal, topped with a shimmering cap, and finished with the interlocking G logo. The transparent upper half reveals the warm purple-grey colored scent within. The travel spray is housed in a transparent bottle showcasing the purple-grey scent. Topped with a silver cap and finished with the product name and interlocking G logo in black, its sleek, compact design makes it perfect for travel and touch-ups on the go. The striking matte black of the shower gel bottle contrasts with the white interlocking G logo and product name. The shower gel is finished with a matte silver cap. This holiday gift set contains: - Gucci Guilty Pour Homme Eau de Toilette for Men 90ml (3.0oz) - Gucci Guilty Pour Homme Eau de Toilette Travel Spray for Men 15ml (0.5oz) - Gucci Guilty Pour Homme Shower Gel for Men 50ml (1.6oz)",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/gucci-guilty-pour-homme-edt-90ml-set-3pcs",
+      "source_price": 213,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/gucci-guilty-pour-homme-edt-90ml-set-3pcs",
+          "brand": "Gucci",
+          "name": "Gucci Guilty Pour Homme EDT 90ml Set 3pcs",
+          "size": "90ml",
+          "price": 213,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044675-0.jpg?v=1796681813"
+        }
+      ]
+    },
+    {
       "brand": "Paco Rabanne",
       "name": "Fame In Love by Paco Rabanne 80ml Parfum Elixir",
       "size": "80ml",
@@ -163801,6 +164148,34 @@
           "price": 238,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20028281-0.jpg?v=1769555181"
+        }
+      ]
+    },
+    {
+      "brand": "Givenchy",
+      "name": "Givenchy Gentlaman Society Sport EDP 100ml Set 2pcs",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 238,
+      "price_per_100ml": 238,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044788-0.jpg?v=1796686688",
+      "description": "Contains: Gentleman Society Sport 100ml EDP &amp; Travel Spray 12.5ml",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/givenchy-gentlaman-society-sport-edp-100ml-set-2pcs",
+      "source_price": 238,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/givenchy-gentlaman-society-sport-edp-100ml-set-2pcs",
+          "brand": "Givenchy",
+          "name": "Givenchy Gentlaman Society Sport EDP 100ml Set 2pcs",
+          "size": "100ml",
+          "price": 238,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044788-0.jpg?v=1796686688"
         }
       ]
     },
@@ -165247,6 +165622,34 @@
           "price": 240,
           "currency": "NZD",
           "image_url": null
+        }
+      ]
+    },
+    {
+      "brand": "Burberry",
+      "name": "Burberry Hero EDP 100ml set 2pcs",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 241,
+      "price_per_100ml": 241,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044669-0.jpg?v=1796681813",
+      "description": "This season, celebrate with our curation of new Burberry Beauty gifts – each beautifully wrapped in our iconic Burberry Check. Discover thoughtful expressions of timeless luxury, designed to be gifted. This Burberry gift set features Burberry Hero Eau de Toilette, accompanied by the matching travel spray. Blending strength and subtlety into one woody fragrance, Burberry Hero Eau de Toilette is the scent of a forest growing by the English coastline and is characterized by a trio of cedarwood oils, invigorated by juniper and black pepper and brightened with bergamot. This Burberry Hero Eau de Toilette is housed in an angular, see-through glass bottle boasting the Burberry logo and crowned with an elegant black cap. This set includes: - Burberry Hero Eau de Toilette 100ml (3.3oz) - Burberry Hero Eau de Toilette Travel Spray 10ml (0.33oz)",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/burberry-hero-edp-100ml-set-2pcs",
+      "source_price": 241,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/burberry-hero-edp-100ml-set-2pcs",
+          "brand": "Burberry",
+          "name": "Burberry Hero EDP 100ml set 2pcs",
+          "size": "100ml",
+          "price": 241,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044669-0.jpg?v=1796681813"
         }
       ]
     },
@@ -169307,6 +169710,34 @@
       ]
     },
     {
+      "brand": "Hugo Boss",
+      "name": "Hugo Boss Bottled Beyond Intense EDT 100ml Set 3pcs",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 252,
+      "price_per_100ml": 252,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044770-0.jpg?v=1796686507",
+      "description": "This gift set contains: BOSS BOTTLED BEYOND EDT INTENSE 100ML, PEN SPRAY 10ML ,DEO STICK 75ML",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-bottled-beyond-intense-edt-100ml-set-3pcs",
+      "source_price": 252,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-bottled-beyond-intense-edt-100ml-set-3pcs",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss Bottled Beyond Intense EDT 100ml Set 3pcs",
+          "size": "100ml",
+          "price": 252,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044770-0.jpg?v=1796686507"
+        }
+      ]
+    },
+    {
       "brand": "Versace",
       "name": "Versace Dylan Blush Pink Eau De Parfum Natural Spray 100ml",
       "size": "100ml",
@@ -169497,6 +169928,34 @@
           "price": 253,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20021676-0.jpg?v=1723591282"
+        }
+      ]
+    },
+    {
+      "brand": "Hugo Boss",
+      "name": "Hugo Boss Bottled Beyond EDP 100ml Set 3pcs",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 253,
+      "price_per_100ml": 253,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044771-0.jpg?v=1796686687",
+      "description": "This gift set contains: BOSS BOTTLED BEYOND EDP 100ML, PEN SPRAY 10ML, DEO STICK 75ML",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-bottled-beyond-edp-100ml-set-3pcs",
+      "source_price": 253,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-bottled-beyond-edp-100ml-set-3pcs",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss Bottled Beyond EDP 100ml Set 3pcs",
+          "size": "100ml",
+          "price": 253,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044771-0.jpg?v=1796686687"
         }
       ]
     },
@@ -173572,6 +174031,34 @@
       ]
     },
     {
+      "brand": "Hugo Boss",
+      "name": "Hugo Boss Bottled EDT 50ml Set 2pcs",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 133,
+      "price_per_100ml": 266,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044772-0.jpg?v=1796686507",
+      "description": "This gift set contains: BOSS BOTTLED EDT 50ML, DEODORANT SPRAY 150ML",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-bottled-edt-50ml-set-2pcs",
+      "source_price": 133,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-bottled-edt-50ml-set-2pcs",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss Bottled EDT 50ml Set 2pcs",
+          "size": "50ml",
+          "price": 133,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044772-0.jpg?v=1796686507"
+        }
+      ]
+    },
+    {
       "brand": "Naomi Campbell",
       "name": "Here To Shine by Naomi Campbell 15ml EDT",
       "size": "15ml",
@@ -174168,6 +174655,34 @@
           "price": 240,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20023161-0.jpg?v=1724982181"
+        }
+      ]
+    },
+    {
+      "brand": "Givenchy",
+      "name": "Givenchy Amarige EDT 100ml Set 2pcs",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 267,
+      "price_per_100ml": 267,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044783-0.jpg?v=1796687494",
+      "description": "Contains: Amarige 100ml EDT &amp; Travel Spray 12.5ml",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/givenchy-amarige-edt-100ml-set-2pcs",
+      "source_price": 267,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/givenchy-amarige-edt-100ml-set-2pcs",
+          "brand": "Givenchy",
+          "name": "Givenchy Amarige EDT 100ml Set 2pcs",
+          "size": "100ml",
+          "price": 267,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044783-0.jpg?v=1796687494"
         }
       ]
     },
@@ -179907,6 +180422,34 @@
       ]
     },
     {
+      "brand": "Burberry",
+      "name": "Burberry Her EDP 100ml Set 3pcs",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 286,
+      "price_per_100ml": 286,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044668-0.jpg?v=1796681812",
+      "description": "This season, celebrate with our curation of new Burberry Beauty gifts – each beautifully wrapped in our iconic Burberry Check. Discover thoughtful expressions of timeless luxury, designed to be gifted. This Burberry Her gift set includes Burberry Her Eau de Parfum, accompanied by the matching perfumed body lotion and a travel spray. Burberry Her Eau de Parfum is the first gourmand scent with a British twist by Burberry. A burst of red and dark berry notes is lightened by a luminous white woody accord. Burberry Her Eau de Parfum is housed in a luxurious yet understated bottle, inspired by an archival Burberry fragrance design. Its transparency reveals the pink-hued Eau de Parfum within, catching the light at the carved Burberry logo. This set includes: • Burberry Her Eau de Parfum 100ml (3.3oz) • Burberry Her Body Lotion 75ml (2.5oz) • Burberry Her Eau de Parfum Travel Spray 10ml (0.33oz)",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/burberry-her-edp-100ml-set-3pcs",
+      "source_price": 286,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/burberry-her-edp-100ml-set-3pcs",
+          "brand": "Burberry",
+          "name": "Burberry Her EDP 100ml Set 3pcs",
+          "size": "100ml",
+          "price": 286,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044668-0.jpg?v=1796681812"
+        }
+      ]
+    },
+    {
       "brand": "Dolce & Gabbana",
       "name": "The One Desire by Dolce & Gabbana 75ml EDP",
       "size": "75ml",
@@ -182928,6 +183471,34 @@
       ]
     },
     {
+      "brand": "Michael Kors",
+      "name": "Michael Kors Pour Femme Absolu EDP 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 149,
+      "price_per_100ml": 298,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MichaelKorsPourFemmeAbsoluEDP50mlforWomen.jpg?v=1781827867",
+      "description": "Michael Kors Pour Femme Absolu EDP 50ml for Women Michael Kors Pour Femme Absolu EDP 50ml is an opulent floriental woody fragrance for women, combining pear, mandarin and pink pepper with Damask rose, jasmine, vanilla, benzoin, tonka bean and cedarwood. The 50ml bottle offers the richer Pour Femme Absolu character in a compact full-size format suited to evening fragrance wardrobes, travel and elegant gifting. Buy Michael Kors perfumes from Gadgets Online NZ, a New Zealand-owned business operating since 2008, with NZ-wide delivery, our Onehunga, Auckland retail store, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Mandarin, pear and pink pepper. Heart Notes: Damask rose, jasmine and vanilla. Base Notes: Benzoin, tonka bean and cedarwood. Scent Profile Juicy pear and bright mandarin are sharpened by pink pepper before Damask rose and jasmine unfold through a smooth vanilla heart. Benzoin, tonka bean and cedarwood give the dry-down an enveloping, polished warmth. Who Is It For? Recommended for women who enjoy opulent rose and jasmine fragrances, creamy vanilla, resinous warmth, tonka bean and elegant woody depth. When to Wear Daytime: Polished lunches, events and cooler-day wear with a measured application. Evening: Dinners, date nights, formal occasions, celebrations and dressed-up events. Season: Particularly well suited to autumn, winter and cooler spring evenings in New Zealand. Gifting: A refined fragrance gift for birthdays, anniversaries, Mother’s Day, Christmas and special occasions. Longevity & Sillage As an Eau de Parfum, Michael Kors Pour Femme Absolu EDP 50ml is designed to provide a lasting floriental woody scent impression with a noticeable opening and a smoother dry-down. Actual longevity, projection and note perception vary depending on skin chemistry, application, temperature, humidity and storage conditions. More Michael Kors Fragrances to Explore Michael Kors Pour Femme EDP 100ml — a polished floral woody musk scent with bright fruit, elegant flowers and warm musk. Michael Kors Pour Femme Absolu EDP 100ml — a richer floriental woody interpretation with rose, vanilla, tonka bean and cedarwood. Michael Kors Gorgeous EDP 100ml — a bold floral woody fragrance with white flowers, tobacco and warm woods. Michael Kors Sexy Amber EDP 100ml — a warm amber floral scent with white flowers and sandalwood. Similar Designer Fragrances Givenchy L’Interdit EDP Refillable 100ml — a sophisticated white-floral fragrance with orange blossom, jasmine and darker woody depth. Valentino Donna Born in Roma EDP 50ml — a modern floral fragrance balancing jasmine with smooth vanilla and woody warmth. Burberry Goddess EDP 50ml — an aromatic vanilla fragrance with lavender and a warm, polished gourmand character. Premium & Niche Alternatives Parfums de Marly Delina EDP 75ml — a luxurious rose-led fragrance with bright fruit, soft florals and a refined musky finish. Parfums de Marly Delina La Rosée EDP 75ml — a fresher luminous rose fragrance with watery florals, fruit and smooth musk. Creed Aventus for Her EDP 75ml — a premium fruity-floral fragrance with confident citrus, rose, woods and musk. Explore More Fragrances Browse more Michael Kors perfumes , women’s perfumes , perfume gift sets and perfumes and fragrances from Gadgets Online NZ. Why Buy From Gadgets Online NZ? New Zealand-owned business operating since 2008. Onehunga, Auckland retail store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Michael Kors Fragrance: Pour Femme Absolu Size: 50ml Concentration: Eau de Parfum Gender: Women Fragrance Family: Floriental Woody Format: Retail spray bottle Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Michael Kors Pour Femme Absolu EDP 50ml retail spray bottle. Fragrance Care Tips Apply the fragrance lightly to pulse points such as the neck and wrists. Avoid rubbing the fragrance after application, as this can affect how the scent develops. Store the bottle upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Product imagery may include digitally enhanced backgrounds; the bottle, box, branding, colour and product design remain unchanged. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
+      "source_name": "gadgets-online-shopify-suggest",
+      "source_url": "https://www.gadgetsonline.co.nz/products/michael-kors-pour-femme-absolu-edp-50ml-for-women",
+      "source_price": 149,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/michael-kors-pour-femme-absolu-edp-50ml-for-women",
+          "brand": "Michael Kors",
+          "name": "Michael Kors Pour Femme Absolu EDP 50ml",
+          "size": "50ml",
+          "price": 149,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MichaelKorsPourFemmeAbsoluEDP50mlforWomen.jpg?v=1781827867"
+        }
+      ]
+    },
+    {
       "brand": "Carolina Herrera",
       "name": "Carolina Herrera Good Girl Jasmine Absolute EDP 80ml",
       "size": "80ml",
@@ -185208,6 +185779,34 @@
       ]
     },
     {
+      "brand": "Givenchy",
+      "name": "Givenchy Gentleman Society EDP 60ml Set 2pcs",
+      "size": "60ml",
+      "size_ml": 60,
+      "price": 181,
+      "price_per_100ml": 301.67,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044787-0.jpg?v=1796682053",
+      "description": "Contains: Gentleman Society 60ml EDP &amp; Travel Spray 12.5ml",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/givenchy-gentleman-society-edp-60ml-set-2pcs",
+      "source_price": 181,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/givenchy-gentleman-society-edp-60ml-set-2pcs",
+          "brand": "Givenchy",
+          "name": "Givenchy Gentleman Society EDP 60ml Set 2pcs",
+          "size": "60ml",
+          "price": 181,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044787-0.jpg?v=1796682053"
+        }
+      ]
+    },
+    {
       "brand": "Issey Miyake",
       "name": "Issey Miyake Le Sel EDP 50ml",
       "size": "50ml",
@@ -185586,6 +186185,34 @@
           "price": 304,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20021178-0.jpg?v=1724979548"
+        }
+      ]
+    },
+    {
+      "brand": "Burberry",
+      "name": "Burberry Hero EDT 50ml Set 2pcs",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 152,
+      "price_per_100ml": 304,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044670-0.jpg?v=1796681813",
+      "description": "This season, celebrate with our curation of new Burberry Beauty gifts – each beautifully wrapped in our iconic Burberry Check. Discover thoughtful expressions of timeless luxury, designed to be gifted. This Burberry gift set features Burberry Hero Eau de Toilette, accompanied by the matching travel spray. Blending strength and subtlety into one woody fragrance, Burberry Hero Eau de Toilette is the scent of a forest growing by the English coastline and is characterized by a trio of cedarwood oils, invigorated by juniper and black pepper and brightened with bergamot. This Burberry Hero Eau de Toilette is housed in an angular, see-through glass bottle boasting the Burberry logo and crowned with an elegant black cap. This set includes: - Burberry Hero Eau de Toilette 100ml (3.3oz) - Burberry Hero Eau de Toilette Travel Spray 10ml (0.33oz)",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/burberry-hero-edt-50ml-set-2pcs",
+      "source_price": 152,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/burberry-hero-edt-50ml-set-2pcs",
+          "brand": "Burberry",
+          "name": "Burberry Hero EDT 50ml Set 2pcs",
+          "size": "50ml",
+          "price": 152,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044670-0.jpg?v=1796681813"
         }
       ]
     },
@@ -187450,6 +188077,62 @@
           "price": 624.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/parfums-de-marly-layton-200ml.png?v=1734491125"
+        }
+      ]
+    },
+    {
+      "brand": "Gucci",
+      "name": "Gucci Bloom EDP 100ml Set 3pcs",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 313,
+      "price_per_100ml": 313,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044674-0.jpg?v=1796681513",
+      "description": "Share the magic this season with an enchanting holiday gift – the unique Gucci Bloom Eau de Parfum gift set for women. Allow this rich white floral fragrance – the original scent in the Gucci Bloom collection – to transport you to an enchanting floating garden. The feminine fragrance unfolds with delicate notes of tuberose interlaced with jasmine bud, before settling into a base of Rangoon creeper. This vine – whose flowers change color as it blooms, from white to pink to deep red – symbolizes transformation and imbues the fragrance with a powdery, floral finish. Gucci Bloom Eau de Parfum for Women was crafted by master perfumer Alberto Morillas, who selected the finest natural ingredients to create a dreamy elixir of flowers imbued with wonder and mystery. True to its name, this rich fragrance was inspired by a thriving garden filled with an abundance of flowers in bloom. The scent is housed in a vintage powder-pink lacquered bottle with a porcelain finish. Its squared shape is adorned with a Gucci label appliqué, ribbed and framed in black. The perfumed body lotion features the same vintage powder-pink shade with a matching cap and the product name and logo in black. The pen spray is presented in a compact bottle, perfect for travel or daily use. This gift set contains: - Gucci Bloom Eau de Parfum for Women 100ml (3.3oz) - Gucci Bloom Perfumed Body Lotion for Women 50ml (1.6oz) - Gucci Bloom Eau de Parfum Pen Spray for Women 10ml (0.33oz)",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/gucci-bloom-edp-100ml-set-3pcs",
+      "source_price": 313,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/gucci-bloom-edp-100ml-set-3pcs",
+          "brand": "Gucci",
+          "name": "Gucci Bloom EDP 100ml Set 3pcs",
+          "size": "100ml",
+          "price": 313,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044674-0.jpg?v=1796681513"
+        }
+      ]
+    },
+    {
+      "brand": "Gucci",
+      "name": "Gucci Flora Gorgeous Gardenia EDP Set 3pcs",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 313,
+      "price_per_100ml": 313,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044671-0.jpg?v=1796681506",
+      "description": "Share the magic this season with an enchanting holiday gift – the beautiful Gucci Flora Gorgeous Gardenia Eau de Parfum gift set for women. This fruity rich white floral fragrance features a joyful blend with a pear blossom top note, white gardenia and jasmine heart notes, and brown sugar and patchouli base notes. EDP 100ML + PEN SPRAY 10ML + BODY LOTION 50ML Discover this sparkling scent and capture the joy of every moment. The rich white floral fragrance is crafted around the gardenia flower, said to be used in elixirs and magical potions. It unfolds with a fruity top note of pear blossom. At the heart, an enchanting blend of white gardenia and jasmine. Base notes of patchouli and brown sugar accord imbue the fragrance with a touch of delicate sweetness. Gucci Flora Gorgeous Gardenia Eau de Parfum was created for the free-spirited woman full of positive energy. The scent is housed in a new, elongated, lacquered pink bottle with a shimmering gold cap. The new design features a distinctive Flora pattern – a motif of a painting of vibrant flowers. The perfumed body lotion features the same shade of candy pink with a matching pink cap and the product name in black. The Eau de Parfum Pen Spray, also in a gorgeous candy pink, features the product name in black and a pink and gold cap. Its compact design makes it perfect for travel and touch-ups on the go. This gift set contains: - Gucci Flora Gorgeous Gardenia Eau de Parfum for Women 100ml (3.3oz) - Gucci Flora Gorgeous Gardenia Perfumed Body Lotion for Women 50ml (1.6oz) - Gucci Flora Gorgeous Gardenia Eau de Parfum for Women Pen Spray 10ml (0.33oz)",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/gucci-flora-gorgeous-gardenia-edp-set-3pcs",
+      "source_price": 313,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/gucci-flora-gorgeous-gardenia-edp-set-3pcs",
+          "brand": "Gucci",
+          "name": "Gucci Flora Gorgeous Gardenia EDP Set 3pcs",
+          "size": "100ml",
+          "price": 313,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044671-0.jpg?v=1796681506"
         }
       ]
     },
@@ -194518,6 +195201,34 @@
           "price": 269,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Rabanne-Olympea-Absolu-Parfum-Intense-80ml-3349668641765.jpg?v=1781827771"
+        }
+      ]
+    },
+    {
+      "brand": "Gucci",
+      "name": "Gucci Flora Gorgegeous Orchid Intense EDP Set 3pcs",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 337,
+      "price_per_100ml": 337,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044672-0.jpg?v=1796681511",
+      "description": "Share the magic this season with an enchanting holiday gift – the bold, gourmand Gucci Flora Gorgeous Orchid Eau de Parfum Intense gift set for women. Discover this powerful, enticing scent and let your boldest dreams take shape. Gucci Flora Gorgeous Orchid Eau de Parfum Intense for Women is the second intense scent in the Flora collection. The fragrance unfolds with a salty ozonic accord. A heart of creamy vanilla orchid emits a golden glow, before settling into the rich, velvety embrace of a dark cocoa accord that makes up the base. Allow this mesmerizing scent – blending gourmand notes with radiant florals, breathy facets, and deep, ambered nuances – to transport you to a golden landscape, where wild flowers bloom and fresh air awakens the spirit. The scent is housed in a transparent yellow glass bottle. The new design features a distinctive Flora pattern – a motif of a painting of vibrant flowers. The Eau de Parfum Pen Spray, in the same gorgeous yellow, features the product name in black and a matching yellow and gold cap. Its sleek, compact design makes it perfect for travel and touch-ups on the go. This gift set contains: - Gucci Flora Gorgeous Orchid Eau de Parfum Intense for Women 100ml (3.3oz) - Gucci Flora Gorgeous Orchid Eau de Parfum Intense Miniature for Women 5ml (0.16oz) - Gucci Flora Gorgeous Orchid Eau de Parfum Intense Pen Spray for Women 10ml (0.33oz)",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/gucci-flora-gorgegeous-orchid-intense-edp-set-3pcs",
+      "source_price": 337,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/gucci-flora-gorgegeous-orchid-intense-edp-set-3pcs",
+          "brand": "Gucci",
+          "name": "Gucci Flora Gorgegeous Orchid Intense EDP Set 3pcs",
+          "size": "100ml",
+          "price": 337,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044672-0.jpg?v=1796681511"
         }
       ]
     },
@@ -203158,7 +203869,7 @@
     },
     {
       "brand": "Givenchy",
-      "name": "Givenchy L'Interdit Parfum 50ml",
+      "name": "Givenchy L’Interdit Parfum 50ml",
       "size": "50ml",
       "size_ml": 50,
       "price": 189,
@@ -203912,6 +204623,34 @@
           "price": 189,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/prada-paradigme-le-parfum-50ml-3614274485028-bottle-and-box.jpg?v=1791668365"
+        }
+      ]
+    },
+    {
+      "brand": "Kenzo",
+      "name": "Kenzo Flower By Kenzo EDP 50ml Set 3pcs",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 189,
+      "price_per_100ml": 378,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044791-0.jpg?v=1796686980",
+      "description": "Contains: Flower By Kenzo 50ml EDP, Body Lotion 75ml &amp; Travel Spray 10ml",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/kenzo-flower-by-kenzo-edp-50ml-set-3pcs",
+      "source_price": 189,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/kenzo-flower-by-kenzo-edp-50ml-set-3pcs",
+          "brand": "Kenzo",
+          "name": "Kenzo Flower By Kenzo EDP 50ml Set 3pcs",
+          "size": "50ml",
+          "price": 189,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044791-0.jpg?v=1796686980"
         }
       ]
     },
@@ -213227,6 +213966,34 @@
       ]
     },
     {
+      "brand": "Hugo Boss",
+      "name": "Hugo Boss The Scent Elixir Parfum Intense 50ml Set 2pcs",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 210,
+      "price_per_100ml": 420,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044775-0.jpg?v=1796686688",
+      "description": "This gift set contains: BOSS THE SCENT INTENSE ELIXIR 50ML , SHOWER GEL 100ML",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-the-scent-elixir-parfum-intense-50ml-set-2pcs",
+      "source_price": 210,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-the-scent-elixir-parfum-intense-50ml-set-2pcs",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss The Scent Elixir Parfum Intense 50ml Set 2pcs",
+          "size": "50ml",
+          "price": 210,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044775-0.jpg?v=1796686688"
+        }
+      ]
+    },
+    {
       "brand": "Gucci",
       "name": "Gucci Flora Gorgeous Orchid EDP Intense 50ml",
       "size": "50ml",
@@ -216135,6 +216902,34 @@
       ]
     },
     {
+      "brand": "Burberry",
+      "name": "Burberry Goddess EDP 50ml Set 2pcs",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 224,
+      "price_per_100ml": 448,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044667-0.jpg?v=1796681503",
+      "description": "This season, celebrate with our curation of new Burberry Beauty gifts – each beautifully wrapped in our iconic Burberry Check. Discover thoughtful expressions of timeless luxury, designed to be gifted. This Burberry Goddess gift set includes Burberry Goddess Eau de Parfum, accompanied by the matching perfumed body lotion. Burberry Goddess Eau de Parfum is a unique gourmand and addictive scent led by a powerful trio of vanilla extracts. On top, a vanilla infusion with woody tonalities; at the heart, a vanilla caviar with a rich sweetness; and at the base, a vanilla absolute enriched with the luminous and floral aromas of lavender. This Burberry Goddess Eau de Parfum is encased in an elegant refillable square bottle. The bottle's front is adorned with a sophisticated gold medallion, adding a contemporary touch to this gorgeous scent. This set includes: • Burberry Goddess Eau de Parfum 50ml (1.6oz) • Burberry Goddess Body Lotion 75ml (2.5oz)",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/burberry-goddess-edp-50ml-set-2pcs",
+      "source_price": 224,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/burberry-goddess-edp-50ml-set-2pcs",
+          "brand": "Burberry",
+          "name": "Burberry Goddess EDP 50ml Set 2pcs",
+          "size": "50ml",
+          "price": 224,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044667-0.jpg?v=1796681503"
+        }
+      ]
+    },
+    {
       "brand": "Givenchy",
       "name": "Givenchy Irresistible Nectar EDP 35ml",
       "size": "35ml",
@@ -217594,6 +218389,34 @@
           "price": 225,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/givenchy-linterdit-elixir-edp-50ml-3274872511828-01.webp?v=1792298252"
+        }
+      ]
+    },
+    {
+      "brand": "Kenzo",
+      "name": "Kenzo Flower By Kenzo EDP 30ml Set 2pcs",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 135,
+      "price_per_100ml": 450,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044790-0.jpg?v=1796686980",
+      "description": "Contains: Flower by Kenzo 30ml EDP &amp; Body Lotion 75ml",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/kenzo-flower-by-kenzo-edp-30ml-set-2pcs",
+      "source_price": 135,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/kenzo-flower-by-kenzo-edp-30ml-set-2pcs",
+          "brand": "Kenzo",
+          "name": "Kenzo Flower By Kenzo EDP 30ml Set 2pcs",
+          "size": "30ml",
+          "price": 135,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044790-0.jpg?v=1796686980"
         }
       ]
     },
@@ -220682,6 +221505,34 @@
       ]
     },
     {
+      "brand": "Givenchy",
+      "name": "Givenchy Irresistible EDP 35ml Set 2pcs",
+      "size": "35ml",
+      "size_ml": 35,
+      "price": 165,
+      "price_per_100ml": 471.43,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044784-0.jpg?v=1796682053",
+      "description": "Contains: Irresistible 35ml EDP &amp; Travel Spray 12.5ml",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/givenchy-irresistible-edp-35ml-set-2pcs",
+      "source_price": 165,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/givenchy-irresistible-edp-35ml-set-2pcs",
+          "brand": "Givenchy",
+          "name": "Givenchy Irresistible EDP 35ml Set 2pcs",
+          "size": "35ml",
+          "price": 165,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044784-0.jpg?v=1796682053"
+        }
+      ]
+    },
+    {
       "brand": "Kenzo",
       "name": "Kenzo Flower Ikebana Indigo EDP 40ml",
       "size": "40ml",
@@ -223424,6 +224275,73 @@
           "price": 245,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20031021-0.png?v=1758319296"
+        }
+      ]
+    },
+    {
+      "brand": "Givenchy",
+      "name": "Givenchy Irresistible EDP 50ml Set 3pcs",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 245,
+      "price_per_100ml": 490,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044789-0.jpg?v=1796682053",
+      "description": "Contains: Irresistible 50ml EDP, Body Lotion 75ml &amp; Travel Spray 12.5ml",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/givenchy-irresistible-edp-50ml-set-3pcs",
+      "source_price": 245,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/givenchy-irresistible-edp-50ml-set-3pcs",
+          "brand": "Givenchy",
+          "name": "Givenchy Irresistible EDP 50ml Set 3pcs",
+          "size": "50ml",
+          "price": 245,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044789-0.jpg?v=1796682053"
+        }
+      ]
+    },
+    {
+      "brand": "Givenchy",
+      "name": "Givenchy L'interdit EDP 50ml Set 3pcs",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 245,
+      "price_per_100ml": 490,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044785-0.jpg?v=1796686507",
+      "description": "Contains: L'Interdit 50ml EDP, Travel Spray 12.5ml &amp; Miniature Rouge Lipstick",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/givenchy-linterdit-edp-50ml-set-3pcs-1",
+      "source_price": 245,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/givenchy-linterdit-edp-50ml-set-3pcs-1",
+          "brand": "Givenchy",
+          "name": "Givenchy L'interdit EDP 50ml Set 3pcs",
+          "size": "50ml",
+          "price": 245,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044785-0.jpg?v=1796686507"
+        },
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/givenchy-linterdit-edp-50ml-set-3pcs",
+          "brand": "Givenchy",
+          "name": "Givenchy L'interdit EDP 50ml Set 3pcs",
+          "size": "50ml",
+          "price": 245,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044786-0.jpg?v=1796686688"
         }
       ]
     },
