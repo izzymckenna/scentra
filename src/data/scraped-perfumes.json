@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T19:03:09.608Z",
-  "count": 5363,
+  "generated_at": "2026-12-12T17:47:17.134Z",
+  "count": 5379,
   "cheapest": {
     "brand": "VV Love",
     "name": "VV Love Hello Mist Body Mist 250ml",
@@ -295,6 +295,62 @@
           "price": 6,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/23_0068cbf6-1b0f-4320-b0dc-3bed4c933125.jpg?v=1710391202"
+        }
+      ]
+    },
+    {
+      "brand": "Dear Body",
+      "name": "Dear Body Sparkling Crystal Fragrance Mist 250ml",
+      "size": "250ml",
+      "size_ml": 250,
+      "price": 6,
+      "price_per_100ml": 2.4,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/84_43e8444c-bc21-478d-908e-3f146faa27eb.jpg?v=1710390737",
+      "description": "Gender female Type Perfume Form spray Scents floral/ woody/spicy/fruity Volume 250ml",
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/dear-body-sparkcryst-frag-mist-250ml",
+      "source_price": 6,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/dear-body-sparkcryst-frag-mist-250ml",
+          "brand": "Dear Body",
+          "name": "Dear Body Sparkling Crystal Fragrance Mist 250ml",
+          "size": "250ml",
+          "price": 6,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/84_43e8444c-bc21-478d-908e-3f146faa27eb.jpg?v=1710390737"
+        }
+      ]
+    },
+    {
+      "brand": "Dear Body",
+      "name": "Dear Body Sparkling Glow Fragrance Mist 250ml",
+      "size": "250ml",
+      "size_ml": 250,
+      "price": 6,
+      "price_per_100ml": 2.4,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/1_-mist-_-3-1-1.png?v=1710390619",
+      "description": "Scents floral/ woody/spicy/fruity Gender female Type Perfume Form spray Scents floral/ woody/spicy/fruity",
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/dear-body-sparkglow-frag-mist-250ml",
+      "source_price": 6,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/dear-body-sparkglow-frag-mist-250ml",
+          "brand": "Dear Body",
+          "name": "Dear Body Sparkling Glow Fragrance Mist 250ml",
+          "size": "250ml",
+          "price": 6,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/1_-mist-_-3-1-1.png?v=1710390619"
         }
       ]
     },
@@ -1897,6 +1953,45 @@
           "price": 4.49,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwea4722b0/images/hi-res/07/E8/R2988243_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "Daise",
+      "name": "Daise Oh So Body Mist 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 4.49,
+      "price_per_100ml": 4.49,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc67470cd/images/hi-res/33/0B/R2988271_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-oh-so-100ml/R2988271.html",
+      "source_price": 4.49,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-oh-so-100ml/R2988271.html",
+          "brand": "Daise",
+          "name": "Daise Body Mist Oh So 100ml",
+          "size": "100ml",
+          "price": 4.49,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc67470cd/images/hi-res/33/0B/R2988271_30.jpg?sw=292&sh=292"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/daise-oh-so-body-mist-100ml",
+          "brand": "Daise",
+          "name": "Daise Oh So Body Mist 100ml",
+          "size": "100ml",
+          "price": 7.64,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/59b8a285-aae2-40f3-b02c-caec30909463.jpg?v=1783607644"
         }
       ]
     },
@@ -4502,6 +4597,62 @@
       ]
     },
     {
+      "brand": "VV Love",
+      "name": "VV Love Macaron Hair&Body Mist Gelato Fluff 60ml",
+      "size": "60ml",
+      "size_ml": 60,
+      "price": 3.99,
+      "price_per_100ml": 6.65,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwee0af176/images/hi-res/96/85/R3118957_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-macaron-hairbody-mist-gelato-fluff-60ml/R3118957.html",
+      "source_price": 3.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-macaron-hairbody-mist-gelato-fluff-60ml/R3118957.html",
+          "brand": "VV Love",
+          "name": "VV Love Macaron Hair&Body Mist Gelato Fluff 60ml",
+          "size": "60ml",
+          "price": 3.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwee0af176/images/hi-res/96/85/R3118957_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Macaron Hair&Body Mist Strawberry Cloud 60ml",
+      "size": "60ml",
+      "size_ml": 60,
+      "price": 3.99,
+      "price_per_100ml": 6.65,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwa2ce174a/images/hi-res/93/F0/R3118958_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-macaron-hairbody-mist-strawberry-cloud-60ml/R3118958.html",
+      "source_price": 3.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-macaron-hairbody-mist-strawberry-cloud-60ml/R3118958.html",
+          "brand": "VV Love",
+          "name": "VV Love Macaron Hair&Body Mist Strawberry Cloud 60ml",
+          "size": "60ml",
+          "price": 3.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwa2ce174a/images/hi-res/93/F0/R3118958_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
       "brand": "Dear Body",
       "name": "Dear Body Always Yours Body Mist 30ml",
       "size": "30ml",
@@ -5358,7 +5509,7 @@
       "price_per_100ml": 7.2,
       "currency": "NZD",
       "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/100573/F2D_200.jpg",
-      "description": "Ariana Grande Sweet Like Candy Body Mist is an irresistible floral fragrance featuring delicious gourmand notes of marshmallow and vanilla. A sweet, powdery, fun fragrance for the young at heart. Middle Notes: Honeysuckle, Plumeria, Jasmine. Base Notes: Cashmere Accord, Vanilla, Marshmallow.",
+      "description": null,
       "source_name": "chemist-warehouse-search-suggest",
       "source_url": "https://www.chemistwarehouse.co.nz/buy/100573/ariana-grande-sweet-like-candy-body-mist-236ml",
       "source_price": 16.99,
@@ -5939,45 +6090,6 @@
           "price": 14.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/english-rose-mist-200ml-p45-359_medium_20341b23-8afe-4c52-a9c8-e6cd211c92a2.jpg?v=1794769233"
-        }
-      ]
-    },
-    {
-      "brand": "Daise",
-      "name": "Daise Oh So Body Mist 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 7.64,
-      "price_per_100ml": 7.64,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/59b8a285-aae2-40f3-b02c-caec30909463.jpg?v=1783607644",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/daise-oh-so-body-mist-100ml",
-      "source_price": 7.64,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/daise-oh-so-body-mist-100ml",
-          "brand": "Daise",
-          "name": "Daise Oh So Body Mist 100ml",
-          "size": "100ml",
-          "price": 7.64,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/59b8a285-aae2-40f3-b02c-caec30909463.jpg?v=1783607644"
-        },
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-oh-so-100ml/R2988271.html",
-          "brand": "Daise",
-          "name": "Daise Body Mist Oh So 100ml",
-          "size": "100ml",
-          "price": 8.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc67470cd/images/hi-res/33/0B/R2988271_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -27740,6 +27852,34 @@
       ]
     },
     {
+      "brand": "Salvatore Ferragamo",
+      "name": "Salvatore Ferragamo Incanto Charms EDT 100ml for Women",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 32,
+      "price_per_100ml": 32,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/incanto-charms_1024x1024_dff36263-7cd4-4e9a-a714-9b0cb7c8f354.jpg?v=1619049809",
+      "description": "Incanto Charms was launched by the designer house of Salvatore Ferragamo in 2006. This scent possesses a blend of Honeysuckle, Passion Fruit, Jasmine, Ottoman Rose, Amyris Wood, Musk. Fragrance Notes: Incanto Charms limited edition is a floral-fruity fantasy, sweet and colorful. It opens with passion fruit and honeysuckle. At its heart, a perfect union of Turkish rose and jasmine. Woody-musky trail is light and comfortable.",
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/salvatore-ferragamo-incanto-charms-edt-100ml-for-women",
+      "source_price": 32,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/salvatore-ferragamo-incanto-charms-edt-100ml-for-women",
+          "brand": "Salvatore Ferragamo",
+          "name": "Salvatore Ferragamo Incanto Charms EDT 100ml for Women",
+          "size": "100ml",
+          "price": 32,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/incanto-charms_1024x1024_dff36263-7cd4-4e9a-a714-9b0cb7c8f354.jpg?v=1619049809"
+        }
+      ]
+    },
+    {
       "brand": "Bargain Chemist",
       "name": "JOOP Homme EDT NS 200ml",
       "size": "200ml",
@@ -28231,6 +28371,34 @@
           "price": 33,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/salvatore-incanto-edp_1024x1024_b72f770a-7131-474d-a04f-7955896f697b.jpg?v=1619049838"
+        }
+      ]
+    },
+    {
+      "brand": "Salvatore Ferragamo",
+      "name": "Salvatore Ferragamo Incanto Bloom EDT 100ml for Women",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 33,
+      "price_per_100ml": 33,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/incanto-bloom_1024x1024_60198b69-8303-46bf-b019-00b4a746154d.jpg?v=1619049811",
+      "description": "A new story to tell by Salvatore Ferragamo: Incanto Bloom reveals the fashionable and charming personality of a young, sophisticated metropolitan woman with a desire for the latest in chic. She loves natural beauty and likes to collect and exhibit icons of style such as the Vara bow—the renowned symbol of pure Ferragamo style and femininity. Fragrance Notes: Incanto Bloom is bright, sophisticated and iconic. Dazzling petals explode into a passionate blooming sensation! A lively and subtle twist of grapefruit flowers and freesia introduces a wide, blossoming bouquet of tea roses and champaca flowers. Extroverted, glamorous and chic, a very special vibration caresses with musk and sensual cashmere wood. With a tantalizing floral-fruity signature, the Incanto Bloom woman adorns herself with flowers—passionately, like an addiction.",
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/salvatore-ferragamo-incanto-bloom-edt-100ml-for-women",
+      "source_price": 33,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/salvatore-ferragamo-incanto-bloom-edt-100ml-for-women",
+          "brand": "Salvatore Ferragamo",
+          "name": "Salvatore Ferragamo Incanto Bloom EDT 100ml for Women",
+          "size": "100ml",
+          "price": 33,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/incanto-bloom_1024x1024_60198b69-8303-46bf-b019-00b4a746154d.jpg?v=1619049811"
         }
       ]
     },
@@ -29223,7 +29391,7 @@
           "brand": "Britney Spears",
           "name": "Britney Spears Midnight Fantasy EDP 100ml",
           "size": "100ml",
-          "price": 39.99,
+          "price": 35.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSMIDNIGHTFANTASYEDP100ML_2.jpg?v=1731022416"
         },
@@ -31627,6 +31795,100 @@
           "price": 39.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/EdHardy100mlEDTMen.jpg?v=1793154830"
+        }
+      ]
+    },
+    {
+      "brand": "Britney Spears",
+      "name": "Britney Spears Blissful Fantasy EDT 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 35.99,
+      "price_per_100ml": 35.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_27.jpg?v=1761008457",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-blissful-fantasy-edt-100ml",
+      "source_price": 35.99,
+      "source_count": 7,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-blissful-fantasy-edt-100ml",
+          "brand": "Britney Spears",
+          "name": "Britney Spears Blissful Fantasy EDT 100ml",
+          "size": "100ml",
+          "price": 35.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_27.jpg?v=1761008457"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/bs-blissful-fantasy-edt-100ml?_pos=6&_psq=Britney+Spears&_psid=a2b56bc0f&_ss=e",
+          "brand": "Britney Spears",
+          "name": "Britney Spears Blissful Fantasy EDT 100ml",
+          "size": "100ml",
+          "price": 39.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_27.jpg?v=1761008457"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/bs-blissful-fantasy-edt-100ml?_pos=7&_psq=Britney+Spears&_psid=48a10a073&_ss=e",
+          "brand": "Britney Spears",
+          "name": "Britney Spears Blissful Fantasy EDT 100ml",
+          "size": "100ml",
+          "price": 39.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_27.jpg?v=1761008457"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/bs-blissful-fantasy-edt-100ml?_pos=10&_psq=Britney+Spears&_psid=cc4a76157&_ss=e",
+          "brand": "Britney Spears",
+          "name": "Britney Spears Blissful Fantasy EDT 100ml",
+          "size": "100ml",
+          "price": 39.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_27.jpg?v=1761008457"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/bs-blissful-fantasy-edt-100ml?_pos=10&_psq=Britney+Spears&_psid=a9b8a3c36&_ss=e",
+          "brand": "Britney Spears",
+          "name": "Britney Spears Blissful Fantasy EDT 100ml",
+          "size": "100ml",
+          "price": 39.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_27.jpg?v=1761008457"
+        },
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/blissful-fantasy-by-britney-spears-100ml-edt?_pos=7&_psq=Britney+Spears&_psid=20de3cfbe&_ss=e",
+          "brand": "Britney Spears",
+          "name": "Blissful Fantasy by Britney Spears 100ml EDT",
+          "size": "100ml",
+          "price": 54.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/britney-blissful-fantasy.png?v=1682478338"
+        },
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/blissful-fantasy-by-britney-spears-100ml-edt?_pos=7&_psq=Britney+Spears&_psid=c2058bda5&_ss=e",
+          "brand": "Britney Spears",
+          "name": "Blissful Fantasy by Britney Spears 100ml EDT",
+          "size": "100ml",
+          "price": 54.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/britney-blissful-fantasy.png?v=1682478338"
         }
       ]
     },
@@ -34276,89 +34538,6 @@
       ]
     },
     {
-      "brand": "Britney Spears",
-      "name": "Britney Spears Blissful Fantasy EDT 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 39.99,
-      "price_per_100ml": 39.99,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_27.jpg?v=1761008457",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/bs-blissful-fantasy-edt-100ml?_pos=6&_psq=Britney+Spears&_psid=a2b56bc0f&_ss=e",
-      "source_price": 39.99,
-      "source_count": 6,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/bs-blissful-fantasy-edt-100ml?_pos=6&_psq=Britney+Spears&_psid=a2b56bc0f&_ss=e",
-          "brand": "Britney Spears",
-          "name": "Britney Spears Blissful Fantasy EDT 100ml",
-          "size": "100ml",
-          "price": 39.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_27.jpg?v=1761008457"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/bs-blissful-fantasy-edt-100ml?_pos=7&_psq=Britney+Spears&_psid=48a10a073&_ss=e",
-          "brand": "Britney Spears",
-          "name": "Britney Spears Blissful Fantasy EDT 100ml",
-          "size": "100ml",
-          "price": 39.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_27.jpg?v=1761008457"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/bs-blissful-fantasy-edt-100ml?_pos=10&_psq=Britney+Spears&_psid=cc4a76157&_ss=e",
-          "brand": "Britney Spears",
-          "name": "Britney Spears Blissful Fantasy EDT 100ml",
-          "size": "100ml",
-          "price": 39.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_27.jpg?v=1761008457"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/bs-blissful-fantasy-edt-100ml?_pos=10&_psq=Britney+Spears&_psid=a9b8a3c36&_ss=e",
-          "brand": "Britney Spears",
-          "name": "Britney Spears Blissful Fantasy EDT 100ml",
-          "size": "100ml",
-          "price": 39.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_27.jpg?v=1761008457"
-        },
-        {
-          "retailer_slug": "perfume-nz",
-          "source_name": "perfume-nz-shopify-suggest",
-          "source_url": "https://www.perfumenz.co.nz/products/blissful-fantasy-by-britney-spears-100ml-edt?_pos=7&_psq=Britney+Spears&_psid=20de3cfbe&_ss=e",
-          "brand": "Britney Spears",
-          "name": "Blissful Fantasy by Britney Spears 100ml EDT",
-          "size": "100ml",
-          "price": 54.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/britney-blissful-fantasy.png?v=1682478338"
-        },
-        {
-          "retailer_slug": "perfume-nz",
-          "source_name": "perfume-nz-shopify-suggest",
-          "source_url": "https://www.perfumenz.co.nz/products/blissful-fantasy-by-britney-spears-100ml-edt?_pos=7&_psq=Britney+Spears&_psid=c2058bda5&_ss=e",
-          "brand": "Britney Spears",
-          "name": "Blissful Fantasy by Britney Spears 100ml EDT",
-          "size": "100ml",
-          "price": 54.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/britney-blissful-fantasy.png?v=1682478338"
-        }
-      ]
-    },
-    {
       "brand": "Joop",
       "name": "Joop FEMME EDT Spray 100ml",
       "size": "100ml",
@@ -35155,6 +35334,45 @@
       ]
     },
     {
+      "brand": "Versace",
+      "name": "Versace Blue Jeans Man Eau De Toilette 75ml",
+      "size": "75ml",
+      "size_ml": 75,
+      "price": 31.49,
+      "price_per_100ml": 41.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/8018365260757versace_blue_jeans_875x875_fa469b31-c979-45da-b650-f3bc93433960.webp?v=1772742980",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/versace-blue-jeans-edt-75ml",
+      "source_price": 31.49,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/versace-blue-jeans-edt-75ml",
+          "brand": "VERSACE",
+          "name": "Versace Blue Jeans EDT Men 75ml",
+          "size": "75ml",
+          "price": 31.49,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/8018365260757versace_blue_jeans_875x875_fa469b31-c979-45da-b650-f3bc93433960.webp?v=1772742980"
+        },
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/51844/versace-blue-jeans-man-eau-de-toilette-75ml",
+          "brand": "Versace",
+          "name": "Versace Blue Jeans Man Eau De Toilette 75ml",
+          "size": "75ml",
+          "price": 34.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/51844/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Katy Perry",
       "name": "Katy Perry Mad Potion EDP 100ml",
       "size": "100ml",
@@ -35817,6 +36035,34 @@
           "price": 43.19,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/lopez-enduring-glow_1024x1024_48ab9732-1bf6-464d-a979-e604e1794fea.jpg?v=1637603024"
+        }
+      ]
+    },
+    {
+      "brand": "Calvin Klein",
+      "name": "Calvin Klein CK One Shock EDT Men 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 43.19,
+      "price_per_100ml": 43.19,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/ck-one-shock-100ml_grande_390feb8f-fc1d-405a-aeee-af4dd355d39f.jpg?v=1606950302",
+      "description": "Get ready to shock with CK One Shock for Him, a rebellious scent for him with surprising and evocative notes. The CK One Shock man’s energy is addictive. He’s shocking and he’s rebellious, and he likes to make waves. His sparkling, dynamic oriental scent creates a stir with its pulsating notes. Fragrance Notes: A Clementine, Cucumber and Red Bull cocktail starts the night off right, creating a sense of pure energy with its sweet crispness. A spicy heart of Black Pepper, Cardamon and Black Basil evoke the smokiness of the space, and the heat of the pressed bodies. The sensual dry down of Ambreine and Cashmeran Musk reveals a skin-like creaminess, and a heady touch of Tobacco Absolute perfectly closes the suggestive fragrance.",
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/calvin-klein-ck-one-shock-edt-100ml-for-men",
+      "source_price": 43.19,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/calvin-klein-ck-one-shock-edt-100ml-for-men",
+          "brand": "Calvin Klein",
+          "name": "Calvin Klein CK One Shock EDT Men 100ml",
+          "size": "100ml",
+          "price": 43.19,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/ck-one-shock-100ml_grande_390feb8f-fc1d-405a-aeee-af4dd355d39f.jpg?v=1606950302"
         }
       ]
     },
@@ -37949,45 +38195,6 @@
     },
     {
       "brand": "Versace",
-      "name": "Versace Blue Jeans Man Eau De Toilette 75ml",
-      "size": "75ml",
-      "size_ml": 75,
-      "price": 34.99,
-      "price_per_100ml": 46.65,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/51844/F2D_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/51844/versace-blue-jeans-man-eau-de-toilette-75ml",
-      "source_price": 34.99,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/51844/versace-blue-jeans-man-eau-de-toilette-75ml",
-          "brand": "Versace",
-          "name": "Versace Blue Jeans Man Eau De Toilette 75ml",
-          "size": "75ml",
-          "price": 34.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/51844/F2D_200.jpg"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/versace-blue-jeans-edt-75ml",
-          "brand": "VERSACE",
-          "name": "Versace Blue Jeans EDT Men 75ml",
-          "size": "75ml",
-          "price": 34.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/8018365260757versace_blue_jeans_875x875_fa469b31-c979-45da-b650-f3bc93433960.webp?v=1772742980"
-        }
-      ]
-    },
-    {
-      "brand": "Versace",
       "name": "Versace Red Jeans Woman Eau De Toilette 75ml",
       "size": "75ml",
       "size_ml": 75,
@@ -40010,6 +40217,45 @@
       ]
     },
     {
+      "brand": "Tommy Hilfiger",
+      "name": "Tommy Hilfiger Tommy Girl Eau De Toilette 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 49.49,
+      "price_per_100ml": 49.49,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/7640496670139.jpg?v=1772748797",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/tommy-hilfiger-tommy-girl-edt-100ml",
+      "source_price": 49.49,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/tommy-hilfiger-tommy-girl-edt-100ml",
+          "brand": "Tommy Hilfiger",
+          "name": "Tommy Hilfiger Tommy Girl EDT 100ml",
+          "size": "100ml",
+          "price": 49.49,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/7640496670139.jpg?v=1772748797"
+        },
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/57891/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml",
+          "brand": "Tommy Hilfiger",
+          "name": "Tommy Hilfiger Tommy Girl Eau De Toilette 100ml",
+          "size": "100ml",
+          "price": 59.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57891/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "So...?",
       "name": "So...? Escapes Grande Body Mist Set 50ml",
       "size": "50ml",
@@ -41230,6 +41476,34 @@
           "price": 49.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/riiffs-ciao.png?v=1791941026"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Lattafa Yara Tous Eau De Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 49.99,
+      "price_per_100ml": 49.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/149067/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/149067/lattafa-yara-tous-eau-de-parfum-100ml",
+      "source_price": 49.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/149067/lattafa-yara-tous-eau-de-parfum-100ml",
+          "brand": "Lattafa",
+          "name": "Lattafa Yara Tous Eau De Parfum 100ml",
+          "size": "100ml",
+          "price": 49.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/149067/F2D_200.jpg"
         }
       ]
     },
@@ -44233,45 +44507,6 @@
           "price": 54.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/calvin-klein-contradiction-men_700x700_879be93e-0728-44f2-a469-ee9dd1a04301.webp?v=1794795303"
-        }
-      ]
-    },
-    {
-      "brand": "Tommy Hilfiger",
-      "name": "Tommy Hilfiger Tommy Girl Eau De Toilette 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 54.99,
-      "price_per_100ml": 54.99,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/7640496670139.jpg?v=1772748797",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/tommy-hilfiger-tommy-girl-edt-100ml",
-      "source_price": 54.99,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/tommy-hilfiger-tommy-girl-edt-100ml",
-          "brand": "Tommy Hilfiger",
-          "name": "Tommy Hilfiger Tommy Girl EDT 100ml",
-          "size": "100ml",
-          "price": 54.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/7640496670139.jpg?v=1772748797"
-        },
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/57891/tommy-hilfiger-tommy-girl-eau-de-toilette-100ml",
-          "brand": "Tommy Hilfiger",
-          "name": "Tommy Hilfiger Tommy Girl Eau De Toilette 100ml",
-          "size": "100ml",
-          "price": 59.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57891/F2D_200.jpg"
         }
       ]
     },
@@ -49590,7 +49825,7 @@
           "brand": "Juicy Couture",
           "name": "Juicy Couture Viva La Juicy Sucre EDP 100ml",
           "size": "100ml",
-          "price": 79.99,
+          "price": 71.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/VLJSucre100ml.jpg?v=1793155461"
         },
@@ -64023,7 +64258,7 @@
           "brand": "Paco Rabanne",
           "name": "Paco Rabanne 1 Million (M) Parfum 200ml",
           "size": "200ml",
-          "price": 219,
+          "price": 197.1,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/15357747167262.jpg?v=1770808423"
         }
@@ -69184,7 +69419,7 @@
       "price_per_100ml": 75.2,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0642/9949/9707/files/GXH_11009846-0.jpg?v=1769482813",
-      "description": null,
+      "description": "The much-loved \"enfant terrible\" of Haute Couture has made this his avant-garde and binding signature since 1976. For men and women alike, the same irreverent sensuality and creativity uphold our diversity of expression. Free as life, his extraordinary classics champion inclusive fashion embracing different people, genres, cultures, the stylish and the popular, the catwalk and the street, today and yesterday. Liberté, égalité, Jean Paul Gaultier! This is the revolution embodied by his collections, exploring fun ways of using stripes and breaking with conformity. His hallmarks? The pink satin corset and the timeless sailor striped top that inspired the torso-shaped bottles for the famous his and her fragrances, Classique and Le Male, in the 90s. Symbolic of addictive and liberated seduction, the designer likes to present them in tin cans, the iconic packaging for all his fragrances. The flamboyant fragrance for her and the sexy and assertive fragrance for him played on fantasy to amaze and entice. Creating endless stories.",
       "source_name": "unichem-shopify-suggest",
       "source_url": "https://www.unichem.co.nz/products/jean-paul-gaultier-le-male-edt-spray-125ml",
       "source_price": 94,
@@ -77813,6 +78048,34 @@
           "price": 124.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/french-avenue-liquid-brun-limited-edition.png?v=1790206246"
+        }
+      ]
+    },
+    {
+      "brand": "Delta Goodrem",
+      "name": "Delta By Delta Goodrem EDP Women 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 25,
+      "price_per_100ml": 83.33,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/ScreenShot2021-05-15at1.36.10PM.jpg?v=1622696832",
+      "description": "Delta By Delta Goodrem EDP 30ml for Women",
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/delta-by-delta-goodrem-edp-30ml-for-women",
+      "source_price": 25,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/delta-by-delta-goodrem-edp-30ml-for-women",
+          "brand": "Delta Goodrem",
+          "name": "Delta By Delta Goodrem EDP Women 30ml",
+          "size": "30ml",
+          "price": 25,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/ScreenShot2021-05-15at1.36.10PM.jpg?v=1622696832"
         }
       ]
     },
@@ -93694,6 +93957,34 @@
       ]
     },
     {
+      "brand": "Issey Miyake",
+      "name": "Issey Miyake For Men Eau De Toilette 75ml 2 Piece Set",
+      "size": "75ml",
+      "size_ml": 75,
+      "price": 74.99,
+      "price_per_100ml": 99.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/65243/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/65243/issey-miyake-for-men-eau-de-toilette-75ml-2-piece-set",
+      "source_price": 74.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/65243/issey-miyake-for-men-eau-de-toilette-75ml-2-piece-set",
+          "brand": "Issey Miyake",
+          "name": "Issey Miyake For Men Eau De Toilette 75ml 2 Piece Set",
+          "size": "75ml",
+          "price": 74.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/65243/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Victoria's Secret",
       "name": "Victoria’s Secret Love Is Heavenly EDP Spray 50ml",
       "size": "50ml",
@@ -94353,6 +94644,45 @@
           "price": 35,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
+        }
+      ]
+    },
+    {
+      "brand": "Tommy Hilfiger",
+      "name": "Tommy Hilfiger Tommy Girl Eau De Toilette 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 31.49,
+      "price_per_100ml": 104.97,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/th.webp?v=1794972122",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml",
+      "source_price": 31.49,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml",
+          "brand": "Tommy Hilfiger",
+          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
+          "size": "30ml",
+          "price": 31.49,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/th.webp?v=1794972122"
+        },
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/57455/tommy-hilfiger-tommy-girl-eau-de-toilette-30ml",
+          "brand": "Tommy Hilfiger",
+          "name": "Tommy Hilfiger Tommy Girl Eau De Toilette 30ml",
+          "size": "30ml",
+          "price": 34.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57455/F2D_200.jpg"
         }
       ]
     },
@@ -98822,7 +99152,7 @@
           "brand": "Versace",
           "name": "Versace Crystal Noir EDP 90ml",
           "size": "90ml",
-          "price": 144.99,
+          "price": 130.49,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/6924188_00_W500_H652.avif?v=1794440062"
         },
@@ -101196,45 +101526,6 @@
       ]
     },
     {
-      "brand": "Tommy Hilfiger",
-      "name": "Tommy Hilfiger Tommy Girl Eau De Toilette 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 34.99,
-      "price_per_100ml": 116.63,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57455/F2D_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/57455/tommy-hilfiger-tommy-girl-eau-de-toilette-30ml",
-      "source_price": 34.99,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/57455/tommy-hilfiger-tommy-girl-eau-de-toilette-30ml",
-          "brand": "Tommy Hilfiger",
-          "name": "Tommy Hilfiger Tommy Girl Eau De Toilette 30ml",
-          "size": "30ml",
-          "price": 34.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57455/F2D_200.jpg"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml",
-          "brand": "Tommy Hilfiger",
-          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
-          "size": "30ml",
-          "price": 34.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/th.webp?v=1794972122"
-        }
-      ]
-    },
-    {
       "brand": "Tommy",
       "name": "Tommy Hilfiger Tommy Forever Eau De Toilette 30ml",
       "size": "30ml",
@@ -101769,6 +102060,45 @@
           "price": 116.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/11777575125022.jpg?v=1662888695"
+        }
+      ]
+    },
+    {
+      "brand": "Marc Jacobs",
+      "name": "Marc Jacobs Daisy Love Eau De Toilette 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 116.99,
+      "price_per_100ml": 116.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/MJ_daisy_love_100ml.jpg?v=1783558286",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/marc-jacobs-daisy-love-edt-100ml",
+      "source_price": 116.99,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/marc-jacobs-daisy-love-edt-100ml",
+          "brand": "Marc Jacobs",
+          "name": "Marc Jacobs Daisy Love EDT 100ml",
+          "size": "100ml",
+          "price": 116.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/MJ_daisy_love_100ml.jpg?v=1783558286"
+        },
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/89893/marc-jacobs-daisy-love-eau-de-toilette-100ml",
+          "brand": "Marc Jacobs",
+          "name": "Marc Jacobs Daisy Love Eau De Toilette 100ml",
+          "size": "100ml",
+          "price": 129.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/89893/3DF_200.jpg"
         }
       ]
     },
@@ -103352,6 +103682,34 @@
           "price": 59.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/54790/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Dolce & Gabbana",
+      "name": "Dolce & Gabbana For Men The One Eau De Toilette 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 59.99,
+      "price_per_100ml": 119.98,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57682/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/57682/dolce-gabbana-for-men-the-one-eau-de-toilette-50ml",
+      "source_price": 59.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/57682/dolce-gabbana-for-men-the-one-eau-de-toilette-50ml",
+          "brand": "Dolce & Gabbana",
+          "name": "Dolce & Gabbana For Men The One Eau De Toilette 50ml",
+          "size": "50ml",
+          "price": 59.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57682/F2D_200.jpg"
         }
       ]
     },
@@ -108236,45 +108594,6 @@
           "price": 129.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/77832/2DF_200.jpg"
-        }
-      ]
-    },
-    {
-      "brand": "Marc Jacobs",
-      "name": "Marc Jacobs Daisy Love Eau De Toilette 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 129.99,
-      "price_per_100ml": 129.99,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/89893/3DF_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/89893/marc-jacobs-daisy-love-eau-de-toilette-100ml",
-      "source_price": 129.99,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/89893/marc-jacobs-daisy-love-eau-de-toilette-100ml",
-          "brand": "Marc Jacobs",
-          "name": "Marc Jacobs Daisy Love Eau De Toilette 100ml",
-          "size": "100ml",
-          "price": 129.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/89893/3DF_200.jpg"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/marc-jacobs-daisy-love-edt-100ml",
-          "brand": "Marc Jacobs",
-          "name": "Marc Jacobs Daisy Love EDT 100ml",
-          "size": "100ml",
-          "price": 129.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/MJ_daisy_love_100ml.jpg?v=1783558286"
         }
       ]
     },
@@ -114274,6 +114593,84 @@
       ]
     },
     {
+      "brand": "Jo Milano",
+      "name": "Jo Milano Game of Spades King Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 145,
+      "price_per_100ml": 145,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/JoMilanoGameOfSpadesKingParfum100mlUnisex.jpg?v=1781827848",
+      "description": "Jo Milano Game of Spades King Parfum 100ml – Unisex Perfume Jo Milano Game of Spades King Parfum 100ml – Unisex Perfume is a fruity citrus amber fragrance that brings orange, lemon and bergamot into a bright, confident Game of Spades signature. Juicy fruit, amber, Madagascar vanilla and white musk give the composition a smooth transition from sparkling freshness to soft warmth. King is an approachable yet distinctive choice for fragrance wearers who enjoy citrus and fruit without losing the polished depth of amber, vanilla and clean musk. It suits daytime wear, weekends, travel, social occasions and relaxed evenings. Buy Jo Milano perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new retail packaging unless otherwise stated. Fragrance Notes Top Notes: Orange, Lemon and Bergamot. Heart Notes: Fruity Notes. Base Notes: Amber, Madagascar Vanilla and White Musk. Scent Profile King opens with bright orange, lemon and bergamot before moving into a smooth, juicy fruit accord. Amber, Madagascar vanilla and white musk form a soft, clean dry-down that balances sweetness with an easy modern finish. Bright citrus Juicy fruit Soft amber Madagascar vanilla White musk Smooth and clean Who Is It For? This Jo Milano unisex perfume is ideal for customers who enjoy easy-to-wear fruity citrus fragrances with soft vanilla, amber and musk. Fragrance has no fixed gender, so the notes, concentration and overall scent profile should guide the choice. When to Wear Best For: Daytime wear, weekends, casual occasions, travel, social events and relaxed evenings. Season: Best suited to spring, summer and mild year-round New Zealand wear. Application: Begin lightly for work or enclosed spaces and adjust for evening or outdoor wear. Gifting: An approachable gifting choice for someone who enjoys bright citrus, fruit, vanilla and clean musk. Longevity & Sillage As a Parfum, King is designed to provide a noticeable scent impression as it moves from bright citrus into a soft amber, vanilla and white-musk trail. Exact longevity, projection and development vary with skin chemistry, application, climate and storage conditions. More Jo Milano Game of Spades Fragrances to Explore Jo Milano Game of Spades Boston Parfum 100ml — a fruitier aromatic direction with pineapple, juniper and vetiver. Jo Milano Game of Spades Win Parfum 100ml — a fruity floral gourmand direction with litchi, peony, praline and musk. Jo Milano Game of Spades Opal Parfum 100ml — a woody floral amber direction with fruit, floral spice and musk. Jo Milano Game of Spades Full House EDP 100ml — a fresher citrus, ginger, black-tea and woody direction. Similar Designer Fragrances Dolce & Gabbana Light Blue Pour Homme EDP 100ml — a fresh citrus designer alternative. Hugo Boss Bottled Parfum 100ml — a warmer woody and amber designer option. These are not identical fragrances; they are alternative scent directions for customers comparing related notes, moods or wearing occasions. Premium & Niche Alternatives Xerjoff Erba Pura EDP 100ml — a richer premium fruit-and-musk fragrance. Parfums de Marly Perseus EDP 125ml — a brighter premium citrus direction. Explore More Fragrances Browse more Jo Milano perfumes , unisex fragrances , niche perfumes , perfumes and fragrances and perfume gift sets from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new retail packaging unless otherwise stated. Product Details Brand: Jo Milano Collection: Game of Spades Fragrance: King Size: 100ml Concentration: Parfum Gender: Unisex Fragrance Family: Fruity Citrus Amber Format: Spray SKU/Barcode: 860009248601 Packaging: Brand-new retail packaging unless otherwise stated What’s Included: One Jo Milano Game of Spades King Parfum 100ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
+      "source_name": "gadgets-online-shopify-suggest",
+      "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-king-edp-100ml-unisex",
+      "source_price": 145,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-king-edp-100ml-unisex",
+          "brand": "Jo Milano",
+          "name": "Jo Milano Game of Spades King Parfum 100ml",
+          "size": "100ml",
+          "price": 145,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/JoMilanoGameOfSpadesKingParfum100mlUnisex.jpg?v=1781827848"
+        },
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-win-100ml-parfum-unisex",
+          "brand": "Jo Milano",
+          "name": "Jo Milano Game of Spades Win Parfum 100ml",
+          "size": "100ml",
+          "price": 145,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-of-Spades-Win-100ml-Parfum-Unisex-860009248632.jpg?v=1781827721"
+        }
+      ]
+    },
+    {
+      "brand": "Jo Milano",
+      "name": "Jo Milano Game of Spades Rouge Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 145,
+      "price_per_100ml": 145,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/JoMilanoGameOfSpadesRougeParfum100mlUnisex.jpg?v=1781827848",
+      "description": "Jo Milano Game of Spades Rouge Parfum 100ml – Unisex Perfume Jo Milano Game of Spades Rouge Parfum 100ml – Unisex Perfume is an amber woody spicy fragrance that brings orange, jasmine and saffron into a smooth Game of Spades composition. Ambergris, amberwood and hedione create a radiant centre before cedarwood, fir resin, oakmoss, ambroxan and sugar shape a warm, textured dry-down. Rouge Parfum balances citrus brightness and floral spice with resinous woods and a measured sweet accent. It suits evenings, dinners, date nights, celebrations, special occasions and cooler New Zealand weather. Buy Jo Milano perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new retail packaging unless otherwise stated. Fragrance Notes Top Notes: Orange, Jasmine and Saffron. Heart Notes: Ambergris, Amberwood and Hedione. Base Notes: Cedarwood, Fir Resin, Oakmoss, Ambroxan and Sugar. Scent Profile Rouge Parfum opens with orange brightness, jasmine and saffron before ambergris, amberwood and hedione add radiance and warmth. Cedarwood, fir resin, oakmoss, ambroxan and sugar form a woody, resinous and softly sweet finish. Bright orange Floral jasmine Warm saffron Radiant amberwood Resinous cedar Soft sweetness Who Is It For? This Jo Milano unisex perfume is ideal for customers who enjoy saffron-led amber fragrances with floral brightness, resinous woods and a controlled sweet finish. Fragrance has no fixed gender, so the notes, concentration and overall scent profile should guide the choice. When to Wear Best For: Evenings, dinners, date nights, celebrations, special occasions and polished social wear. Season: Best suited to autumn, winter and cooler New Zealand evenings. Application: Begin lightly in enclosed spaces and adjust for outdoor or evening wear. Gifting: A strong gifting choice for someone who enjoys saffron, amber, resinous woods and modern sweetness. Longevity & Sillage As a Parfum, Rouge is designed to provide a noticeable scent impression as it moves from orange, jasmine and saffron into amberwood, resins and cedar. Exact longevity, projection and development vary with skin chemistry, application, climate and storage conditions. More Jo Milano Game of Spades Fragrances to Explore Jo Milano Game of Spades Rouge Extrait de Parfum 100ml — an aromatic interpretation with lavender, jasmine, amberwood and musk. Jo Milano Game of Spades Wildcard Parfum 100ml — an almond, saffron, jasmine and ambered-woods direction. Jo Milano Game of Spades Diamond Parfum 100ml — a warm cognac, cinnamon, vanilla and praline direction. Jo Milano Game of Spades Royale Parfum 100ml — a hazelnut, cacao, jasmine and caramel gourmand direction. Similar Designer Fragrances Valentino Uomo Born in Roma Intense EDP 100ml — a warm vanilla-led designer fragrance for evening wear. Hugo Boss Bottled Parfum 100ml — a smoother woody-spicy designer alternative. These are not identical fragrances; they are alternative scent directions for customers comparing related notes, moods or wearing occasions. Premium & Niche Alternatives Parfums de Marly Carlisle EDP 125ml — a richer premium woody-spicy fragrance. Xerjoff Naxos EDP 100ml — a warm niche blend of citrus, lavender, honey and tobacco. Explore More Fragrances Browse more Jo Milano perfumes , unisex fragrances , niche perfumes , perfumes and fragrances and perfume gift sets from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new retail packaging unless otherwise stated. Product Details Brand: Jo Milano Collection: Game of Spades Fragrance: Rouge Size: 100ml Concentration: Parfum Gender: Unisex Fragrance Family: Amber Woody Spicy Format: Spray SKU/Barcode: 860009248618 Packaging: Brand-new retail packaging unless otherwise stated What’s Included: One Jo Milano Game of Spades Rouge Parfum 100ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
+      "source_name": "gadgets-online-shopify-suggest",
+      "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-rouge-parfum-100ml-unisex",
+      "source_price": 145,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-rouge-parfum-100ml-unisex",
+          "brand": "Jo Milano",
+          "name": "Jo Milano Game of Spades Rouge Parfum 100ml",
+          "size": "100ml",
+          "price": 145,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/JoMilanoGameOfSpadesRougeParfum100mlUnisex.jpg?v=1781827848"
+        },
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-rouge-100ml-edp-unisex",
+          "brand": "Jo Milano",
+          "name": "Jo Milano Game of Spades Rouge Extrait de Parfum 100ml",
+          "size": "100ml",
+          "price": 155,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-Of-Spades-Rouge-100ML-EDP-Unisex-860009248656.jpg?v=1781827680"
+        }
+      ]
+    },
+    {
       "brand": "Mont Blanc",
       "name": "Montblanc Lady Emblem Elixir EDP 75ml",
       "size": "75ml",
@@ -116024,84 +116421,6 @@
     },
     {
       "brand": "Jo Milano",
-      "name": "Jo Milano Game of Spades King Parfum 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 149,
-      "price_per_100ml": 149,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/JoMilanoGameOfSpadesKingParfum100mlUnisex.jpg?v=1781827848",
-      "description": "Jo Milano Game of Spades King Parfum 100ml – Unisex Perfume Jo Milano Game of Spades King Parfum 100ml – Unisex Perfume is a fruity citrus amber fragrance that brings orange, lemon and bergamot into a bright, confident Game of Spades signature. Juicy fruit, amber, Madagascar vanilla and white musk give the composition a smooth transition from sparkling freshness to soft warmth. King is an approachable yet distinctive choice for fragrance wearers who enjoy citrus and fruit without losing the polished depth of amber, vanilla and clean musk. It suits daytime wear, weekends, travel, social occasions and relaxed evenings. Buy Jo Milano perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new retail packaging unless otherwise stated. Fragrance Notes Top Notes: Orange, Lemon and Bergamot. Heart Notes: Fruity Notes. Base Notes: Amber, Madagascar Vanilla and White Musk. Scent Profile King opens with bright orange, lemon and bergamot before moving into a smooth, juicy fruit accord. Amber, Madagascar vanilla and white musk form a soft, clean dry-down that balances sweetness with an easy modern finish. Bright citrus Juicy fruit Soft amber Madagascar vanilla White musk Smooth and clean Who Is It For? This Jo Milano unisex perfume is ideal for customers who enjoy easy-to-wear fruity citrus fragrances with soft vanilla, amber and musk. Fragrance has no fixed gender, so the notes, concentration and overall scent profile should guide the choice. When to Wear Best For: Daytime wear, weekends, casual occasions, travel, social events and relaxed evenings. Season: Best suited to spring, summer and mild year-round New Zealand wear. Application: Begin lightly for work or enclosed spaces and adjust for evening or outdoor wear. Gifting: An approachable gifting choice for someone who enjoys bright citrus, fruit, vanilla and clean musk. Longevity & Sillage As a Parfum, King is designed to provide a noticeable scent impression as it moves from bright citrus into a soft amber, vanilla and white-musk trail. Exact longevity, projection and development vary with skin chemistry, application, climate and storage conditions. More Jo Milano Game of Spades Fragrances to Explore Jo Milano Game of Spades Boston Parfum 100ml — a fruitier aromatic direction with pineapple, juniper and vetiver. Jo Milano Game of Spades Win Parfum 100ml — a fruity floral gourmand direction with litchi, peony, praline and musk. Jo Milano Game of Spades Opal Parfum 100ml — a woody floral amber direction with fruit, floral spice and musk. Jo Milano Game of Spades Full House EDP 100ml — a fresher citrus, ginger, black-tea and woody direction. Similar Designer Fragrances Dolce & Gabbana Light Blue Pour Homme EDP 100ml — a fresh citrus designer alternative. Hugo Boss Bottled Parfum 100ml — a warmer woody and amber designer option. These are not identical fragrances; they are alternative scent directions for customers comparing related notes, moods or wearing occasions. Premium & Niche Alternatives Xerjoff Erba Pura EDP 100ml — a richer premium fruit-and-musk fragrance. Parfums de Marly Perseus EDP 125ml — a brighter premium citrus direction. Explore More Fragrances Browse more Jo Milano perfumes , unisex fragrances , niche perfumes , perfumes and fragrances and perfume gift sets from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new retail packaging unless otherwise stated. Product Details Brand: Jo Milano Collection: Game of Spades Fragrance: King Size: 100ml Concentration: Parfum Gender: Unisex Fragrance Family: Fruity Citrus Amber Format: Spray SKU/Barcode: 860009248601 Packaging: Brand-new retail packaging unless otherwise stated What’s Included: One Jo Milano Game of Spades King Parfum 100ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
-      "source_name": "gadgets-online-shopify-suggest",
-      "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-king-edp-100ml-unisex",
-      "source_price": 149,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "gadgets-online",
-          "source_name": "gadgets-online-shopify-suggest",
-          "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-king-edp-100ml-unisex",
-          "brand": "Jo Milano",
-          "name": "Jo Milano Game of Spades King Parfum 100ml",
-          "size": "100ml",
-          "price": 149,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/JoMilanoGameOfSpadesKingParfum100mlUnisex.jpg?v=1781827848"
-        },
-        {
-          "retailer_slug": "gadgets-online",
-          "source_name": "gadgets-online-shopify-suggest",
-          "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-win-100ml-parfum-unisex",
-          "brand": "Jo Milano",
-          "name": "Jo Milano Game of Spades Win Parfum 100ml",
-          "size": "100ml",
-          "price": 149,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-of-Spades-Win-100ml-Parfum-Unisex-860009248632.jpg?v=1781827721"
-        }
-      ]
-    },
-    {
-      "brand": "Jo Milano",
-      "name": "Jo Milano Game of Spades Rouge Parfum 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 149,
-      "price_per_100ml": 149,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/JoMilanoGameOfSpadesRougeParfum100mlUnisex.jpg?v=1781827848",
-      "description": "Jo Milano Game of Spades Rouge Parfum 100ml – Unisex Perfume Jo Milano Game of Spades Rouge Parfum 100ml – Unisex Perfume is an amber woody spicy fragrance that brings orange, jasmine and saffron into a smooth Game of Spades composition. Ambergris, amberwood and hedione create a radiant centre before cedarwood, fir resin, oakmoss, ambroxan and sugar shape a warm, textured dry-down. Rouge Parfum balances citrus brightness and floral spice with resinous woods and a measured sweet accent. It suits evenings, dinners, date nights, celebrations, special occasions and cooler New Zealand weather. Buy Jo Milano perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new retail packaging unless otherwise stated. Fragrance Notes Top Notes: Orange, Jasmine and Saffron. Heart Notes: Ambergris, Amberwood and Hedione. Base Notes: Cedarwood, Fir Resin, Oakmoss, Ambroxan and Sugar. Scent Profile Rouge Parfum opens with orange brightness, jasmine and saffron before ambergris, amberwood and hedione add radiance and warmth. Cedarwood, fir resin, oakmoss, ambroxan and sugar form a woody, resinous and softly sweet finish. Bright orange Floral jasmine Warm saffron Radiant amberwood Resinous cedar Soft sweetness Who Is It For? This Jo Milano unisex perfume is ideal for customers who enjoy saffron-led amber fragrances with floral brightness, resinous woods and a controlled sweet finish. Fragrance has no fixed gender, so the notes, concentration and overall scent profile should guide the choice. When to Wear Best For: Evenings, dinners, date nights, celebrations, special occasions and polished social wear. Season: Best suited to autumn, winter and cooler New Zealand evenings. Application: Begin lightly in enclosed spaces and adjust for outdoor or evening wear. Gifting: A strong gifting choice for someone who enjoys saffron, amber, resinous woods and modern sweetness. Longevity & Sillage As a Parfum, Rouge is designed to provide a noticeable scent impression as it moves from orange, jasmine and saffron into amberwood, resins and cedar. Exact longevity, projection and development vary with skin chemistry, application, climate and storage conditions. More Jo Milano Game of Spades Fragrances to Explore Jo Milano Game of Spades Rouge Extrait de Parfum 100ml — an aromatic interpretation with lavender, jasmine, amberwood and musk. Jo Milano Game of Spades Wildcard Parfum 100ml — an almond, saffron, jasmine and ambered-woods direction. Jo Milano Game of Spades Diamond Parfum 100ml — a warm cognac, cinnamon, vanilla and praline direction. Jo Milano Game of Spades Royale Parfum 100ml — a hazelnut, cacao, jasmine and caramel gourmand direction. Similar Designer Fragrances Valentino Uomo Born in Roma Intense EDP 100ml — a warm vanilla-led designer fragrance for evening wear. Hugo Boss Bottled Parfum 100ml — a smoother woody-spicy designer alternative. These are not identical fragrances; they are alternative scent directions for customers comparing related notes, moods or wearing occasions. Premium & Niche Alternatives Parfums de Marly Carlisle EDP 125ml — a richer premium woody-spicy fragrance. Xerjoff Naxos EDP 100ml — a warm niche blend of citrus, lavender, honey and tobacco. Explore More Fragrances Browse more Jo Milano perfumes , unisex fragrances , niche perfumes , perfumes and fragrances and perfume gift sets from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new retail packaging unless otherwise stated. Product Details Brand: Jo Milano Collection: Game of Spades Fragrance: Rouge Size: 100ml Concentration: Parfum Gender: Unisex Fragrance Family: Amber Woody Spicy Format: Spray SKU/Barcode: 860009248618 Packaging: Brand-new retail packaging unless otherwise stated What’s Included: One Jo Milano Game of Spades Rouge Parfum 100ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
-      "source_name": "gadgets-online-shopify-suggest",
-      "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-rouge-parfum-100ml-unisex",
-      "source_price": 149,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "gadgets-online",
-          "source_name": "gadgets-online-shopify-suggest",
-          "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-rouge-parfum-100ml-unisex",
-          "brand": "Jo Milano",
-          "name": "Jo Milano Game of Spades Rouge Parfum 100ml",
-          "size": "100ml",
-          "price": 149,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/JoMilanoGameOfSpadesRougeParfum100mlUnisex.jpg?v=1781827848"
-        },
-        {
-          "retailer_slug": "gadgets-online",
-          "source_name": "gadgets-online-shopify-suggest",
-          "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-rouge-100ml-edp-unisex",
-          "brand": "Jo Milano",
-          "name": "Jo Milano Game of Spades Rouge Extrait de Parfum 100ml",
-          "size": "100ml",
-          "price": 155,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-Of-Spades-Rouge-100ML-EDP-Unisex-860009248656.jpg?v=1781827680"
-        }
-      ]
-    },
-    {
-      "brand": "Jo Milano",
       "name": "Jo Milano Game of Spades Wildcard Parfum 100ml",
       "size": "100ml",
       "size_ml": 100,
@@ -116225,6 +116544,73 @@
           "price": 149,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/products/victoria_s_bombshell_seduction_100ml_edp.jpg?v=1777622522"
+        }
+      ]
+    },
+    {
+      "brand": "Jo Milano",
+      "name": "Jo Milano Game of Spades Diamond Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 149,
+      "price_per_100ml": 149,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-of-Spades-Diamond-100ml-Parfum-Unisex-850051043064.jpg?v=1781827720",
+      "description": "Jo Milano Game of Spades Diamond Parfum 100ml – Unisex Perfume Jo Milano Game of Spades Diamond Parfum 100ml – Unisex Perfume is an amber spicy gourmand fragrance that brings warm cognac, black pepper and a lift of orange into a composed Game of Spades signature. It is designed for fragrance wearers who want a distinctive scent with clear character, balanced transitions and a polished unisex finish. The composition opens with warm cognac, black pepper and orange, develops through lavender, cinnamon, tonka bean and oak with smooth spiced richness, and settles into amber, sandalwood, vanilla and praline. This contrast makes Diamond well suited to evenings, dinners, date nights, celebrations, special occasions and dressed-up winter wear. Buy Jo Milano perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new retail packaging unless otherwise stated. Fragrance Notes Top Notes: Cognac, Black Pepper and Orange. Heart Notes: Lavender, Cinnamon, Tonka Bean and Oak. Base Notes: Amber, Sandalwood, Vanilla and Praline. Scent Profile Diamond opens with warm cognac, black pepper and orange before moving into lavender, cinnamon, tonka bean and oak. The dry-down brings amber, sandalwood, vanilla and praline, giving the fragrance its amber spicy gourmand identity. Warm cognac Black pepper Aromatic lavender Cinnamon and tonka Amber woods Vanilla praline Who Is It For? This Jo Milano unisex perfume is ideal for customers who enjoy warm amber, boozy spice and gourmand sweetness balanced by woods and aromatic lavender. Fragrance has no fixed gender, so the notes, concentration and overall scent profile should guide the choice. When to Wear Best For: Evenings, dinners, date nights, celebrations, special occasions and dressed-up winter wear. Season: Best suited to autumn, winter and cool New Zealand evenings. Application: Begin lightly for enclosed spaces and adjust for evening or outdoor wear. Gifting: A rich gifting option for someone who enjoys warm spicy, amber or gourmand fragrances. Longevity & Sillage As a Parfum, Diamond is designed to provide a noticeable scent impression as it moves from warm cognac into vanilla praline and amber woods. Exact longevity, projection and development vary with skin chemistry, application, climate and storage conditions. More Jo Milano Game of Spades Fragrances to Explore Jo Milano Game of Spades Royale Parfum 100ml — a gourmand amber woody direction with hazelnut, cacao, jasmine and caramel. Jo Milano Game of Spades Moon Parfum 100ml — a floral aquatic gourmand direction with white florals, coffee and caramel. Jo Milano Game of Spades Wildcard Parfum 100ml — an amber woody direction with almond, saffron, jasmine and musk. Jo Milano Game of Spades Rouge Parfum 100ml — an amber woody spicy direction with orange, saffron, amberwood and cedar. Similar Designer Fragrances Valentino Uomo Born in Roma Intense EDP 100ml — a vanilla-rich designer fragrance for evening wear. Hugo Boss Bottled Parfum 100ml — a smoother woody-spicy designer alternative. These are not identical fragrances; they are alternative scent directions for customers comparing related notes, moods or wearing occasions. Premium & Niche Alternatives Parfums de Marly Althaïr EDP 125ml — a premium vanilla, spice and woods direction. Xerjoff Naxos EDP 100ml — a richer niche blend of citrus, lavender, honey and tobacco. Explore More Fragrances Browse more Jo Milano perfumes , unisex fragrances , niche perfumes , perfumes and fragrances and perfume gift sets from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new retail packaging unless otherwise stated. Product Details Brand: Jo Milano Collection: Game of Spades Fragrance: Diamond Size: 100ml Concentration: Parfum Gender: Unisex Fragrance Family: Amber Spicy Gourmand Format: Spray SKU/Barcode: 850051043064 Packaging: Brand-new retail packaging unless otherwise stated What’s Included: One Jo Milano Game of Spades Diamond Parfum 100ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
+      "source_name": "gadgets-online-shopify-suggest",
+      "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-diamond-100ml-parfum-unisex",
+      "source_price": 149,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-diamond-100ml-parfum-unisex",
+          "brand": "Jo Milano",
+          "name": "Jo Milano Game of Spades Diamond Parfum 100ml",
+          "size": "100ml",
+          "price": 149,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-of-Spades-Diamond-100ml-Parfum-Unisex-850051043064.jpg?v=1781827720"
+        }
+      ]
+    },
+    {
+      "brand": "Jo Milano",
+      "name": "Jo Milano Game of Spades Royale Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 149,
+      "price_per_100ml": 149,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-of-Spades-Royale-100ml-Parfum-Unisex-860009248670.jpg?v=1781827718",
+      "description": "Jo Milano Game of Spades Royale Parfum 100ml – Unisex Perfume Jo Milano Game of Spades Royale Parfum 100ml – Unisex Perfume is a gourmand amber woody fragrance that layers hazelnut and cacao over jasmine sambac, cedarwood, caramel, ambroxan and moss. The composition balances roasted sweetness with floral brightness and a dry woody base for a rich Game of Spades signature. Royale develops from a nutty cocoa opening into jasmine and cedar before caramel, ambroxan and moss add warmth, smoothness and texture. It suits evenings, dinners, date nights, celebrations, gifting and cooler-weather statement wear. Buy Jo Milano perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new retail packaging unless otherwise stated. Fragrance Notes Top Notes: Hazelnut and Cacao. Heart Notes: Jasmine Sambac and Cedarwood. Base Notes: Caramel, Ambroxan and Moss. Scent Profile Royale opens with roasted hazelnut and cacao before jasmine sambac lifts the composition and cedarwood adds structure. Caramel and ambroxan create smooth warmth, while moss keeps the dry-down textured and grounded. Roasted hazelnut Dark cacao Jasmine sambac Dry cedarwood Warm caramel Amber and moss Who Is It For? This Jo Milano unisex perfume is ideal for customers who enjoy nutty gourmand fragrances with cacao and caramel balanced by jasmine, cedarwood and moss. Fragrance has no fixed gender, so the notes, concentration and overall scent profile should guide the choice. When to Wear Best For: Evenings, dinners, date nights, celebrations, gifting and statement social wear. Season: Best suited to autumn, winter and cooler New Zealand evenings. Application: Begin lightly in enclosed spaces and adjust for outdoor or evening wear. Gifting: A rich gifting option for someone who enjoys cacao, nuts, caramel and warm woods. Longevity & Sillage As a Parfum, Royale is designed to provide a noticeable scent impression as it moves from hazelnut and cacao into caramel, ambered woods and moss. Exact longevity, projection and development vary with skin chemistry, application, climate and storage conditions. More Jo Milano Game of Spades Fragrances to Explore Jo Milano Game of Spades Diamond Parfum 100ml — a cognac, cinnamon, vanilla and praline gourmand direction. Jo Milano Game of Spades Moon Parfum 100ml — a floral, aquatic, coffee and caramel direction. Jo Milano Game of Spades Win Parfum 100ml — a brighter litchi, peony, praline and musk direction. Jo Milano Game of Spades Rouge Parfum 100ml — a saffron, amberwood, resin and cedar direction. Similar Designer Fragrances Valentino Uomo Born in Roma Intense EDP 100ml — a warm vanilla-led designer alternative. Hugo Boss Bottled Parfum 100ml — a smoother woody-spicy option for dressed-up wear. These are not identical fragrances; they are alternative scent directions for customers comparing related notes, moods or wearing occasions. Premium & Niche Alternatives Parfums de Marly Althaïr EDP 125ml — a premium vanilla, spice and woods direction. Xerjoff Naxos EDP 100ml — a warm niche fragrance with citrus, lavender, honey and tobacco. Explore More Fragrances Browse more Jo Milano perfumes , unisex fragrances , niche perfumes , perfumes and fragrances and perfume gift sets from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new retail packaging unless otherwise stated. Product Details Brand: Jo Milano Collection: Game of Spades Fragrance: Royale Size: 100ml Concentration: Parfum Gender: Unisex Fragrance Family: Gourmand Amber Woody Format: Spray SKU/Barcode: 860009248670 Packaging: Brand-new retail packaging unless otherwise stated What’s Included: One Jo Milano Game of Spades Royale Parfum 100ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
+      "source_name": "gadgets-online-shopify-suggest",
+      "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-royale-100ml-parfum-unisex",
+      "source_price": 149,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-royale-100ml-parfum-unisex",
+          "brand": "Jo Milano",
+          "name": "Jo Milano Game of Spades Royale Parfum 100ml",
+          "size": "100ml",
+          "price": 149,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-of-Spades-Royale-100ml-Parfum-Unisex-860009248670.jpg?v=1781827718"
+        },
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-opal-100ml-edp-unisex",
+          "brand": "Jo Milano",
+          "name": "Jo Milano Game of Spades Opal Parfum 100ml",
+          "size": "100ml",
+          "price": 155,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-Of-Spades-Opal-100ML-EDP-Unisex-850051043316.jpg?v=1781827680"
         }
       ]
     },
@@ -116974,18 +117360,18 @@
     },
     {
       "brand": "Maison Margiela",
-      "name": "Maison Margiela REPLICA Jazz Club EDT 100ml",
+      "name": "Maison Margiela Replica Jazz Club EDT 100ml",
       "size": "100ml",
       "size_ml": 100,
       "price": 149.99,
       "price_per_100ml": 149.99,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/download_6_ca9b63bd-89ef-47a0-a7e7-e1e56c69a971.jpg?v=1728894722",
-      "description": "Maison Margiela REPLICA Jazz Club EDT 100ml Unisex Maison Margiela REPLICA Jazz Club EDT 100ml is an amber woody unisex fragrance inspired by the intimate atmosphere of a private jazz club. Pink pepper, lemon and neroli create a bright, spicy opening before rum, aromatic herbs and vetiver develop into a warm base of tobacco leaf, styrax and vanilla. This 100ml Eau de Toilette is ideal for customers who enjoy boozy fragrances, warm tobacco, soft vanilla, aromatic spice and smooth woody scents. Its rich but polished character is particularly suited to dinners, date nights, evening events, celebrations and cooler-weather signature wear. Buy Maison Margiela REPLICA fragrances from Gadgets Online NZ, a New Zealand-owned business operating since 2008, with NZ-wide delivery, our Onehunga, Auckland retail store, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Pink pepper essence, Primofiore lemon oil and neroli oil. Heart Notes: Rum absolute, clary sage oil and Java vetiver oil. Base Notes: Styrax resin, tobacco leaf absolute and vanilla bean CO₂. Scent Profile Jazz Club opens with sparkling lemon and neroli sharpened by pink pepper. Rum absolute gives the heart its warm cocktail-like character, while clary sage and vetiver add aromatic dryness. Tobacco leaf, styrax and vanilla create a smooth, smoky-sweet dry-down reminiscent of aged spirits, polished wood and a softly lit evening interior. Who Is It For? Recommended for customers who enjoy rum, tobacco, vanilla, aromatic spice and warm woody fragrances. Although its atmosphere is traditionally masculine, Maison Margiela presents Jazz Club as a universal fragrance, making it suitable for anyone who enjoys sophisticated, boozy and tobacco-led scents. When to Wear Daytime: Controlled cool-weather wear, smart-casual occasions and special lunches. Evening: Dinners, date nights, cocktail events, celebrations and evening social occasions. Season: Autumn, winter and cooler spring evenings in New Zealand. Gifting: A distinctive fragrance gift for customers who enjoy rum, tobacco, vanilla and warm woody scents. Longevity & Sillage As an Eau de Toilette built around rum, tobacco leaf, styrax, vanilla and woods, Jazz Club is designed to leave a warm and noticeable scent impression without the density of a heavier extrait. Actual longevity and projection vary according to skin chemistry, application, climate and storage. More Maison Margiela REPLICA Fragrances Maison Margiela REPLICA By The Fireplace EDT 100ml — a warm woody fragrance with chestnut, clove, smoky woods and vanilla. Maison Margiela REPLICA Lazy Sunday Morning EDT 100ml — a clean floral-musk fragrance inspired by fresh linen and soft skin. Maison Margiela REPLICA Bubble Bath EDT 100ml — a cocooning clean fragrance with soap bubbles, lavender, coconut milk and white musk. Maison Margiela REPLICA Autumn Vibes EDT 100ml — an earthy woody fragrance with pink pepper, cardamom, cedarwood, moss and fir balsam. Similar Designer Fragrances Givenchy Gentleman Réserve Privée EDP 100ml — a polished woody-amber fragrance with iris and whisky-inspired warmth. Azzaro The Most Wanted Parfum 100ml — a sweeter warm-spicy fragrance with ginger, woods and vanilla. Emporio Armani Stronger With You Intensely EDP 100ml — a richer amber fragrance with warm spice, toffee and vanilla. Premium & Niche Alternatives Xerjoff Naxos EDP 100ml — a luxurious aromatic fragrance with lavender, honey, tobacco and vanilla. Parfums de Marly Herod EDP 125ml — a refined woody-spicy fragrance with cinnamon, tobacco, incense and vanilla. Kilian Angel’s Share EDP 50ml — a rich cognac-inspired amber gourmand with cinnamon, tonka bean and oak. Explore More Fragrances Explore our men’s perfumes , unisex fragrances , luxury niche fragrances and complete perfumes and fragrances collection from Gadgets Online NZ. Why Buy From Gadgets Online NZ? New Zealand-owned business operating since 2008. Onehunga, Auckland retail store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Maison Margiela Fragrance: REPLICA Jazz Club Collection: REPLICA Memory Evoked: The intimate atmosphere of a private jazz club Size: 100ml Concentration: Eau de Toilette Gender: Unisex Fragrance Family: Amber Woody Format: Retail spray bottle Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Maison Margiela REPLICA Jazz Club EDT 100ml retail spray bottle Fragrance Care Tips Apply lightly to pulse points such as the neck and wrists. Avoid rubbing the fragrance after application, as this can affect how the scent develops. Store the bottle upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
+      "description": null,
       "source_name": "bargain-chemist-shopify-suggest",
       "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-jazzclub-edt-rable100ml?_pos=1&_psq=Maison+Margiela&_psid=63acd8f85&_ss=e",
       "source_price": 149.99,
-      "source_count": 12,
+      "source_count": 13,
       "sources": [
         {
           "retailer_slug": "bargain-chemist",
@@ -117006,6 +117392,17 @@
           "name": "Maison Margiela Replica Jazz Club EDT 100ml",
           "size": "100ml",
           "price": 149.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/download_6_ca9b63bd-89ef-47a0-a7e7-e1e56c69a971.jpg?v=1728894722"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maison-margiela-replica-jazz-club-edt-100ml",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela Replica Jazz Club EDT 100ml",
+          "size": "100ml",
+          "price": 160,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/download_6_ca9b63bd-89ef-47a0-a7e7-e1e56c69a971.jpg?v=1728894722"
         },
@@ -117882,7 +118279,7 @@
       "source_name": "bargain-chemist-shopify-suggest",
       "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-wood-sage-seas-100ml?_pos=5&_psq=cologne&_psid=29ddd202e&_ss=e",
       "source_price": 149.99,
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         {
           "retailer_slug": "bargain-chemist",
@@ -117903,6 +118300,17 @@
           "name": "Jo Malone London Cologne Wood Sage & Sea Salt 100ml",
           "size": "100ml",
           "price": 149.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/Screenshot2024-10-14170815.jpg?v=1728878930"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/jo-malone-london-cologne-wood-sage-sea-salt-100ml",
+          "brand": "Jo Malone",
+          "name": "Jo Malone London Cologne Wood Sage & Sea Salt 100ml",
+          "size": "100ml",
+          "price": 160,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/Screenshot2024-10-14170815.jpg?v=1728878930"
         },
@@ -120903,34 +121311,6 @@
     },
     {
       "brand": "Jo Milano",
-      "name": "Jo Milano Game of Spades Diamond Parfum 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 155,
-      "price_per_100ml": 155,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-of-Spades-Diamond-100ml-Parfum-Unisex-850051043064.jpg?v=1781827720",
-      "description": "Jo Milano Game of Spades Diamond Parfum 100ml – Unisex Perfume Jo Milano Game of Spades Diamond Parfum 100ml – Unisex Perfume is an amber spicy gourmand fragrance that brings warm cognac, black pepper and a lift of orange into a composed Game of Spades signature. It is designed for fragrance wearers who want a distinctive scent with clear character, balanced transitions and a polished unisex finish. The composition opens with warm cognac, black pepper and orange, develops through lavender, cinnamon, tonka bean and oak with smooth spiced richness, and settles into amber, sandalwood, vanilla and praline. This contrast makes Diamond well suited to evenings, dinners, date nights, celebrations, special occasions and dressed-up winter wear. Buy Jo Milano perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new retail packaging unless otherwise stated. Fragrance Notes Top Notes: Cognac, Black Pepper and Orange. Heart Notes: Lavender, Cinnamon, Tonka Bean and Oak. Base Notes: Amber, Sandalwood, Vanilla and Praline. Scent Profile Diamond opens with warm cognac, black pepper and orange before moving into lavender, cinnamon, tonka bean and oak. The dry-down brings amber, sandalwood, vanilla and praline, giving the fragrance its amber spicy gourmand identity. Warm cognac Black pepper Aromatic lavender Cinnamon and tonka Amber woods Vanilla praline Who Is It For? This Jo Milano unisex perfume is ideal for customers who enjoy warm amber, boozy spice and gourmand sweetness balanced by woods and aromatic lavender. Fragrance has no fixed gender, so the notes, concentration and overall scent profile should guide the choice. When to Wear Best For: Evenings, dinners, date nights, celebrations, special occasions and dressed-up winter wear. Season: Best suited to autumn, winter and cool New Zealand evenings. Application: Begin lightly for enclosed spaces and adjust for evening or outdoor wear. Gifting: A rich gifting option for someone who enjoys warm spicy, amber or gourmand fragrances. Longevity & Sillage As a Parfum, Diamond is designed to provide a noticeable scent impression as it moves from warm cognac into vanilla praline and amber woods. Exact longevity, projection and development vary with skin chemistry, application, climate and storage conditions. More Jo Milano Game of Spades Fragrances to Explore Jo Milano Game of Spades Royale Parfum 100ml — a gourmand amber woody direction with hazelnut, cacao, jasmine and caramel. Jo Milano Game of Spades Moon Parfum 100ml — a floral aquatic gourmand direction with white florals, coffee and caramel. Jo Milano Game of Spades Wildcard Parfum 100ml — an amber woody direction with almond, saffron, jasmine and musk. Jo Milano Game of Spades Rouge Parfum 100ml — an amber woody spicy direction with orange, saffron, amberwood and cedar. Similar Designer Fragrances Valentino Uomo Born in Roma Intense EDP 100ml — a vanilla-rich designer fragrance for evening wear. Hugo Boss Bottled Parfum 100ml — a smoother woody-spicy designer alternative. These are not identical fragrances; they are alternative scent directions for customers comparing related notes, moods or wearing occasions. Premium & Niche Alternatives Parfums de Marly Althaïr EDP 125ml — a premium vanilla, spice and woods direction. Xerjoff Naxos EDP 100ml — a richer niche blend of citrus, lavender, honey and tobacco. Explore More Fragrances Browse more Jo Milano perfumes , unisex fragrances , niche perfumes , perfumes and fragrances and perfume gift sets from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new retail packaging unless otherwise stated. Product Details Brand: Jo Milano Collection: Game of Spades Fragrance: Diamond Size: 100ml Concentration: Parfum Gender: Unisex Fragrance Family: Amber Spicy Gourmand Format: Spray SKU/Barcode: 850051043064 Packaging: Brand-new retail packaging unless otherwise stated What’s Included: One Jo Milano Game of Spades Diamond Parfum 100ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
-      "source_name": "gadgets-online-shopify-suggest",
-      "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-diamond-100ml-parfum-unisex",
-      "source_price": 155,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "gadgets-online",
-          "source_name": "gadgets-online-shopify-suggest",
-          "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-diamond-100ml-parfum-unisex",
-          "brand": "Jo Milano",
-          "name": "Jo Milano Game of Spades Diamond Parfum 100ml",
-          "size": "100ml",
-          "price": 155,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-of-Spades-Diamond-100ml-Parfum-Unisex-850051043064.jpg?v=1781827720"
-        }
-      ]
-    },
-    {
-      "brand": "Jo Milano",
       "name": "Jo Milano Game of Spades Moon Parfum 100ml",
       "size": "100ml",
       "size_ml": 100,
@@ -120976,45 +121356,6 @@
           "price": 155,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-Of-Spades-Moon-100ML-EDP-Unisex-850051043019.jpg?v=1781827682"
-        }
-      ]
-    },
-    {
-      "brand": "Jo Milano",
-      "name": "Jo Milano Game of Spades Royale Parfum 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 155,
-      "price_per_100ml": 155,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-of-Spades-Royale-100ml-Parfum-Unisex-860009248670.jpg?v=1781827718",
-      "description": "Jo Milano Game of Spades Royale Parfum 100ml – Unisex Perfume Jo Milano Game of Spades Royale Parfum 100ml – Unisex Perfume is a gourmand amber woody fragrance that layers hazelnut and cacao over jasmine sambac, cedarwood, caramel, ambroxan and moss. The composition balances roasted sweetness with floral brightness and a dry woody base for a rich Game of Spades signature. Royale develops from a nutty cocoa opening into jasmine and cedar before caramel, ambroxan and moss add warmth, smoothness and texture. It suits evenings, dinners, date nights, celebrations, gifting and cooler-weather statement wear. Buy Jo Milano perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new retail packaging unless otherwise stated. Fragrance Notes Top Notes: Hazelnut and Cacao. Heart Notes: Jasmine Sambac and Cedarwood. Base Notes: Caramel, Ambroxan and Moss. Scent Profile Royale opens with roasted hazelnut and cacao before jasmine sambac lifts the composition and cedarwood adds structure. Caramel and ambroxan create smooth warmth, while moss keeps the dry-down textured and grounded. Roasted hazelnut Dark cacao Jasmine sambac Dry cedarwood Warm caramel Amber and moss Who Is It For? This Jo Milano unisex perfume is ideal for customers who enjoy nutty gourmand fragrances with cacao and caramel balanced by jasmine, cedarwood and moss. Fragrance has no fixed gender, so the notes, concentration and overall scent profile should guide the choice. When to Wear Best For: Evenings, dinners, date nights, celebrations, gifting and statement social wear. Season: Best suited to autumn, winter and cooler New Zealand evenings. Application: Begin lightly in enclosed spaces and adjust for outdoor or evening wear. Gifting: A rich gifting option for someone who enjoys cacao, nuts, caramel and warm woods. Longevity & Sillage As a Parfum, Royale is designed to provide a noticeable scent impression as it moves from hazelnut and cacao into caramel, ambered woods and moss. Exact longevity, projection and development vary with skin chemistry, application, climate and storage conditions. More Jo Milano Game of Spades Fragrances to Explore Jo Milano Game of Spades Diamond Parfum 100ml — a cognac, cinnamon, vanilla and praline gourmand direction. Jo Milano Game of Spades Moon Parfum 100ml — a floral, aquatic, coffee and caramel direction. Jo Milano Game of Spades Win Parfum 100ml — a brighter litchi, peony, praline and musk direction. Jo Milano Game of Spades Rouge Parfum 100ml — a saffron, amberwood, resin and cedar direction. Similar Designer Fragrances Valentino Uomo Born in Roma Intense EDP 100ml — a warm vanilla-led designer alternative. Hugo Boss Bottled Parfum 100ml — a smoother woody-spicy option for dressed-up wear. These are not identical fragrances; they are alternative scent directions for customers comparing related notes, moods or wearing occasions. Premium & Niche Alternatives Parfums de Marly Althaïr EDP 125ml — a premium vanilla, spice and woods direction. Xerjoff Naxos EDP 100ml — a warm niche fragrance with citrus, lavender, honey and tobacco. Explore More Fragrances Browse more Jo Milano perfumes , unisex fragrances , niche perfumes , perfumes and fragrances and perfume gift sets from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new retail packaging unless otherwise stated. Product Details Brand: Jo Milano Collection: Game of Spades Fragrance: Royale Size: 100ml Concentration: Parfum Gender: Unisex Fragrance Family: Gourmand Amber Woody Format: Spray SKU/Barcode: 860009248670 Packaging: Brand-new retail packaging unless otherwise stated What’s Included: One Jo Milano Game of Spades Royale Parfum 100ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
-      "source_name": "gadgets-online-shopify-suggest",
-      "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-royale-100ml-parfum-unisex",
-      "source_price": 155,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "gadgets-online",
-          "source_name": "gadgets-online-shopify-suggest",
-          "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-royale-100ml-parfum-unisex",
-          "brand": "Jo Milano",
-          "name": "Jo Milano Game of Spades Royale Parfum 100ml",
-          "size": "100ml",
-          "price": 155,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-of-Spades-Royale-100ml-Parfum-Unisex-860009248670.jpg?v=1781827718"
-        },
-        {
-          "retailer_slug": "gadgets-online",
-          "source_name": "gadgets-online-shopify-suggest",
-          "source_url": "https://www.gadgetsonline.co.nz/products/jo-milano-game-of-spades-opal-100ml-edp-unisex",
-          "brand": "Jo Milano",
-          "name": "Jo Milano Game of Spades Opal Parfum 100ml",
-          "size": "100ml",
-          "price": 155,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Jo-Milano-Game-Of-Spades-Opal-100ML-EDP-Unisex-850051043316.jpg?v=1781827680"
         }
       ]
     },
@@ -123781,6 +124122,34 @@
       ]
     },
     {
+      "brand": "Loreal",
+      "name": "Ralph Lauren Ralph's Club Eau De Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 159.99,
+      "price_per_100ml": 159.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/111106/ADD6_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/111106/ralph-lauren-ralph-s-club-eau-de-parfum-100ml",
+      "source_price": 159.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/111106/ralph-lauren-ralph-s-club-eau-de-parfum-100ml",
+          "brand": "Loreal",
+          "name": "Ralph Lauren Ralph's Club Eau De Parfum 100ml",
+          "size": "100ml",
+          "price": 159.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/111106/ADD6_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Dior",
       "name": "Dior Sauvage EDT M 200ml",
       "size": "200ml",
@@ -124365,6 +124734,155 @@
           "price": 194.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_39.jpg?v=1728895517"
+        }
+      ]
+    },
+    {
+      "brand": "Maison Margiela",
+      "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 160,
+      "price_per_100ml": 160,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/maison-margiela-replica-by-the-fireplace-edt-100ml",
+      "source_price": 160,
+      "source_count": 12,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maison-margiela-replica-by-the-fireplace-edt-100ml",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
+          "size": "100ml",
+          "price": 160,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-firepl-edt-rable-100ml?_pos=5&_psq=Maison+Margiela&_psid=40e47dfe5&_ss=e",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
+          "size": "100ml",
+          "price": 194.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-firepl-edt-rable-100ml?_pos=5&_psq=Maison+Margiela&_psid=848b9a8d8&_ss=e",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
+          "size": "100ml",
+          "price": 194.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-firepl-edt-rable-100ml?_pos=3&_psq=Maison+Margiela&_psid=60012df06&_ss=e",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
+          "size": "100ml",
+          "price": 194.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-firepl-edt-rable-100ml?_pos=4&_psq=Maison+Margiela&_psid=64a27c00f&_ss=e",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
+          "size": "100ml",
+          "price": 194.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-firepl-edt-rable-100ml?_pos=3&_psq=Maison+Margiela&_psid=63acd8f85&_ss=e",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
+          "size": "100ml",
+          "price": 194.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-firepl-edt-rable-100ml?_pos=3&_psq=Maison+Margiela&_psid=8bf15c453&_ss=e",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
+          "size": "100ml",
+          "price": 194.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809"
+        },
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/maison-margiela-replica-by-the-fireplace-edt-100ml-unisex",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela REPLICA By The Fireplace EDT 100ml",
+          "size": "100ml",
+          "price": 205,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MaisonMargielaReplicaByTheFireplaceEDT100mlUnisex.jpg?v=1781827832"
+        },
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/maison-margiela-replica-by-the-fireplace-edt-100ml-unisex?_pos=6&_psq=Maison+Margiela&_psid=e25b95884&_ss=e",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela REPLICA By The Fireplace EDT 100ml",
+          "size": "100ml",
+          "price": 205,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MaisonMargielaReplicaByTheFireplaceEDT100mlUnisex.jpg?v=1781827832"
+        },
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/maison-margiela-replica-by-the-fireplace-edt-100ml-unisex?_pos=6&_psq=Maison+Margiela&_psid=32d0465d0&_ss=e",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela REPLICA By The Fireplace EDT 100ml",
+          "size": "100ml",
+          "price": 205,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MaisonMargielaReplicaByTheFireplaceEDT100mlUnisex.jpg?v=1781827832"
+        },
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/maison-margiela-replica-by-the-fireplace-edt-100ml-unisex?_pos=7&_psq=Maison+Margiela&_psid=c3b76704e&_ss=e",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela REPLICA By The Fireplace EDT 100ml",
+          "size": "100ml",
+          "price": 205,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MaisonMargielaReplicaByTheFireplaceEDT100mlUnisex.jpg?v=1781827832"
+        },
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/maison-margiela-replica-by-the-fireplace-edt-100ml-unisex?_pos=7&_psq=Maison+Margiela&_psid=17850a2f6&_ss=e",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela REPLICA By The Fireplace EDT 100ml",
+          "size": "100ml",
+          "price": 205,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MaisonMargielaReplicaByTheFireplaceEDT100mlUnisex.jpg?v=1781827832"
         }
       ]
     },
@@ -132288,7 +132806,7 @@
       "price_per_100ml": 179,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Maison-Margiela-Replica-Lazy-Sunday-Morning-100ml-EDT-Unisex-3605521932464.jpg?v=1781827717",
-      "description": null,
+      "description": "Maison Margiela REPLICA Lazy Sunday Morning EDT 100ml Unisex Maison Margiela REPLICA Lazy Sunday Morning EDT 100ml is a floral musk unisex fragrance inspired by freshly washed cotton sheets and soft skin warmed by morning light. Pear, lily of the valley and airy aldehydes create a luminous opening before iris, rose and orange flower develop into a clean base of ambrette seeds, white musks and patchouli. This 100ml Eau de Toilette is ideal for customers who enjoy clean fragrances, soft florals, white musk, powdery iris and understated everyday scents. Its light, polished character suits work, errands, relaxed weekends, daytime events and fresh signature wear across warmer New Zealand seasons. Buy Maison Margiela REPLICA fragrances from Gadgets Online NZ, a New Zealand-owned business operating since 2008, with NZ-wide delivery, our Onehunga, Auckland retail store, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Pear accord, lily of the valley accord and aldehydes. Heart Notes: Iris accord, rose absolute and orange flower accord. Base Notes: Indonesian patchouli oil, ambrette seeds absolute and white musks. Scent Profile Lazy Sunday Morning opens with airy aldehydes, dewy pear and delicate lily of the valley. Iris, rose and orange flower bring a softly powdery floral character to the heart, while ambrette seeds and white musks create the impression of clean skin and fresh linen. Patchouli adds subtle depth without disturbing the fragrance’s calm, weightless finish. Who Is It For? Recommended for customers who enjoy clean musk, fresh linen effects, soft florals, powdery iris and understated fragrances. Maison Margiela presents Lazy Sunday Morning as a universal fragrance, making it suitable for anyone who prefers polished, comforting and easy-to-wear scents. When to Wear Daytime: Work, office wear, errands, brunch, travel and relaxed weekends. Evening: Quiet dinners, casual gatherings and light warm-weather evening wear. Season: Spring, summer and mild New Zealand autumn days. Gifting: An elegant fragrance gift for customers who enjoy clean florals, white musk and soft skin scents. Longevity & Sillage As an Eau de Toilette centred on soft florals, aldehydes, ambrette and white musks, Lazy Sunday Morning is designed to create a clean and gently noticeable scent impression. Actual longevity and projection vary according to skin chemistry, application, climate and storage. More Maison Margiela REPLICA Fragrances Maison Margiela REPLICA Jazz Club EDT 100ml — a warm amber woody fragrance with rum, tobacco leaf and vanilla. Maison Margiela REPLICA By The Fireplace EDT 100ml — a cosy woody amber fragrance with chestnut, smoky woods and vanilla. Maison Margiela REPLICA Bubble Bath EDT 100ml — a comforting clean fragrance with soap bubbles, lavender, coconut milk and white musks. Maison Margiela REPLICA Autumn Vibes EDT 100ml — an earthy woody fragrance with pink pepper, cardamom, cedarwood, moss and fir balsam. Similar Designer Fragrances Narciso Rodriguez Pure Musc EDP 100ml — a clean modern musk with soft florals and cashmeran. Narciso Rodriguez For Her EDP 100ml — a polished floral musk with rose, peach and patchouli. Narciso Rodriguez Fleur Musc EDP 100ml — a brighter floral musk with rose, pink pepper and warm woods. Premium & Niche Alternatives Jo Malone London Wood Sage & Sea Salt Cologne 100ml — an airy mineral fragrance with sea salt, ambrette and aromatic woods. Tom Ford Neroli Portofino EDP 100ml — a luminous citrus-floral fragrance with neroli, orange flower and clean amber. Chanel Allure EDT 100ml — a refined fresh floral fragrance with citrus, rose, jasmine and soft vanilla. Explore More Fragrances Explore our women’s perfumes , unisex fragrances , luxury niche fragrances and complete perfumes and fragrances collection from Gadgets Online NZ. Why Buy From Gadgets Online NZ? New Zealand-owned business operating since 2008. Onehunga, Auckland retail store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Maison Margiela Fragrance: REPLICA Lazy Sunday Morning Collection: REPLICA Memory Evoked: Freshly washed cotton sheets and soft skin warmed by morning light Size: 100ml Concentration: Eau de Toilette Gender: Unisex Fragrance Family: Floral Musk Format: Retail spray bottle Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Maison Margiela REPLICA Lazy Sunday Morning EDT 100ml retail spray bottle Fragrance Care Tips Apply lightly to pulse points such as the neck and wrists. Avoid rubbing the fragrance after application, as this can affect how the scent develops. Store the bottle upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
       "source_name": "gadgets-online-shopify-suggest",
       "source_url": "https://www.gadgetsonline.co.nz/products/maison-margiela-replica-lazy-sunday-morning-100ml-edt-unisex",
       "source_price": 179,
@@ -135898,7 +136416,7 @@
       "source_name": "bargain-chemist-shopify-suggest",
       "source_url": "https://www.bargainchemist.co.nz/products/jo-malone-london-english-pear-freesia-cologne-women-100ml",
       "source_price": 180,
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
         {
           "retailer_slug": "bargain-chemist",
@@ -135910,6 +136428,139 @@
           "price": 180,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/522632.jpg?v=1763923422"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/jo-malone-london-cologne-english-pear-freesia-women-100ml",
+          "brand": "Jo Malone",
+          "name": "Jo Malone London Cologne English Pear Freesia Women 100ml",
+          "size": "100ml",
+          "price": 180,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/Screenshot2024-10-14165352.jpg?v=1728878083"
+        }
+      ]
+    },
+    {
+      "brand": "Jo Malone",
+      "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 180,
+      "price_per_100ml": 180,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/jo-malone-london-cologne-lime-basil-mandarin-100ml",
+      "source_price": 180,
+      "source_count": 7,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/jo-malone-london-cologne-lime-basil-mandarin-100ml",
+          "brand": "Jo Malone",
+          "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
+          "size": "100ml",
+          "price": 180,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-lime-basil-man-100ml?_pos=6&_psq=Jo+Malone&_psid=c1227421f&_ss=e",
+          "brand": "Jo Malone",
+          "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
+          "size": "100ml",
+          "price": 218.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-lime-basil-man-100ml?_pos=5&_psq=Jo+Malone&_psid=f770fae7c&_ss=e",
+          "brand": "Jo Malone",
+          "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
+          "size": "100ml",
+          "price": 218.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-lime-basil-man-100ml?_pos=4&_psq=Jo+Malone&_psid=0665191d5&_ss=e",
+          "brand": "Jo Malone",
+          "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
+          "size": "100ml",
+          "price": 218.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-lime-basil-man-100ml?_pos=5&_psq=Jo+Malone&_psid=92b697982&_ss=e",
+          "brand": "Jo Malone",
+          "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
+          "size": "100ml",
+          "price": 218.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-lime-basil-man-100ml?_pos=4&_psq=Jo+Malone&_psid=f6a0ce0e2&_ss=e",
+          "brand": "Jo Malone",
+          "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
+          "size": "100ml",
+          "price": 218.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-lime-basil-man-100ml?_pos=4&_psq=Jo+Malone&_psid=96ec20508&_ss=e",
+          "brand": "Jo Malone",
+          "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
+          "size": "100ml",
+          "price": 218.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751"
+        }
+      ]
+    },
+    {
+      "brand": "Jo Malone",
+      "name": "Jo Malone London Cologne Peony & Blush Suede Women 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 180,
+      "price_per_100ml": 180,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/Screenshot2024-10-14170239.jpg?v=1728878623",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/jo-malone-london-cologne-peony-blush-suede-women-100ml",
+      "source_price": 180,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/jo-malone-london-cologne-peony-blush-suede-women-100ml",
+          "brand": "Jo Malone",
+          "name": "Jo Malone London Cologne Peony & Blush Suede Women 100ml",
+          "size": "100ml",
+          "price": 180,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/Screenshot2024-10-14170239.jpg?v=1728878623"
         }
       ]
     },
@@ -144111,144 +144762,6 @@
           "price": 194.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/prada-paradigme-100ml_64f0dd91-f9af-4b2a-90e9-1fd3b6dcdf86.png?v=1785815769"
-        }
-      ]
-    },
-    {
-      "brand": "Maison Margiela",
-      "name": "Maison Margiela REPLICA By The Fireplace EDT 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 194.99,
-      "price_per_100ml": 194.99,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809",
-      "description": "Maison Margiela REPLICA By The Fireplace EDT 100ml Unisex Maison Margiela REPLICA By The Fireplace EDT 100ml is a woody amber unisex fragrance inspired by the comforting warmth of a crackling fireplace. Pink pepper, orange flower and clove create a spicy opening before chestnut, guaiac wood and smoky cade develop into a smooth base of vanilla, Peru balsam and cashmeran. This 100ml Eau de Toilette is ideal for customers who enjoy smoky woods, roasted chestnut, warm spice and soft vanilla. Its cosy character is especially suited to autumn and winter, relaxed evenings, date nights, dinners and distinctive cooler-weather signature wear. Buy Maison Margiela REPLICA fragrances from Gadgets Online NZ, a New Zealand-owned business operating since 2008, with NZ-wide delivery, our Onehunga, Auckland retail store, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Pink pepper essence, orange flower absolute and clove oil. Heart Notes: Chestnut accord, guaiac wood oil and cade oil. Base Notes: Vanilla accord, Peru balsam resinoid and cashmeran. Scent Profile By The Fireplace opens with peppery spice, luminous orange flower and clove. A roasted chestnut accord adds warmth through the heart, while guaiac wood and cade create the impression of glowing embers and gently smoked timber. Vanilla, Peru balsam and cashmeran soften the dry-down with a smooth, resinous and comforting finish. Who Is It For? Recommended for customers who enjoy warm woody fragrances, smoky notes, chestnut, vanilla, balsamic resins and cosy seasonal scents. Maison Margiela presents By The Fireplace as a universal fragrance, making it suitable for anyone drawn to rich, comforting and atmospheric compositions. When to Wear Daytime: Cool-weather weekends, relaxed outings and smart-casual autumn or winter wear. Evening: Date nights, dinners, fireside gatherings, celebrations and quiet evenings. Season: Autumn, winter and cooler spring days in New Zealand. Gifting: A memorable fragrance gift for customers who enjoy smoky woods, chestnut and vanilla. Longevity & Sillage As an Eau de Toilette centred on woods, chestnut, spice, balsams and vanilla, By The Fireplace is designed to create a warm and noticeable scent impression. Actual longevity and projection vary according to skin chemistry, application, climate and storage. More Maison Margiela REPLICA Fragrances Maison Margiela REPLICA Jazz Club EDT 100ml — a warm amber woody fragrance with rum, tobacco leaf and vanilla. Maison Margiela REPLICA Lazy Sunday Morning EDT 100ml — a clean floral musk inspired by fresh linen and soft skin. Maison Margiela REPLICA Bubble Bath EDT 100ml — a comforting clean fragrance with soap bubbles, lavender, coconut milk and white musks. Maison Margiela REPLICA Autumn Vibes EDT 100ml — an earthy woody fragrance with pink pepper, cardamom, cedarwood, moss and fir balsam. Similar Designer Fragrances Azzaro The Most Wanted Parfum 100ml — a sweeter warm-spicy fragrance with ginger, woods and vanilla. Emporio Armani Stronger With You Intensely EDP 100ml — a rich amber fragrance with warm spice, toffee and vanilla. Givenchy Gentleman Réserve Privée EDP 100ml — a polished woody-amber fragrance with iris and whisky-inspired warmth. Premium & Niche Alternatives Parfums de Marly Herod EDP 125ml — a refined tobacco fragrance with cinnamon, incense and vanilla. Xerjoff Naxos EDP 100ml — a luxurious aromatic fragrance with lavender, honey, tobacco and vanilla. Kilian Angel’s Share EDP 50ml — a rich cognac-inspired amber gourmand with cinnamon, tonka bean and oak. Explore More Fragrances Explore our men’s perfumes , unisex fragrances , luxury niche fragrances and complete perfumes and fragrances collection from Gadgets Online NZ. Why Buy From Gadgets Online NZ? New Zealand-owned business operating since 2008. Onehunga, Auckland retail store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Maison Margiela Fragrance: REPLICA By The Fireplace Collection: REPLICA Memory Evoked: The warmth of a crackling fireplace and roasted chestnuts Size: 100ml Concentration: Eau de Toilette Gender: Unisex Fragrance Family: Woody Amber Format: Retail spray bottle Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Maison Margiela REPLICA By The Fireplace EDT 100ml retail spray bottle Fragrance Care Tips Apply lightly to pulse points such as the neck and wrists. Avoid rubbing the fragrance after application, as this can affect how the scent develops. Store the bottle upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-firepl-edt-rable-100ml?_pos=5&_psq=Maison+Margiela&_psid=40e47dfe5&_ss=e",
-      "source_price": 194.99,
-      "source_count": 11,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-firepl-edt-rable-100ml?_pos=5&_psq=Maison+Margiela&_psid=40e47dfe5&_ss=e",
-          "brand": "Maison Margiela",
-          "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
-          "size": "100ml",
-          "price": 194.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-firepl-edt-rable-100ml?_pos=5&_psq=Maison+Margiela&_psid=848b9a8d8&_ss=e",
-          "brand": "Maison Margiela",
-          "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
-          "size": "100ml",
-          "price": 194.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-firepl-edt-rable-100ml?_pos=3&_psq=Maison+Margiela&_psid=60012df06&_ss=e",
-          "brand": "Maison Margiela",
-          "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
-          "size": "100ml",
-          "price": 194.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-firepl-edt-rable-100ml?_pos=4&_psq=Maison+Margiela&_psid=64a27c00f&_ss=e",
-          "brand": "Maison Margiela",
-          "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
-          "size": "100ml",
-          "price": 194.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-firepl-edt-rable-100ml?_pos=3&_psq=Maison+Margiela&_psid=63acd8f85&_ss=e",
-          "brand": "Maison Margiela",
-          "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
-          "size": "100ml",
-          "price": 194.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-firepl-edt-rable-100ml?_pos=3&_psq=Maison+Margiela&_psid=8bf15c453&_ss=e",
-          "brand": "Maison Margiela",
-          "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
-          "size": "100ml",
-          "price": 194.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809"
-        },
-        {
-          "retailer_slug": "gadgets-online",
-          "source_name": "gadgets-online-shopify-suggest",
-          "source_url": "https://www.gadgetsonline.co.nz/products/maison-margiela-replica-by-the-fireplace-edt-100ml-unisex",
-          "brand": "Maison Margiela",
-          "name": "Maison Margiela REPLICA By The Fireplace EDT 100ml",
-          "size": "100ml",
-          "price": 205,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MaisonMargielaReplicaByTheFireplaceEDT100mlUnisex.jpg?v=1781827832"
-        },
-        {
-          "retailer_slug": "gadgets-online",
-          "source_name": "gadgets-online-shopify-suggest",
-          "source_url": "https://www.gadgetsonline.co.nz/products/maison-margiela-replica-by-the-fireplace-edt-100ml-unisex?_pos=6&_psq=Maison+Margiela&_psid=e25b95884&_ss=e",
-          "brand": "Maison Margiela",
-          "name": "Maison Margiela REPLICA By The Fireplace EDT 100ml",
-          "size": "100ml",
-          "price": 205,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MaisonMargielaReplicaByTheFireplaceEDT100mlUnisex.jpg?v=1781827832"
-        },
-        {
-          "retailer_slug": "gadgets-online",
-          "source_name": "gadgets-online-shopify-suggest",
-          "source_url": "https://www.gadgetsonline.co.nz/products/maison-margiela-replica-by-the-fireplace-edt-100ml-unisex?_pos=6&_psq=Maison+Margiela&_psid=32d0465d0&_ss=e",
-          "brand": "Maison Margiela",
-          "name": "Maison Margiela REPLICA By The Fireplace EDT 100ml",
-          "size": "100ml",
-          "price": 205,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MaisonMargielaReplicaByTheFireplaceEDT100mlUnisex.jpg?v=1781827832"
-        },
-        {
-          "retailer_slug": "gadgets-online",
-          "source_name": "gadgets-online-shopify-suggest",
-          "source_url": "https://www.gadgetsonline.co.nz/products/maison-margiela-replica-by-the-fireplace-edt-100ml-unisex?_pos=7&_psq=Maison+Margiela&_psid=c3b76704e&_ss=e",
-          "brand": "Maison Margiela",
-          "name": "Maison Margiela REPLICA By The Fireplace EDT 100ml",
-          "size": "100ml",
-          "price": 205,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MaisonMargielaReplicaByTheFireplaceEDT100mlUnisex.jpg?v=1781827832"
-        },
-        {
-          "retailer_slug": "gadgets-online",
-          "source_name": "gadgets-online-shopify-suggest",
-          "source_url": "https://www.gadgetsonline.co.nz/products/maison-margiela-replica-by-the-fireplace-edt-100ml-unisex?_pos=7&_psq=Maison+Margiela&_psid=17850a2f6&_ss=e",
-          "brand": "Maison Margiela",
-          "name": "Maison Margiela REPLICA By The Fireplace EDT 100ml",
-          "size": "100ml",
-          "price": 205,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MaisonMargielaReplicaByTheFireplaceEDT100mlUnisex.jpg?v=1781827832"
         }
       ]
     },
@@ -157204,89 +157717,6 @@
           "price": 218.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/Screenshot2024-10-14165352.jpg?v=1728878083"
-        }
-      ]
-    },
-    {
-      "brand": "Jo Malone",
-      "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 218.99,
-      "price_per_100ml": 218.99,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-lime-basil-man-100ml?_pos=6&_psq=Jo+Malone&_psid=c1227421f&_ss=e",
-      "source_price": 218.99,
-      "source_count": 6,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-lime-basil-man-100ml?_pos=6&_psq=Jo+Malone&_psid=c1227421f&_ss=e",
-          "brand": "Jo Malone",
-          "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
-          "size": "100ml",
-          "price": 218.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-lime-basil-man-100ml?_pos=5&_psq=Jo+Malone&_psid=f770fae7c&_ss=e",
-          "brand": "Jo Malone",
-          "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
-          "size": "100ml",
-          "price": 218.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-lime-basil-man-100ml?_pos=4&_psq=Jo+Malone&_psid=0665191d5&_ss=e",
-          "brand": "Jo Malone",
-          "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
-          "size": "100ml",
-          "price": 218.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-lime-basil-man-100ml?_pos=5&_psq=Jo+Malone&_psid=92b697982&_ss=e",
-          "brand": "Jo Malone",
-          "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
-          "size": "100ml",
-          "price": 218.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-lime-basil-man-100ml?_pos=4&_psq=Jo+Malone&_psid=f6a0ce0e2&_ss=e",
-          "brand": "Jo Malone",
-          "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
-          "size": "100ml",
-          "price": 218.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-lime-basil-man-100ml?_pos=4&_psq=Jo+Malone&_psid=96ec20508&_ss=e",
-          "brand": "Jo Malone",
-          "name": "Jo Malone London Cologne Lime Basil & Mandarin 100ml",
-          "size": "100ml",
-          "price": 218.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2678068_jml_heroes_lime-basil-and-mandarin.jpg?v=1728878751"
         }
       ]
     },
@@ -187218,6 +187648,95 @@
       ]
     },
     {
+      "brand": "Maison Margiela",
+      "name": "Maison Margiela Replica Jazz Club EDT 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 90,
+      "price_per_100ml": 300,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/download_8.jpg?v=1728894581",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/maison-margiela-replica-jazz-club-edt-30ml",
+      "source_price": 90,
+      "source_count": 3,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maison-margiela-replica-jazz-club-edt-30ml",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela Replica Jazz Club EDT 30ml",
+          "size": "30ml",
+          "price": 90,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/download_8.jpg?v=1728894581"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-jazzclub-edt-rable-30ml?_pos=8&_psq=Maison+Margiela&_psid=63acd8f85&_ss=e",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela Replica Jazz Club EDT 30ml",
+          "size": "30ml",
+          "price": 99.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/download_8.jpg?v=1728894581"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-jazzclub-edt-rable-30ml?_pos=8&_psq=Maison+Margiela&_psid=8bf15c453&_ss=e",
+          "brand": "Maison Margiela",
+          "name": "Maison Margiela Replica Jazz Club EDT 30ml",
+          "size": "30ml",
+          "price": 99.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/download_8.jpg?v=1728894581"
+        }
+      ]
+    },
+    {
+      "brand": "Jo Malone",
+      "name": "Jo Malone London Cologne Wild Bluebell 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 90,
+      "price_per_100ml": 300,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/images_1_67c5a0ef-a3b0-47ed-bb8e-9da855920984.jpg?v=1728878475",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/jo-malone-london-cologne-wild-bluebell-30ml",
+      "source_price": 90,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/jo-malone-london-cologne-wild-bluebell-30ml",
+          "brand": "Jo Malone",
+          "name": "Jo Malone London Cologne Wild Bluebell 30ml",
+          "size": "30ml",
+          "price": 90,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/images_1_67c5a0ef-a3b0-47ed-bb8e-9da855920984.jpg?v=1728878475"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-wild-bluebell-30ml?_pos=9&_psq=Jo+Malone&_psid=96ec20508&_ss=e",
+          "brand": "Jo Malone",
+          "name": "Jo Malone London Cologne Wild Bluebell 30ml",
+          "size": "30ml",
+          "price": 103.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/images_1_67c5a0ef-a3b0-47ed-bb8e-9da855920984.jpg?v=1728878475"
+        }
+      ]
+    },
+    {
       "brand": "Jean Paul Gaultier",
       "name": "Jean Paul Gaultier Scandal Intense Parfum 80ml",
       "size": "80ml",
@@ -192029,6 +192548,34 @@
       ]
     },
     {
+      "brand": "Byredo",
+      "name": "Byredo Blanche EDP Women 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 320,
+      "price_per_100ml": 320,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/I-010753-M1-BYREDO-BlancheEDP.webp?v=1782951465",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/byredo-blanche-edp-women-100ml",
+      "source_price": 320,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/byredo-blanche-edp-women-100ml",
+          "brand": "Byredo",
+          "name": "Byredo Blanche EDP Women 100ml",
+          "size": "100ml",
+          "price": 320,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/I-010753-M1-BYREDO-BlancheEDP.webp?v=1782951465"
+        }
+      ]
+    },
+    {
       "brand": "Maison Rebatchi",
       "name": "Maison Rebatchi Joyeux Osmanthe EDP 50ml",
       "size": "50ml",
@@ -194006,6 +194553,56 @@
       ]
     },
     {
+      "brand": "Gucci",
+      "name": "Gucci Flora Gorgeous Magnolia Eau De Parfum 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 98.99,
+      "price_per_100ml": 329.97,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/4131727_na_1f.jpg?v=1757285776",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/gucci-flora-gorgeous-magnolia-edp-30ml",
+      "source_price": 98.99,
+      "source_count": 3,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/gucci-flora-gorgeous-magnolia-edp-30ml",
+          "brand": "Gucci",
+          "name": "Gucci Flora Gorgeous Magnolia EDP 30ml",
+          "size": "30ml",
+          "price": 98.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/4131727_na_1f.jpg?v=1757285776"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/gucci-flora-gorg-magnolia-edp-30ml",
+          "brand": "Gucci",
+          "name": "Gucci Flora Gorgeous Magnolia EDP 30ml",
+          "size": "30ml",
+          "price": 109.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/4131727_na_1f.jpg?v=1757285776"
+        },
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/141248/gucci-flora-gorgeous-magnolia-eau-de-parfum-30ml",
+          "brand": "Gucci",
+          "name": "Gucci Flora Gorgeous Magnolia Eau De Parfum 30ml",
+          "size": "30ml",
+          "price": 119.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/141248/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Viktor & Rolf",
       "name": "Viktor & Rolf Flowerbomb Eau de Parfum 50 mL",
       "size": "50ml",
@@ -195900,45 +196497,6 @@
           "price": 173,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20022165-0.jpg?v=1724226563"
-        }
-      ]
-    },
-    {
-      "brand": "Maison Margiela",
-      "name": "Maison Margiela Replica Jazz Club EDT 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 99.99,
-      "price_per_100ml": 333.3,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/download_8.jpg?v=1728894581",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-jazzclub-edt-rable-30ml?_pos=8&_psq=Maison+Margiela&_psid=63acd8f85&_ss=e",
-      "source_price": 99.99,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-jazzclub-edt-rable-30ml?_pos=8&_psq=Maison+Margiela&_psid=63acd8f85&_ss=e",
-          "brand": "Maison Margiela",
-          "name": "Maison Margiela Replica Jazz Club EDT 30ml",
-          "size": "30ml",
-          "price": 99.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/download_8.jpg?v=1728894581"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-jazzclub-edt-rable-30ml?_pos=8&_psq=Maison+Margiela&_psid=8bf15c453&_ss=e",
-          "brand": "Maison Margiela",
-          "name": "Maison Margiela Replica Jazz Club EDT 30ml",
-          "size": "30ml",
-          "price": 99.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/download_8.jpg?v=1728894581"
         }
       ]
     },
@@ -198312,34 +198870,6 @@
           "price": 173,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Burberry-Goddess-EDP-Intense-50ml-for-Women-3616304967115.jpg?v=1781827600"
-        }
-      ]
-    },
-    {
-      "brand": "Jo Malone",
-      "name": "Jo Malone London Cologne Wild Bluebell 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 103.99,
-      "price_per_100ml": 346.63,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/images_1_67c5a0ef-a3b0-47ed-bb8e-9da855920984.jpg?v=1728878475",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-wild-bluebell-30ml?_pos=9&_psq=Jo+Malone&_psid=96ec20508&_ss=e",
-      "source_price": 103.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/jmlondon-col-wild-bluebell-30ml?_pos=9&_psq=Jo+Malone&_psid=96ec20508&_ss=e",
-          "brand": "Jo Malone",
-          "name": "Jo Malone London Cologne Wild Bluebell 30ml",
-          "size": "30ml",
-          "price": 103.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/images_1_67c5a0ef-a3b0-47ed-bb8e-9da855920984.jpg?v=1728878475"
         }
       ]
     },
@@ -203783,45 +204313,6 @@
       ]
     },
     {
-      "brand": "Gucci",
-      "name": "Gucci Flora Gorgeous Magnolia Eau De Parfum 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 109.99,
-      "price_per_100ml": 366.63,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/4131727_na_1f.jpg?v=1757285776",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/gucci-flora-gorg-magnolia-edp-30ml",
-      "source_price": 109.99,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/gucci-flora-gorg-magnolia-edp-30ml",
-          "brand": "Gucci",
-          "name": "Gucci Flora Gorgeous Magnolia EDP 30ml",
-          "size": "30ml",
-          "price": 109.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/4131727_na_1f.jpg?v=1757285776"
-        },
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/141248/gucci-flora-gorgeous-magnolia-eau-de-parfum-30ml",
-          "brand": "Gucci",
-          "name": "Gucci Flora Gorgeous Magnolia Eau De Parfum 30ml",
-          "size": "30ml",
-          "price": 119.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/141248/F2D_200.jpg"
-        }
-      ]
-    },
-    {
       "brand": "LOreal Luxe New Zealand Auckland",
       "name": "Yves Saint Laurent Black Opium Eau De Parfum 30ml",
       "size": "30ml",
@@ -203930,6 +204421,34 @@
           "price": 109.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/106151/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Jo Malone",
+      "name": "Jo Malone Wild Bluebell Eau De Cologne 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 109.99,
+      "price_per_100ml": 366.63,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/106169/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/106169/jo-malone-wild-bluebell-eau-de-cologne-30ml",
+      "source_price": 109.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/106169/jo-malone-wild-bluebell-eau-de-cologne-30ml",
+          "brand": "Jo Malone",
+          "name": "Jo Malone Wild Bluebell Eau De Cologne 30ml",
+          "size": "30ml",
+          "price": 109.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/106169/F2D_200.jpg"
         }
       ]
     },
@@ -238445,6 +238964,34 @@
       ]
     },
     {
+      "brand": "Tom Ford",
+      "name": "Tom Ford Fabulous EDP 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 650,
+      "price_per_100ml": 650,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_18d826ad-4764-4ebb-ab12-f795391a27cf.jpg?v=1728941297",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/tom-ford-fabulous-edp-100ml",
+      "source_price": 650,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/tom-ford-fabulous-edp-100ml",
+          "brand": "Tom Ford",
+          "name": "Tom Ford Fabulous EDP 100ml",
+          "size": "100ml",
+          "price": 650,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_18d826ad-4764-4ebb-ab12-f795391a27cf.jpg?v=1728941297"
+        }
+      ]
+    },
+    {
       "brand": "Parfums De Marly",
       "name": "Oriana by Parfums De Marly 75ml EDP",
       "size": "75ml",
@@ -245103,10 +245650,5 @@
       ]
     }
   ],
-  "errors": [
-    {
-      "retailer_slug": "chemist-warehouse-nz",
-      "error": "chemist-warehouse-nz returned no usable product responses. Last error: HTTP 403 from www.chemistwarehouse.co.nz"
-    }
-  ]
+  "errors": []
 }
