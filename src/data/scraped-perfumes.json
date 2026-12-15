@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-14T18:37:08.361Z",
-  "count": 5417,
+  "generated_at": "2026-12-15T22:42:03.787Z",
+  "count": 5431,
   "cheapest": {
     "brand": "VV Love",
     "name": "VV Love Hello Mist Body Mist 250ml",
@@ -5397,7 +5397,7 @@
       "price_per_100ml": 7.2,
       "currency": "NZD",
       "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/100573/F2D_200.jpg",
-      "description": null,
+      "description": "Ariana Grande Sweet Like Candy Body Mist is an irresistible floral fragrance featuring delicious gourmand notes of marshmallow and vanilla. A sweet, powdery, fun fragrance for the young at heart. Middle Notes: Honeysuckle, Plumeria, Jasmine. Base Notes: Cashmere Accord, Vanilla, Marshmallow.",
       "source_name": "chemist-warehouse-search-suggest",
       "source_url": "https://www.chemistwarehouse.co.nz/buy/100573/ariana-grande-sweet-like-candy-body-mist-236ml",
       "source_price": 16.99,
@@ -18720,6 +18720,34 @@
       ]
     },
     {
+      "brand": "Vanderbilt",
+      "name": "Vanderbilt EDT Women 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 16.99,
+      "price_per_100ml": 16.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_31.jpg?v=1761599228",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/vanderbilt-edt-spray-100ml",
+      "source_price": 16.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/vanderbilt-edt-spray-100ml",
+          "brand": "Vanderbilt",
+          "name": "Vanderbilt EDT Women 100ml",
+          "size": "100ml",
+          "price": 16.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_31.jpg?v=1761599228"
+        }
+      ]
+    },
+    {
       "brand": "Body Luxuries",
       "name": "Body Luxuries Angelic Pink EDT Women 35ml",
       "size": "35ml",
@@ -21558,34 +21586,6 @@
       ]
     },
     {
-      "brand": "Vanderbilt",
-      "name": "Vanderbilt EDT Women 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 19.99,
-      "price_per_100ml": 19.99,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_31.jpg?v=1761599228",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/vanderbilt-edt-spray-100ml",
-      "source_price": 19.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/vanderbilt-edt-spray-100ml",
-          "brand": "Vanderbilt",
-          "name": "Vanderbilt EDT Women 100ml",
-          "size": "100ml",
-          "price": 19.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_31.jpg?v=1761599228"
-        }
-      ]
-    },
-    {
       "brand": "Elizabeth",
       "name": "Elizabeth Arden Green Tea Sakura Blossom Eau De Toilette 100ml",
       "size": "100ml",
@@ -21610,6 +21610,34 @@
           "price": 19.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/121040/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Slava Zaltsev Maroussia",
+      "name": "Slava Zaitsev Maroussia EDT Women 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 19.99,
+      "price_per_100ml": 19.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_313b307f-972f-434c-90a6-d3cba7bb0e46.jpg?v=1759789818",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/slava-zaitsev-maroussia-edt-women-100ml",
+      "source_price": 19.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/slava-zaitsev-maroussia-edt-women-100ml",
+          "brand": "Slava Zaltsev Maroussia",
+          "name": "Slava Zaitsev Maroussia EDT Women 100ml",
+          "size": "100ml",
+          "price": 19.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_313b307f-972f-434c-90a6-d3cba7bb0e46.jpg?v=1759789818"
         }
       ]
     },
@@ -22953,6 +22981,34 @@
           "price": 14.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/67361/3DF_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Missy",
+      "name": "Missy Pixel Princess EDP Women 22ml",
+      "size": "22ml",
+      "size_ml": 22,
+      "price": 5,
+      "price_per_100ml": 22.73,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/MissyPixelPrincessEauDeParfum22ml.jpg?v=1664833386",
+      "description": "Missy Pixel Princess Eau De Parfum give you that bright, fresh and energetic scent. Green fruity notes and fresh floral notes are featured in the blend. Key Ingredients: Grapefruit Green Apple",
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/missy-edp-pixel-princess-22ml",
+      "source_price": 5,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/missy-edp-pixel-princess-22ml",
+          "brand": "Missy",
+          "name": "Missy Pixel Princess EDP Women 22ml",
+          "size": "22ml",
+          "price": 5,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/MissyPixelPrincessEauDeParfum22ml.jpg?v=1664833386"
         }
       ]
     },
@@ -27290,34 +27346,6 @@
       ]
     },
     {
-      "brand": "Britney Spears",
-      "name": "Britney Spears Naked Fantasy EDT Women 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 31.5,
-      "price_per_100ml": 31.5,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_988cc5f8-03ef-490c-8dcf-9f2155d1c69b.jpg?v=1779763643",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-naked-fantasy-edt-women-100ml",
-      "source_price": 31.5,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-naked-fantasy-edt-women-100ml",
-          "brand": "Britney Spears",
-          "name": "Britney Spears Naked Fantasy EDT Women 100ml",
-          "size": "100ml",
-          "price": 31.5,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_988cc5f8-03ef-490c-8dcf-9f2155d1c69b.jpg?v=1779763643"
-        }
-      ]
-    },
-    {
       "brand": "CS Company NZ Auckland",
       "name": "Davidoff Hot Water Eau De Toilette 110ml",
       "size": "110ml",
@@ -29898,6 +29926,34 @@
       ]
     },
     {
+      "brand": "Britney Spears",
+      "name": "Britney Spears Naked Fantasy EDT Women 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 35,
+      "price_per_100ml": 35,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_988cc5f8-03ef-490c-8dcf-9f2155d1c69b.jpg?v=1779763643",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-naked-fantasy-edt-women-100ml",
+      "source_price": 35,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-naked-fantasy-edt-women-100ml",
+          "brand": "Britney Spears",
+          "name": "Britney Spears Naked Fantasy EDT Women 100ml",
+          "size": "100ml",
+          "price": 35,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_988cc5f8-03ef-490c-8dcf-9f2155d1c69b.jpg?v=1779763643"
+        }
+      ]
+    },
+    {
       "brand": "Jlo",
       "name": "Jennifer Lopez Glow EDT Women 100ml",
       "size": "100ml",
@@ -31527,78 +31583,6 @@
       ]
     },
     {
-      "brand": "Britney Spears",
-      "name": "Britney Spears Midnight Fantasy EDP 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 35.99,
-      "price_per_100ml": 35.99,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSMIDNIGHTFANTASYEDP100ML_2.jpg?v=1731022416",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-midnight-fantasy-edp-100ml",
-      "source_price": 35.99,
-      "source_count": 5,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-midnight-fantasy-edp-100ml",
-          "brand": "Britney Spears",
-          "name": "Britney Spears Midnight Fantasy EDP 100ml",
-          "size": "100ml",
-          "price": 35.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSMIDNIGHTFANTASYEDP100ML_2.jpg?v=1731022416"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/bs-mnight-fantasy-edp-100ml",
-          "brand": "Britney Spears",
-          "name": "Britney Spears Midnight Fantasy EDP 100ml",
-          "size": "100ml",
-          "price": 39.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSMIDNIGHTFANTASYEDP100ML_2.jpg?v=1731022416"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/bs-mnight-fantasy-edp-100ml?_pos=7&_psq=Britney+Spears&_psid=1f1189209&_ss=e",
-          "brand": "Britney Spears",
-          "name": "Britney Spears Midnight Fantasy EDP 100ml",
-          "size": "100ml",
-          "price": 39.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSMIDNIGHTFANTASYEDP100ML_2.jpg?v=1731022416"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/bs-mnight-fantasy-edp-100ml?_pos=5&_psq=Britney+Spears&_psid=4073a3494&_ss=e",
-          "brand": "Britney Spears",
-          "name": "Britney Spears Midnight Fantasy EDP 100ml",
-          "size": "100ml",
-          "price": 39.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSMIDNIGHTFANTASYEDP100ML_2.jpg?v=1731022416"
-        },
-        {
-          "retailer_slug": "perfume-nz",
-          "source_name": "perfume-nz-shopify-suggest",
-          "source_url": "https://www.perfumenz.co.nz/products/midnight-fantasy-britney-spears-100ml-edp?_pos=1&_psq=Britney+Spears&_psid=e25205e24&_ss=e",
-          "brand": "Britney Spears",
-          "name": "Midnight Fantasy by Britney Spears 100ml EDP",
-          "size": "100ml",
-          "price": 44.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/products/britney_midnight_fantasy_100ml_-_2.jpg?v=1508810612"
-        }
-      ]
-    },
-    {
       "brand": "Kim Kardashian",
       "name": "Kim Kardashian Pure Honey EDP 100ml for Women",
       "size": "100ml",
@@ -33206,6 +33190,78 @@
           "price": 19.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/love.webp?v=1794877429"
+        }
+      ]
+    },
+    {
+      "brand": "Britney Spears",
+      "name": "Britney Spears Midnight Fantasy EDP 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 39.99,
+      "price_per_100ml": 39.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSMIDNIGHTFANTASYEDP100ML_2.jpg?v=1731022416",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-midnight-fantasy-edp-100ml",
+      "source_price": 39.99,
+      "source_count": 5,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-midnight-fantasy-edp-100ml",
+          "brand": "Britney Spears",
+          "name": "Britney Spears Midnight Fantasy EDP 100ml",
+          "size": "100ml",
+          "price": 39.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSMIDNIGHTFANTASYEDP100ML_2.jpg?v=1731022416"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/bs-mnight-fantasy-edp-100ml",
+          "brand": "Britney Spears",
+          "name": "Britney Spears Midnight Fantasy EDP 100ml",
+          "size": "100ml",
+          "price": 39.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSMIDNIGHTFANTASYEDP100ML_2.jpg?v=1731022416"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/bs-mnight-fantasy-edp-100ml?_pos=7&_psq=Britney+Spears&_psid=1f1189209&_ss=e",
+          "brand": "Britney Spears",
+          "name": "Britney Spears Midnight Fantasy EDP 100ml",
+          "size": "100ml",
+          "price": 39.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSMIDNIGHTFANTASYEDP100ML_2.jpg?v=1731022416"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/bs-mnight-fantasy-edp-100ml?_pos=5&_psq=Britney+Spears&_psid=4073a3494&_ss=e",
+          "brand": "Britney Spears",
+          "name": "Britney Spears Midnight Fantasy EDP 100ml",
+          "size": "100ml",
+          "price": 39.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSMIDNIGHTFANTASYEDP100ML_2.jpg?v=1731022416"
+        },
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/midnight-fantasy-britney-spears-100ml-edp?_pos=1&_psq=Britney+Spears&_psid=e25205e24&_ss=e",
+          "brand": "Britney Spears",
+          "name": "Midnight Fantasy by Britney Spears 100ml EDP",
+          "size": "100ml",
+          "price": 44.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/products/britney_midnight_fantasy_100ml_-_2.jpg?v=1508810612"
         }
       ]
     },
@@ -35285,34 +35341,6 @@
           "price": 20.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/14025139847198.jpg?v=1760702531"
-        }
-      ]
-    },
-    {
-      "brand": "VERSACE",
-      "name": "Versace Blue Jeans EDT Men 75ml",
-      "size": "75ml",
-      "size_ml": 75,
-      "price": 31.49,
-      "price_per_100ml": 41.99,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/8018365260757versace_blue_jeans_875x875_fa469b31-c979-45da-b650-f3bc93433960.webp?v=1772742980",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/versace-blue-jeans-edt-75ml",
-      "source_price": 31.49,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/versace-blue-jeans-edt-75ml",
-          "brand": "VERSACE",
-          "name": "Versace Blue Jeans EDT Men 75ml",
-          "size": "75ml",
-          "price": 31.49,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/8018365260757versace_blue_jeans_875x875_fa469b31-c979-45da-b650-f3bc93433960.webp?v=1772742980"
         }
       ]
     },
@@ -37427,34 +37455,6 @@
       ]
     },
     {
-      "brand": "Elizabeth Arden",
-      "name": "Elizabeth Arden Red Door Revealed EDP Women 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 44.99,
-      "price_per_100ml": 44.99,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/gxh_20022258-1.jpg?v=1763605326",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/elizabeth-arden-red-door-revealed-edp-women-100ml",
-      "source_price": 44.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/elizabeth-arden-red-door-revealed-edp-women-100ml",
-          "brand": "Elizabeth Arden",
-          "name": "Elizabeth Arden Red Door Revealed EDP Women 100ml",
-          "size": "100ml",
-          "price": 44.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/gxh_20022258-1.jpg?v=1763605326"
-        }
-      ]
-    },
-    {
       "brand": "Scent Floral Boutique NZ",
       "name": "Geroge & Edi In Bloom Creme Perfume",
       "size": "15g",
@@ -37743,34 +37743,6 @@
       ]
     },
     {
-      "brand": "Missy",
-      "name": "Missy Pixel Princess EDP Women 22ml",
-      "size": "22ml",
-      "size_ml": 22,
-      "price": 10,
-      "price_per_100ml": 45.45,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/MissyPixelPrincessEauDeParfum22ml.jpg?v=1664833386",
-      "description": "Missy Pixel Princess Eau De Parfum give you that bright, fresh and energetic scent. Green fruity notes and fresh floral notes are featured in the blend. Key Ingredients: Grapefruit Green Apple",
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/missy-edp-pixel-princess-22ml",
-      "source_price": 10,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/missy-edp-pixel-princess-22ml",
-          "brand": "Missy",
-          "name": "Missy Pixel Princess EDP Women 22ml",
-          "size": "22ml",
-          "price": 10,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/MissyPixelPrincessEauDeParfum22ml.jpg?v=1664833386"
-        }
-      ]
-    },
-    {
       "brand": "Victoria's Secret",
       "name": "VS TEASE HEARTBREAKER EDP Spr 50ml",
       "size": "50ml",
@@ -37811,7 +37783,7 @@
       "source_name": "bargain-chemist-shopify-suggest",
       "source_url": "https://www.bargainchemist.co.nz/products/vw-lovestruck-edp-100ml",
       "source_price": 45.99,
-      "source_count": 14,
+      "source_count": 15,
       "sources": [
         {
           "retailer_slug": "bargain-chemist",
@@ -37865,6 +37837,17 @@
           "name": "Vera Wang Lovestruck EDP 100ml",
           "size": "100ml",
           "price": 45.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/9615714091038.jpg?v=1761995044"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/vera-wang-lovestruck-edp-100ml",
+          "brand": "Vera Wang",
+          "name": "Vera Wang Lovestruck EDP 100ml",
+          "size": "100ml",
+          "price": 49.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/9615714091038.jpg?v=1761995044"
         },
@@ -38078,6 +38061,34 @@
           "price": 69,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20047099-0.jpg?v=1795037391"
+        }
+      ]
+    },
+    {
+      "brand": "VERSACE",
+      "name": "Versace Blue Jeans EDT Men 75ml",
+      "size": "75ml",
+      "size_ml": 75,
+      "price": 34.99,
+      "price_per_100ml": 46.65,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/8018365260757versace_blue_jeans_875x875_fa469b31-c979-45da-b650-f3bc93433960.webp?v=1772742980",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/versace-blue-jeans-edt-75ml",
+      "source_price": 34.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/versace-blue-jeans-edt-75ml",
+          "brand": "VERSACE",
+          "name": "Versace Blue Jeans EDT Men 75ml",
+          "size": "75ml",
+          "price": 34.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/8018365260757versace_blue_jeans_875x875_fa469b31-c979-45da-b650-f3bc93433960.webp?v=1772742980"
         }
       ]
     },
@@ -40112,6 +40123,34 @@
           "price": 24.99,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwac5be797/images/hi-res/22/C4/R3023696_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "Elizabeth Arden",
+      "name": "Elizabeth Arden Red Door Revealed EDP Women 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 49.99,
+      "price_per_100ml": 49.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/gxh_20022258-1.jpg?v=1763605326",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/elizabeth-arden-red-door-revealed-edp-women-100ml",
+      "source_price": 49.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/elizabeth-arden-red-door-revealed-edp-women-100ml",
+          "brand": "Elizabeth Arden",
+          "name": "Elizabeth Arden Red Door Revealed EDP Women 100ml",
+          "size": "100ml",
+          "price": 49.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/gxh_20022258-1.jpg?v=1763605326"
         }
       ]
     },
@@ -44648,6 +44687,34 @@
       ]
     },
     {
+      "brand": "Calvin Klein",
+      "name": "Calvin Klein Everyone EDT 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 55,
+      "price_per_100ml": 55,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/Screenshot2025-12-18at8.51.24AM.png?v=1766001094",
+      "description": "A clean, green, citrus fragrance, CK Everyone is a genderless scent for today that celebrates the infinite freedom of self-expression. Top notes: organic orange essential oil and ginger; Heart notes: blue tea accord and watery notes; Base notes: cedarwood, patchouli and amber.",
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/calvin-klein-everyone-edt-100ml",
+      "source_price": 55,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/calvin-klein-everyone-edt-100ml",
+          "brand": "Calvin Klein",
+          "name": "Calvin Klein Everyone EDT 100ml",
+          "size": "100ml",
+          "price": 55,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/Screenshot2025-12-18at8.51.24AM.png?v=1766001094"
+        }
+      ]
+    },
+    {
       "brand": "Joop",
       "name": "Joop! Homme Eau de Parfum Intense 125ml",
       "size": "125ml",
@@ -46505,7 +46572,7 @@
       "price_per_100ml": 59,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/11494484246558.jpg?v=1662089835",
-      "description": "Eternity Air for Women embodies the soft breath of fresh blue skies; a new day full of opportunity. An uplifting, floral scent with grapefruit oil and sky of the sky accord. Cedarwood and musk tones add sexiness and seduction.Eternity Air for Women Eau de Toilette is inspired by the most delicate of skies; those with soft hues of blue and gently-moving clouds. It's a celebration of love, sensuality, and intimacy. This eau de toilette is a reminder of the power and beauty of the natural elements with which we coexist. Sky of the sky accord opens up the scent like a soft breath on the skin, then gets layered with energizing grapefruit and current absolute. Heart notes of peony, muguet, and pear accord give rich, juicy layers to this intensely sexy fragrance. Dry notes of cedarwood oil and skin musk round off the scent, adding body and depth. Eternity Air for Women is a modern interpretation of femininity, embracing the contrasts of the natural world. Bright floral notes are paired with fruity grapefruit and refreshing sky of the sky accord. Exhilarating and sensual, the essence of infinite love.",
+      "description": "Eternity Air for Men captures the vibrancy of blue skies, celebrating the power of natural elements. Lavender and violet make up the body of the fragrance, finished with a touch of fruity green apple and a dash of patchouli oil.Eternity Air for Men is an eau de toilette inspired by contrasts, celebrating the vibrancy and sensuality of the natural elements. Like the purity of a new day, it brings to mind the striking clarity of bright blue skies. Energizing and exhilarating, Eternity Air is a bright, bold fragrance. Sky of the sky accord opens up the scent with sophisticated, airy notes. The fragrance is further layered with fresh mandarin oil, lavender oil, and violet leaves. Dry patchouli oil and sea moss complete the base notes of this complex scent. An expression of modern sophistication and sensuality, Eternity Air is composed of contrasting forces that gradually build like the bright sun against gentle summer rain. Exploring uninhibited elegance and airy masculinity.",
       "source_name": "bargain-chemist-shopify-suggest",
       "source_url": "https://www.bargainchemist.co.nz/products/calvin-klein-eternity-air-edp-100ml-for-women",
       "source_price": 59,
@@ -50594,34 +50661,6 @@
           "price": 124.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/products/mont-blanc-legend-spirit-200ml.png?v=1542835658"
-        }
-      ]
-    },
-    {
-      "brand": "Joop",
-      "name": "Joop! Wow Fresh EDT Men 40ml",
-      "size": "40ml",
-      "size_ml": 40,
-      "price": 25,
-      "price_per_100ml": 62.5,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/joop-wow-edt-fresh-perfume-cologne-527222.png?v=1759805079",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/joop-wow-fresh-for-men-edt-40ml",
-      "source_price": 25,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/joop-wow-fresh-for-men-edt-40ml",
-          "brand": "Joop",
-          "name": "Joop! Wow Fresh EDT Men 40ml",
-          "size": "40ml",
-          "price": 25,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/joop-wow-edt-fresh-perfume-cologne-527222.png?v=1759805079"
         }
       ]
     },
@@ -64874,34 +64913,6 @@
       ]
     },
     {
-      "brand": "Juicy Couture",
-      "name": "Juicy Couture Viva La Juicy Sucre EDP 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 71.99,
-      "price_per_100ml": 71.99,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/VLJSucre100ml.jpg?v=1793155461",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/juicy-couture-viva-la-juicy-sucre-edp-100ml",
-      "source_price": 71.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/juicy-couture-viva-la-juicy-sucre-edp-100ml",
-          "brand": "Juicy Couture",
-          "name": "Juicy Couture Viva La Juicy Sucre EDP 100ml",
-          "size": "100ml",
-          "price": 71.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/VLJSucre100ml.jpg?v=1793155461"
-        }
-      ]
-    },
-    {
       "brand": "Calvin Klein",
       "name": "Calvin Klein Eternity Summer Daze Men EDT 100ml",
       "size": "100ml",
@@ -69116,7 +69127,7 @@
       "source_name": "bargain-chemist-shopify-suggest",
       "source_url": "https://www.bargainchemist.co.nz/products/versace-dylan-blue-m-edt-200ml",
       "source_price": 149.99,
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
         {
           "retailer_slug": "bargain-chemist",
@@ -69126,6 +69137,17 @@
           "name": "Versace Dylan Blue EDT 200ml",
           "size": "200ml",
           "price": 149.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/versace_dylan_blue_200ml_675x675_7d9b30f4-edb9-42df-a2fe-257d15aa9b5a.jpg?v=1760040084"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/versace-dylan-blue-edt-200ml",
+          "brand": "Versace",
+          "name": "Versace Dylan Blue EDT 200ml",
+          "size": "200ml",
+          "price": 239.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/versace_dylan_blue_200ml_675x675_7d9b30f4-edb9-42df-a2fe-257d15aa9b5a.jpg?v=1760040084"
         }
@@ -72697,6 +72719,34 @@
           "price": 130,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_11007675-0.jpg?v=1758688469"
+        }
+      ]
+    },
+    {
+      "brand": "Juicy Couture",
+      "name": "Juicy Couture Viva La Juicy Sucre EDP 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 79.99,
+      "price_per_100ml": 79.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/VLJSucre100ml.jpg?v=1793155461",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/juicy-couture-viva-la-juicy-sucre-edp-100ml",
+      "source_price": 79.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/juicy-couture-viva-la-juicy-sucre-edp-100ml",
+          "brand": "Juicy Couture",
+          "name": "Juicy Couture Viva La Juicy Sucre EDP 100ml",
+          "size": "100ml",
+          "price": 79.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/VLJSucre100ml.jpg?v=1793155461"
         }
       ]
     },
@@ -76547,7 +76597,7 @@
           "brand": "Ariana Grande",
           "name": "Ariana Grande Cloud Pink EDP 100ml",
           "size": "100ml",
-          "price": 89.99,
+          "price": 99.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_3_1109ead7-ef8d-43d2-8a2b-af7726583bd8.jpg?v=1779762661"
         },
@@ -77321,6 +77371,34 @@
       ]
     },
     {
+      "brand": "Hugo Boss",
+      "name": "Hugo Boss Unlimited EDT Men 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 80.99,
+      "price_per_100ml": 80.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/14127669248030.jpg?v=1762427031",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/hugo-boss-unlimited-edt-men-100ml",
+      "source_price": 80.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/hugo-boss-unlimited-edt-men-100ml",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss Unlimited EDT Men 100ml",
+          "size": "100ml",
+          "price": 80.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/14127669248030.jpg?v=1762427031"
+        }
+      ]
+    },
+    {
       "brand": "Guess",
       "name": "Guess Seductive Desire Men EDT 100ml",
       "size": "100ml",
@@ -77373,6 +77451,34 @@
           "price": 64.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/fragrance-world-lush-cherry---2.png?v=1753915875"
+        }
+      ]
+    },
+    {
+      "brand": "Joop",
+      "name": "Joop Homme Absolute by Joop 80ml EDP for Men",
+      "size": "80ml",
+      "size_ml": 80,
+      "price": 64.99,
+      "price_per_100ml": 81.24,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/joop-absolute-80ml.png?v=1797286556",
+      "description": "Joop Homme Absolute by Joop 80ml Eau De Parfum Spray for Men Like the Joop ! Homme man, the Joop ! Homme Absolute man is a born seducer. He is confident enough to let his guard down. Never taking himself too seriously, he knows that humor and playfulness pave the way to happiness. But he also values closeness, complicity and intimacy. Because he believes in himself and pursues his own passions, he can shed his ego to share time, trust and complicity with the people he loves. Designer: Joop! Year Introduced: 2019 Type: EDP Category: Men Fragrance Notes: Joop ! Homme Absolute is a fragrant illustration of men’s dual nature. Indeed it contrasts a very unexpected floral heart note with an unmistakably base accord for men. The fragrance opens with a spicy note of black pepper. This energetic and catchy overture gives way to the mesmerizing scent Ylang-Ylang, which is more common note in feminine fragrances. On the other side of the spectrum, the top-down is a very powerful blend of virile notes: fresh and aromatic vetiver, rich and aromatic tonka beans and a hint of precious incense. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/joop-homme-absolute-by-joop-80ml-edp-for-men",
+      "source_price": 64.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/joop-homme-absolute-by-joop-80ml-edp-for-men",
+          "brand": "Joop",
+          "name": "Joop Homme Absolute by Joop 80ml EDP for Men",
+          "size": "80ml",
+          "price": 64.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/joop-absolute-80ml.png?v=1797286556"
         }
       ]
     },
@@ -81351,6 +81457,34 @@
           "price": 78.49,
           "currency": "NZD",
           "image_url": null
+        }
+      ]
+    },
+    {
+      "brand": "Joop",
+      "name": "Joop! Wow Fresh EDT Men 40ml",
+      "size": "40ml",
+      "size_ml": 40,
+      "price": 34.99,
+      "price_per_100ml": 87.48,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/joop-wow-edt-fresh-perfume-cologne-527222.png?v=1759805079",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/joop-wow-fresh-for-men-edt-40ml",
+      "source_price": 34.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/joop-wow-fresh-for-men-edt-40ml",
+          "brand": "Joop",
+          "name": "Joop! Wow Fresh EDT Men 40ml",
+          "size": "40ml",
+          "price": 34.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/joop-wow-edt-fresh-perfume-cologne-527222.png?v=1759805079"
         }
       ]
     },
@@ -90843,34 +90977,6 @@
       ]
     },
     {
-      "brand": "Paco Rabanne",
-      "name": "Paco Rabanne 1 Million (M) Parfum 200ml",
-      "size": "200ml",
-      "size_ml": 200,
-      "price": 197.1,
-      "price_per_100ml": 98.55,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/15357747167262.jpg?v=1770808423",
-      "description": "Fall in love with danger and grand gestures. Obey no one. Except your fantasies. The 1 million fragrance eau de toilette for men is a beautiful spicy leather scent for insolent gentlemen. Top notes are Cardamom, Tangerine and Bergamot; middle notes are Lavender, Sage and Violet Leaf; base notes are Benzoin, Cedar and Patchouli. Ingredients: ALCOHOL DENAT., PARFUM (FRAGRANCE), AQUA (WATER), COUMARIN, LIMONENE, HYDROXYCITRONELLAL, ALPHA-ISOMETHYL IONONE, LINALOOL, BENZYL ALCOHOL, CINNAMAL, EUGENOL, CITRAL, ISOEUGENOL, CITRONELLOL, GERANIOL.",
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/pr-1-million-m-edp-200ml",
-      "source_price": 197.1,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/pr-1-million-m-edp-200ml",
-          "brand": "Paco Rabanne",
-          "name": "Paco Rabanne 1 Million (M) Parfum 200ml",
-          "size": "200ml",
-          "price": 197.1,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/15357747167262.jpg?v=1770808423"
-        }
-      ]
-    },
-    {
       "brand": "Abercrombie & Fitch",
       "name": "Abercrombie & Fitch 100 Passion Men EDT 100ml",
       "size": "100ml",
@@ -94610,111 +94716,6 @@
       ]
     },
     {
-      "brand": "Tommy Hilfiger",
-      "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 31.49,
-      "price_per_100ml": 104.97,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/th.webp?v=1794972122",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml",
-      "source_price": 31.49,
-      "source_count": 8,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml",
-          "brand": "Tommy Hilfiger",
-          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
-          "size": "30ml",
-          "price": 31.49,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/th.webp?v=1794972122"
-        },
-        {
-          "retailer_slug": "life-pharmacy",
-          "source_name": "life-pharmacy-shopify-suggest",
-          "source_url": "https://www.lifepharmacy.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml?_pos=8&_psq=Tommy+Hilfiger&_psid=4e0e8373d&_ss=e",
-          "brand": "Tommy Hilfiger",
-          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
-          "size": "30ml",
-          "price": 35,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
-        },
-        {
-          "retailer_slug": "life-pharmacy",
-          "source_name": "life-pharmacy-shopify-suggest",
-          "source_url": "https://www.lifepharmacy.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml?_pos=8&_psq=Tommy+Hilfiger&_psid=e033a9e89&_ss=e",
-          "brand": "Tommy Hilfiger",
-          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
-          "size": "30ml",
-          "price": 35,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
-        },
-        {
-          "retailer_slug": "life-pharmacy",
-          "source_name": "life-pharmacy-shopify-suggest",
-          "source_url": "https://www.lifepharmacy.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml?_pos=4&_psq=Tommy+Hilfiger&_psid=89e5232f4&_ss=e",
-          "brand": "Tommy Hilfiger",
-          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
-          "size": "30ml",
-          "price": 35,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
-        },
-        {
-          "retailer_slug": "life-pharmacy",
-          "source_name": "life-pharmacy-shopify-suggest",
-          "source_url": "https://www.lifepharmacy.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml?_pos=5&_psq=Tommy+Hilfiger&_psid=d99196654&_ss=e",
-          "brand": "Tommy Hilfiger",
-          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
-          "size": "30ml",
-          "price": 35,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
-        },
-        {
-          "retailer_slug": "life-pharmacy",
-          "source_name": "life-pharmacy-shopify-suggest",
-          "source_url": "https://www.lifepharmacy.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml?_pos=3&_psq=Tommy+Hilfiger&_psid=fd573ef23&_ss=e",
-          "brand": "Tommy Hilfiger",
-          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
-          "size": "30ml",
-          "price": 35,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
-        },
-        {
-          "retailer_slug": "life-pharmacy",
-          "source_name": "life-pharmacy-shopify-suggest",
-          "source_url": "https://www.lifepharmacy.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml?_pos=3&_psq=Tommy+Hilfiger&_psid=6f584c944&_ss=e",
-          "brand": "Tommy Hilfiger",
-          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
-          "size": "30ml",
-          "price": 35,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
-        },
-        {
-          "retailer_slug": "life-pharmacy",
-          "source_name": "life-pharmacy-shopify-suggest",
-          "source_url": "https://www.lifepharmacy.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml?_pos=3&_psq=Tommy+Hilfiger&_psid=08b7b0f80&_ss=e",
-          "brand": "Tommy Hilfiger",
-          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
-          "size": "30ml",
-          "price": 35,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
-        }
-      ]
-    },
-    {
       "brand": "Dumont",
       "name": "Soprano Ice by Dumont 100ml EDP for Men",
       "size": "100ml",
@@ -97103,6 +97104,34 @@
           "price": 189,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_11231114-0.jpg?v=1758675267"
+        }
+      ]
+    },
+    {
+      "brand": "Paco Rabanne",
+      "name": "Paco Rabanne 1 Million (M) Parfum 200ml",
+      "size": "200ml",
+      "size_ml": 200,
+      "price": 219,
+      "price_per_100ml": 109.5,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/15357747167262.jpg?v=1770808423",
+      "description": "Fall in love with danger and grand gestures. Obey no one. Except your fantasies. The 1 million fragrance eau de toilette for men is a beautiful spicy leather scent for insolent gentlemen. Top notes are Cardamom, Tangerine and Bergamot; middle notes are Lavender, Sage and Violet Leaf; base notes are Benzoin, Cedar and Patchouli. Ingredients: ALCOHOL DENAT., PARFUM (FRAGRANCE), AQUA (WATER), COUMARIN, LIMONENE, HYDROXYCITRONELLAL, ALPHA-ISOMETHYL IONONE, LINALOOL, BENZYL ALCOHOL, CINNAMAL, EUGENOL, CITRAL, ISOEUGENOL, CITRONELLOL, GERANIOL.",
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/pr-1-million-m-edp-200ml",
+      "source_price": 219,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/pr-1-million-m-edp-200ml",
+          "brand": "Paco Rabanne",
+          "name": "Paco Rabanne 1 Million (M) Parfum 200ml",
+          "size": "200ml",
+          "price": 219,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/15357747167262.jpg?v=1770808423"
         }
       ]
     },
@@ -101367,6 +101396,111 @@
     },
     {
       "brand": "Tommy Hilfiger",
+      "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 34.99,
+      "price_per_100ml": 116.63,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/th.webp?v=1794972122",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml",
+      "source_price": 34.99,
+      "source_count": 8,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml",
+          "brand": "Tommy Hilfiger",
+          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
+          "size": "30ml",
+          "price": 34.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/th.webp?v=1794972122"
+        },
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml?_pos=8&_psq=Tommy+Hilfiger&_psid=4e0e8373d&_ss=e",
+          "brand": "Tommy Hilfiger",
+          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
+          "size": "30ml",
+          "price": 35,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
+        },
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml?_pos=8&_psq=Tommy+Hilfiger&_psid=e033a9e89&_ss=e",
+          "brand": "Tommy Hilfiger",
+          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
+          "size": "30ml",
+          "price": 35,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
+        },
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml?_pos=4&_psq=Tommy+Hilfiger&_psid=89e5232f4&_ss=e",
+          "brand": "Tommy Hilfiger",
+          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
+          "size": "30ml",
+          "price": 35,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
+        },
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml?_pos=5&_psq=Tommy+Hilfiger&_psid=d99196654&_ss=e",
+          "brand": "Tommy Hilfiger",
+          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
+          "size": "30ml",
+          "price": 35,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
+        },
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml?_pos=3&_psq=Tommy+Hilfiger&_psid=fd573ef23&_ss=e",
+          "brand": "Tommy Hilfiger",
+          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
+          "size": "30ml",
+          "price": 35,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
+        },
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml?_pos=3&_psq=Tommy+Hilfiger&_psid=6f584c944&_ss=e",
+          "brand": "Tommy Hilfiger",
+          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
+          "size": "30ml",
+          "price": 35,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
+        },
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/tommy-hilfiger-tommy-girl-edt-30ml?_pos=3&_psq=Tommy+Hilfiger&_psid=08b7b0f80&_ss=e",
+          "brand": "Tommy Hilfiger",
+          "name": "Tommy Hilfiger Tommy Girl EDT 30ml",
+          "size": "30ml",
+          "price": 35,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_20024760-0.jpg?v=1724987632"
+        }
+      ]
+    },
+    {
+      "brand": "Tommy Hilfiger",
       "name": "Tommy Hilfiger Tommy Girl Eau De Toilette 30ml",
       "size": "30ml",
       "size_ml": 30,
@@ -102256,56 +102390,6 @@
           "price": 35,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/CacharelNoaEDTVapo30ml.jpg?v=1689772823"
-        }
-      ]
-    },
-    {
-      "brand": "Marc Jacobs",
-      "name": "Marc Jacobs Daisy Love EDT 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 116.99,
-      "price_per_100ml": 116.99,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/MJ_daisy_love_100ml.jpg?v=1783558286",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/marc-jacobs-daisy-love-edt-100ml",
-      "source_price": 116.99,
-      "source_count": 3,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/marc-jacobs-daisy-love-edt-100ml",
-          "brand": "Marc Jacobs",
-          "name": "Marc Jacobs Daisy Love EDT 100ml",
-          "size": "100ml",
-          "price": 116.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/MJ_daisy_love_100ml.jpg?v=1783558286"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/marcj-daisy-love-edt-100ml?_pos=5&_psq=Marc+Jacobs&_psid=361844c62&_ss=e",
-          "brand": "Marc Jacobs",
-          "name": "MARC Jacobs Daisy Love EDT 100ml",
-          "size": "100ml",
-          "price": 129.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/MJ_daisy_love_100ml.jpg?v=1783558286"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/marcj-daisy-love-edt-100ml?_pos=6&_psq=Marc+Jacobs&_psid=dc858f994&_ss=e",
-          "brand": "Marc Jacobs",
-          "name": "MARC Jacobs Daisy Love EDT 100ml",
-          "size": "100ml",
-          "price": 129.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/MJ_daisy_love_100ml.jpg?v=1783558286"
         }
       ]
     },
@@ -103984,6 +104068,34 @@
           "price": 145,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/JimmyChooManParfum50ml.jpg?v=1781828494"
+        }
+      ]
+    },
+    {
+      "brand": "Mykonos",
+      "name": "Monaco Royale by Mykonos 50ml Extrait De Parfum",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 59.99,
+      "price_per_100ml": 119.98,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/mykonos-monaco-royale-50ml.png?v=1797288256",
+      "description": "Monaco Royale by Mykonos 50ml Extrait De Parfum Spray Monaco Royale by Mykonos is an elegant floral fruity fragrance that blends radiant citrus, refined florals, and smooth woody accords into a sophisticated signature. Bright yet graceful, this modern composition balances juicy fruits with delicate blossoms, creating a fragrance that feels luxurious, vibrant, and effortlessly timeless. Designer: Mykonos Year Introduced: 2025 Type: Extrait De Parfum Category: Unisex Fragrance Notes: Monaco Royale is a fragrance of contrasts—fresh and breezy yet deep and sensual. It opens with fresh and crisp notes of melon, pear, and green accords, evoking the breezy elegance of the French Riviera. The heart reveals warm cedarwood, adding depth and refinement. It dries down to a luxurious blend of caramel, musk, and moss, exuding sophistication of a romantic night in Monaco. A perfect balance of radiant freshness and sensual allure. Top Notes: Pear, Melon, Green Notes. Middle Notes: Soft Wood, Cedarwood. Base Notes: Moss, Caramel, Musk. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/monaco-royale-by-mykonos-50ml-extrait-de-parfum",
+      "source_price": 59.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/monaco-royale-by-mykonos-50ml-extrait-de-parfum",
+          "brand": "Mykonos",
+          "name": "Monaco Royale by Mykonos 50ml Extrait De Parfum",
+          "size": "50ml",
+          "price": 59.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/mykonos-monaco-royale-50ml.png?v=1797288256"
         }
       ]
     },
@@ -107837,6 +107949,56 @@
           "price": 64.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/mykonos-constantine.png?v=1790721584"
+        }
+      ]
+    },
+    {
+      "brand": "Marc Jacobs",
+      "name": "Marc Jacobs Daisy Love EDT 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 129.99,
+      "price_per_100ml": 129.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/MJ_daisy_love_100ml.jpg?v=1783558286",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/marc-jacobs-daisy-love-edt-100ml",
+      "source_price": 129.99,
+      "source_count": 3,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/marc-jacobs-daisy-love-edt-100ml",
+          "brand": "Marc Jacobs",
+          "name": "Marc Jacobs Daisy Love EDT 100ml",
+          "size": "100ml",
+          "price": 129.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/MJ_daisy_love_100ml.jpg?v=1783558286"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/marcj-daisy-love-edt-100ml?_pos=5&_psq=Marc+Jacobs&_psid=361844c62&_ss=e",
+          "brand": "Marc Jacobs",
+          "name": "MARC Jacobs Daisy Love EDT 100ml",
+          "size": "100ml",
+          "price": 129.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/MJ_daisy_love_100ml.jpg?v=1783558286"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/marcj-daisy-love-edt-100ml?_pos=6&_psq=Marc+Jacobs&_psid=dc858f994&_ss=e",
+          "brand": "Marc Jacobs",
+          "name": "MARC Jacobs Daisy Love EDT 100ml",
+          "size": "100ml",
+          "price": 129.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/MJ_daisy_love_100ml.jpg?v=1783558286"
         }
       ]
     },
@@ -117550,14 +117712,14 @@
     },
     {
       "brand": "Maison Margiela",
-      "name": "Maison Margiela Replica Jazz Club EDT 100ml",
+      "name": "Maison Margiela REPLICA Jazz Club EDT 100ml",
       "size": "100ml",
       "size_ml": 100,
       "price": 149.99,
       "price_per_100ml": 149.99,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/download_6_ca9b63bd-89ef-47a0-a7e7-e1e56c69a971.jpg?v=1728894722",
-      "description": null,
+      "description": "Maison Margiela REPLICA Jazz Club EDT 100ml Unisex Maison Margiela REPLICA Jazz Club EDT 100ml is an amber woody unisex fragrance inspired by the intimate atmosphere of a private jazz club. Pink pepper, lemon and neroli create a bright, spicy opening before rum, aromatic herbs and vetiver develop into a warm base of tobacco leaf, styrax and vanilla. This 100ml Eau de Toilette is ideal for customers who enjoy boozy fragrances, warm tobacco, soft vanilla, aromatic spice and smooth woody scents. Its rich but polished character is particularly suited to dinners, date nights, evening events, celebrations and cooler-weather signature wear. Buy Maison Margiela REPLICA fragrances from Gadgets Online NZ, a New Zealand-owned business operating since 2008, with NZ-wide delivery, our Onehunga, Auckland retail store, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Pink pepper essence, Primofiore lemon oil and neroli oil. Heart Notes: Rum absolute, clary sage oil and Java vetiver oil. Base Notes: Styrax resin, tobacco leaf absolute and vanilla bean CO₂. Scent Profile Jazz Club opens with sparkling lemon and neroli sharpened by pink pepper. Rum absolute gives the heart its warm cocktail-like character, while clary sage and vetiver add aromatic dryness. Tobacco leaf, styrax and vanilla create a smooth, smoky-sweet dry-down reminiscent of aged spirits, polished wood and a softly lit evening interior. Who Is It For? Recommended for customers who enjoy rum, tobacco, vanilla, aromatic spice and warm woody fragrances. Although its atmosphere is traditionally masculine, Maison Margiela presents Jazz Club as a universal fragrance, making it suitable for anyone who enjoys sophisticated, boozy and tobacco-led scents. When to Wear Daytime: Controlled cool-weather wear, smart-casual occasions and special lunches. Evening: Dinners, date nights, cocktail events, celebrations and evening social occasions. Season: Autumn, winter and cooler spring evenings in New Zealand. Gifting: A distinctive fragrance gift for customers who enjoy rum, tobacco, vanilla and warm woody scents. Longevity & Sillage As an Eau de Toilette built around rum, tobacco leaf, styrax, vanilla and woods, Jazz Club is designed to leave a warm and noticeable scent impression without the density of a heavier extrait. Actual longevity and projection vary according to skin chemistry, application, climate and storage. More Maison Margiela REPLICA Fragrances Maison Margiela REPLICA By The Fireplace EDT 100ml — a warm woody fragrance with chestnut, clove, smoky woods and vanilla. Maison Margiela REPLICA Lazy Sunday Morning EDT 100ml — a clean floral-musk fragrance inspired by fresh linen and soft skin. Maison Margiela REPLICA Bubble Bath EDT 100ml — a cocooning clean fragrance with soap bubbles, lavender, coconut milk and white musk. Maison Margiela REPLICA Autumn Vibes EDT 100ml — an earthy woody fragrance with pink pepper, cardamom, cedarwood, moss and fir balsam. Similar Designer Fragrances Givenchy Gentleman Réserve Privée EDP 100ml — a polished woody-amber fragrance with iris and whisky-inspired warmth. Azzaro The Most Wanted Parfum 100ml — a sweeter warm-spicy fragrance with ginger, woods and vanilla. Emporio Armani Stronger With You Intensely EDP 100ml — a richer amber fragrance with warm spice, toffee and vanilla. Premium & Niche Alternatives Xerjoff Naxos EDP 100ml — a luxurious aromatic fragrance with lavender, honey, tobacco and vanilla. Parfums de Marly Herod EDP 125ml — a refined woody-spicy fragrance with cinnamon, tobacco, incense and vanilla. Kilian Angel’s Share EDP 50ml — a rich cognac-inspired amber gourmand with cinnamon, tonka bean and oak. Explore More Fragrances Explore our men’s perfumes , unisex fragrances , luxury niche fragrances and complete perfumes and fragrances collection from Gadgets Online NZ. Why Buy From Gadgets Online NZ? New Zealand-owned business operating since 2008. Onehunga, Auckland retail store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Maison Margiela Fragrance: REPLICA Jazz Club Collection: REPLICA Memory Evoked: The intimate atmosphere of a private jazz club Size: 100ml Concentration: Eau de Toilette Gender: Unisex Fragrance Family: Amber Woody Format: Retail spray bottle Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Maison Margiela REPLICA Jazz Club EDT 100ml retail spray bottle Fragrance Care Tips Apply lightly to pulse points such as the neck and wrists. Avoid rubbing the fragrance after application, as this can affect how the scent develops. Store the bottle upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
       "source_name": "bargain-chemist-shopify-suggest",
       "source_url": "https://www.bargainchemist.co.nz/products/maisonm-repl-jazzclub-edt-rable100ml?_pos=1&_psq=Maison+Margiela&_psid=63acd8f85&_ss=e",
       "source_price": 149.99,
@@ -119317,34 +119479,6 @@
       ]
     },
     {
-      "brand": "Bentley",
-      "name": "Majestic Cashmere by Bentley 100ml EDP",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 149.99,
-      "price_per_100ml": 149.99,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/bentley-majestic-cashmere.png?v=1710903774",
-      "description": "Majestic Cashmere by Bentley 100ml Eau De Parfum Spray The Bentley Beyond - The Collection range of exclusive unisex and female fragrances that take inspiration from exotic destinations. A luxurious wardrobe of scented accessories for trailblazers, the new collection will satisfy their appreciation of meticulous craftsmanship, high-quality materials and originality. Designer: Bentley Year Introduced: 2019 Type: EDP Category: Unisex Fragrance Notes: With its lush tropical beaches by the Arabian Sea and striking architecture blending Hindu, Portuguese and Ottoman influences, Goa has long been a haven for chic Bohemians. Julie Massé evokes it by weaving precious ingredients from all over the world into a treasure of India: Majestic Cashmere. A glittering embroidery of powdery orris absolute and ambrette, a vegetal musk drawn from hibiscus seeds, offsets the smoothness of the fragrance’s main note, Cashmere wood, with its facets of musk and amber. Earthy patchouli, resinous incense and smoky vetiver Bourbon – a trio of quintessentially Indian notes – bolsters the deep woody accord. Softened by tonka bean, musk and ambery labdanum resinoid, the drydown is as lush and warm as the finest pashmina. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
-      "source_name": "perfume-nz-shopify-suggest",
-      "source_url": "https://www.perfumenz.co.nz/products/majestic-cashmere-by-bentley-100ml-edp",
-      "source_price": 149.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "perfume-nz",
-          "source_name": "perfume-nz-shopify-suggest",
-          "source_url": "https://www.perfumenz.co.nz/products/majestic-cashmere-by-bentley-100ml-edp",
-          "brand": "Bentley",
-          "name": "Majestic Cashmere by Bentley 100ml EDP",
-          "size": "100ml",
-          "price": 149.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/bentley-majestic-cashmere.png?v=1710903774"
-        }
-      ]
-    },
-    {
       "brand": "Carolina",
       "name": "Carolina Herrera Boy Cobalt Elixir Eau De Parfum Elixir 100ml",
       "size": "100ml",
@@ -119369,6 +119503,34 @@
           "price": 149.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/147623/3DF_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Hugo Boss",
+      "name": "Striking Lavender by Hugo Boss 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 149.99,
+      "price_per_100ml": 149.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/hugo-boss-striking-lavender---2.png?v=1797300776",
+      "description": "Boss Bottled Striking Lavender by Hugo Boss 100ml Eau De Parfum Spray for Men BOSS Bottled Striking Lavender Eau de Parfum is a bold and energising limited-edition fragrance that reimagines the iconic BOSS Bottled signature with a vibrant lavender twist. Intense, modern, and refined, it captures the spirit of summer through fresh aromatic notes layered with mineral and woody depth. Designer: Hugo Boss Year Introduced: 2026 Type: EDP Category: Men Fragrance Notes: The fragrance opens with the bright freshness of lavender, lemon, and bergamot, creating an invigorating and uplifting first impression. Mineral accords add a cool, contemporary edge that enhances the scent’s crisp character. As it develops, aromatic and earthy nuances blend seamlessly into the composition, while warm woody notes inspired by the original BOSS Bottled fragrance create depth and sophistication. The result is a confident Eau de Parfum with a fresh yet masculine signature. Presented in a striking blue double-lacquered flacon, the bottle reflects the fragrance’s vibrant energy and modern intensity. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/striking-lavender-by-hugo-boss-100ml-edp",
+      "source_price": 149.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/striking-lavender-by-hugo-boss-100ml-edp",
+          "brand": "Hugo Boss",
+          "name": "Striking Lavender by Hugo Boss 100ml EDP",
+          "size": "100ml",
+          "price": 149.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/hugo-boss-striking-lavender---2.png?v=1797300776"
         }
       ]
     },
@@ -124789,14 +124951,14 @@
     },
     {
       "brand": "Maison Margiela",
-      "name": "Maison Margiela Replica By The Fireplace EDT 100ml",
+      "name": "Maison Margiela REPLICA By The Fireplace EDT 100ml",
       "size": "100ml",
       "size_ml": 100,
       "price": 160,
       "price_per_100ml": 160,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_42.jpg?v=1728895809",
-      "description": null,
+      "description": "Maison Margiela REPLICA By The Fireplace EDT 100ml Unisex Maison Margiela REPLICA By The Fireplace EDT 100ml is a woody amber unisex fragrance inspired by the comforting warmth of a crackling fireplace. Pink pepper, orange flower and clove create a spicy opening before chestnut, guaiac wood and smoky cade develop into a smooth base of vanilla, Peru balsam and cashmeran. This 100ml Eau de Toilette is ideal for customers who enjoy smoky woods, roasted chestnut, warm spice and soft vanilla. Its cosy character is especially suited to autumn and winter, relaxed evenings, date nights, dinners and distinctive cooler-weather signature wear. Buy Maison Margiela REPLICA fragrances from Gadgets Online NZ, a New Zealand-owned business operating since 2008, with NZ-wide delivery, our Onehunga, Auckland retail store, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Pink pepper essence, orange flower absolute and clove oil. Heart Notes: Chestnut accord, guaiac wood oil and cade oil. Base Notes: Vanilla accord, Peru balsam resinoid and cashmeran. Scent Profile By The Fireplace opens with peppery spice, luminous orange flower and clove. A roasted chestnut accord adds warmth through the heart, while guaiac wood and cade create the impression of glowing embers and gently smoked timber. Vanilla, Peru balsam and cashmeran soften the dry-down with a smooth, resinous and comforting finish. Who Is It For? Recommended for customers who enjoy warm woody fragrances, smoky notes, chestnut, vanilla, balsamic resins and cosy seasonal scents. Maison Margiela presents By The Fireplace as a universal fragrance, making it suitable for anyone drawn to rich, comforting and atmospheric compositions. When to Wear Daytime: Cool-weather weekends, relaxed outings and smart-casual autumn or winter wear. Evening: Date nights, dinners, fireside gatherings, celebrations and quiet evenings. Season: Autumn, winter and cooler spring days in New Zealand. Gifting: A memorable fragrance gift for customers who enjoy smoky woods, chestnut and vanilla. Longevity & Sillage As an Eau de Toilette centred on woods, chestnut, spice, balsams and vanilla, By The Fireplace is designed to create a warm and noticeable scent impression. Actual longevity and projection vary according to skin chemistry, application, climate and storage. More Maison Margiela REPLICA Fragrances Maison Margiela REPLICA Jazz Club EDT 100ml — a warm amber woody fragrance with rum, tobacco leaf and vanilla. Maison Margiela REPLICA Lazy Sunday Morning EDT 100ml — a clean floral musk inspired by fresh linen and soft skin. Maison Margiela REPLICA Bubble Bath EDT 100ml — a comforting clean fragrance with soap bubbles, lavender, coconut milk and white musks. Maison Margiela REPLICA Autumn Vibes EDT 100ml — an earthy woody fragrance with pink pepper, cardamom, cedarwood, moss and fir balsam. Similar Designer Fragrances Azzaro The Most Wanted Parfum 100ml — a sweeter warm-spicy fragrance with ginger, woods and vanilla. Emporio Armani Stronger With You Intensely EDP 100ml — a rich amber fragrance with warm spice, toffee and vanilla. Givenchy Gentleman Réserve Privée EDP 100ml — a polished woody-amber fragrance with iris and whisky-inspired warmth. Premium & Niche Alternatives Parfums de Marly Herod EDP 125ml — a refined tobacco fragrance with cinnamon, incense and vanilla. Xerjoff Naxos EDP 100ml — a luxurious aromatic fragrance with lavender, honey, tobacco and vanilla. Kilian Angel’s Share EDP 50ml — a rich cognac-inspired amber gourmand with cinnamon, tonka bean and oak. Explore More Fragrances Explore our men’s perfumes , unisex fragrances , luxury niche fragrances and complete perfumes and fragrances collection from Gadgets Online NZ. Why Buy From Gadgets Online NZ? New Zealand-owned business operating since 2008. Onehunga, Auckland retail store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Maison Margiela Fragrance: REPLICA By The Fireplace Collection: REPLICA Memory Evoked: The warmth of a crackling fireplace and roasted chestnuts Size: 100ml Concentration: Eau de Toilette Gender: Unisex Fragrance Family: Woody Amber Format: Retail spray bottle Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Maison Margiela REPLICA By The Fireplace EDT 100ml retail spray bottle Fragrance Care Tips Apply lightly to pulse points such as the neck and wrists. Avoid rubbing the fragrance after application, as this can affect how the scent develops. Store the bottle upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
       "source_name": "bargain-chemist-shopify-suggest",
       "source_url": "https://www.bargainchemist.co.nz/products/maison-margiela-replica-by-the-fireplace-edt-100ml",
       "source_price": 160,
@@ -125986,6 +126148,34 @@
       ]
     },
     {
+      "brand": "Bentley",
+      "name": "Majestic Cashmere by Bentley 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 164.99,
+      "price_per_100ml": 164.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/bentley-majestic-cashmere.png?v=1710903774",
+      "description": "Majestic Cashmere by Bentley 100ml Eau De Parfum Spray The Bentley Beyond - The Collection range of exclusive unisex and female fragrances that take inspiration from exotic destinations. A luxurious wardrobe of scented accessories for trailblazers, the new collection will satisfy their appreciation of meticulous craftsmanship, high-quality materials and originality. Designer: Bentley Year Introduced: 2019 Type: EDP Category: Unisex Fragrance Notes: With its lush tropical beaches by the Arabian Sea and striking architecture blending Hindu, Portuguese and Ottoman influences, Goa has long been a haven for chic Bohemians. Julie Massé evokes it by weaving precious ingredients from all over the world into a treasure of India: Majestic Cashmere. A glittering embroidery of powdery orris absolute and ambrette, a vegetal musk drawn from hibiscus seeds, offsets the smoothness of the fragrance’s main note, Cashmere wood, with its facets of musk and amber. Earthy patchouli, resinous incense and smoky vetiver Bourbon – a trio of quintessentially Indian notes – bolsters the deep woody accord. Softened by tonka bean, musk and ambery labdanum resinoid, the drydown is as lush and warm as the finest pashmina. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/majestic-cashmere-by-bentley-100ml-edp",
+      "source_price": 164.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/majestic-cashmere-by-bentley-100ml-edp",
+          "brand": "Bentley",
+          "name": "Majestic Cashmere by Bentley 100ml EDP",
+          "size": "100ml",
+          "price": 164.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/bentley-majestic-cashmere.png?v=1710903774"
+        }
+      ]
+    },
+    {
       "brand": "Calvin Klein",
       "name": "Calvin Klein Euphoria Bold Elixir Intense 100ml",
       "size": "100ml",
@@ -126362,6 +126552,73 @@
           "price": 164.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/azzaro-forever-wanted-absolu_a51ef26a-0b96-40ff-a462-9ee250f4c2fc.png?v=1793052265"
+        }
+      ]
+    },
+    {
+      "brand": "Bentley",
+      "name": "Exotic Musk by Bentley 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 164.99,
+      "price_per_100ml": 164.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/bentley-exotic-musk.png?v=1797298560",
+      "description": "Exotic Musk by Bentley 100ml Eau De Parfum Spray The Bentley Beyond - The Collection range of exclusive unisex and female fragrances that take inspiration from exotic destinations. A luxurious wardrobe of scented accessories for trailblazers, the new collection will satisfy their appreciation of meticulous craftsmanship, high-quality materials and originality. Designer: Bentley Year Introduced: 2019 Type: EDP Category: Unisex Fragrance Notes: Dizzying golden cliffs. A deep blue bay. The spectacular vistas of a legendary Mexican resort by the Pacific Ocean. A silky haze of musk evokes the sensuality of Acapulco nights. An ambery, musky scent with top notes of Orris & Ambery Woods and heart notes of Tonka Bean. The elegant bottle is inspired by the signature cut-crystal glass headlights of the Continental GT and features a hand-stitched leather cap, showcasing Bentley's passion for meticulous craftsmanship and the finest quality materials. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/exotic-musk-by-bentley-100ml-edp",
+      "source_price": 164.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/exotic-musk-by-bentley-100ml-edp",
+          "brand": "Bentley",
+          "name": "Exotic Musk by Bentley 100ml EDP",
+          "size": "100ml",
+          "price": 164.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/bentley-exotic-musk.png?v=1797298560"
+        }
+      ]
+    },
+    {
+      "brand": "Jimmy Choo",
+      "name": "Jimmy Choo Man Parfum 100ml Parfum",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 164.99,
+      "price_per_100ml": 164.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/jimmy-choo-man-parfum-100ml.png?v=1797371464",
+      "description": "Jimmy Choo Man Parfum by Jimmy Choo 100ml Parfum Spray for Men Jimmy Choo Man Parfum is an enigmatic fragrance built on an intriguing blend of contrasts. The new Jimmy Choo Man Parfum evokes the spirit of a muse who moves through the night with a magnetic sensuality and innate sense of confidence. Designer: Jimmy Choo Year Introduced: 2026 Type: Parfum Category: Men Fragrance Notes: A fougère ambery men's fragrance that exudes charisma and intensity, it opens with a crisp blend of sparkling bergamot punctuated by the spicy energy of black pepper. At its heart, lavender merges with orange blossom, before a bold, woody base of benzoin and patchouli instills the Jimmy Choo perfume with a powerful and memorable trail. Embodying both the elegance and sophisticated refinement that the brand is renowned for, the perfume is presented in the iconic flask-shaped Jimmy Choo Man bottle adorned with gold mirror-effect lacquering and a black crocodile-embossed cap. A bold scent that embodies modern masculinity, awakening self-confidence and leaving a lasting impression. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/jimmy-choo-man-parfum-100ml-parfum",
+      "source_price": 164.99,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/jimmy-choo-man-parfum-100ml-parfum",
+          "brand": "Jimmy Choo",
+          "name": "Jimmy Choo Man Parfum 100ml Parfum",
+          "size": "100ml",
+          "price": 164.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/jimmy-choo-man-parfum-100ml.png?v=1797371464"
+        },
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/jimmy-choo-man-parfum-100ml",
+          "brand": "Jimmy Choo",
+          "name": "Jimmy Choo Man Parfum 100ml",
+          "size": "100ml",
+          "price": 205,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/JimmyChooManParfum100ml.jpg?v=1781828487"
         }
       ]
     },
@@ -130419,7 +130676,7 @@
       "source_name": "gadgets-online-shopify-suggest",
       "source_url": "https://www.gadgetsonline.co.nz/products/gucci-rush-75ml-edt-women?_pos=3&_psq=eau+de+toilette&_psid=74fe6877a&_ss=e",
       "source_price": 129,
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         {
           "retailer_slug": "gadgets-online",
@@ -130464,6 +130721,17 @@
           "price": 129,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/products/gucci_rush_womens_edt_75ml.jpg?v=1777622199"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/gucci-rush-edt-75ml",
+          "brand": "Gucci",
+          "name": "Gucci Rush EDT 75ml",
+          "size": "75ml",
+          "price": 129.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/gucci-rush-75ml_675x675_7a00a75f-57ca-41f2-ab0e-3e602253063e.png?v=1760039853"
         },
         {
           "retailer_slug": "bargain-chemist",
@@ -135750,6 +136018,34 @@
       ]
     },
     {
+      "brand": "Carolina Herrera",
+      "name": "212 Men Parfum by Carolina Herrera 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 179.99,
+      "price_per_100ml": 179.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/carolina-212-parfum-men.png?v=1797299037",
+      "description": "212 Men Parfum by Carolina Herrera 100ml Eau de Parfum Spray for Men Born from the electric energy of New York, 212 Men Parfum is the new Eau de Parfum in the 212 Men Collection. Richer, deeper, and unapologetically addictive, it opens a golden new chapter where elegance meets indulgence – and confidence speaks for itself. Woody, ambery, and spicy, this refined Eau de Parfum pairs magnetic confidence with smooth depth. Caramelized ginger opens the scent, followed by spicy lavender, while deep leathery woods and warm ambery notes leave a rich, long-lasting trail that lasts over 24 hours. Designer: Carolina Herrera Year Introduced: 2026 Type: EDP Category: Men Fragrance Notes: 212 Men Parfum is a woody ambery spicy scent for a guy who moves on his own terms — driven by pleasure, not expectations. A golden burst of caramelized ginger opens the scent, lifted by bergamot and cardamom – warm, spicy, and instantly magnetic. At the heart, spiced lavender unfolds, bringing smooth, aromatic depth. Deep leathery woods and warm amber create a rich, enveloping base, leaving a warm, long-lasting trail that lasts up to 24 hours. Made for late nights, close moments, and any time you want to leave an impression, effortlessly. The iconic 212 Bottle is reimagined in striking gold, inspired by New York’s Art Deco architecture. Designed for the man who embraces life with charm and confidence, this captivating scent transforms every moment into something unforgettable. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/212-men-parfum-by-carolina-herrera-100ml-edp",
+      "source_price": 179.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/212-men-parfum-by-carolina-herrera-100ml-edp",
+          "brand": "Carolina Herrera",
+          "name": "212 Men Parfum by Carolina Herrera 100ml EDP",
+          "size": "100ml",
+          "price": 179.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/carolina-212-parfum-men.png?v=1797299037"
+        }
+      ]
+    },
+    {
       "brand": "Abercrombie & Fitch",
       "name": "Abercrombie & Fitch 100 Passion Men EDT 30ml",
       "size": "30ml",
@@ -136421,6 +136717,34 @@
           "price": 180,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/Screenshot2024-10-14170239.jpg?v=1728878623"
+        }
+      ]
+    },
+    {
+      "brand": "Rochas",
+      "name": "Rochas Mademoiselle In Paris EDP 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 54,
+      "price_per_100ml": 180,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0642/9949/9707/files/GXH_20030562-0.jpg?v=1769484426",
+      "description": "MORE PARISIAN THAN EVER Strolling in the heart of the most beautiful avenues of the world, having a drink at an outdoor café or admiring the view at the top of Montmartre, Mademoiselle Rochas in Paris lives life and enjoy the city to the fullest! AN IRRESISTIBLE TRAIL Mademoiselle Rochas in Paris eau de parfum is a Floral Chypre whose trail reflects the joyful parisian impertinence. The fruity opening, where the juicy alliance of pear and raspberry is reinforced by the tangy freshness of bergamot, evokes a typically Parisian allure, resolutely chic. At the heart, a large feminine bouquet of jasmine and rose, sublimated by an orchid velvet brings a very couture facet. At the base, the milky sweetness of a creamy sandalwood and the spicy sensuality of vanilla give way to an undeniably elegant and addictive trail. SPARKLING AND SOPHISTICATED The rounded curves bottle is dressed in a new shade of bright pink. The glitters, echoing the sparkling personality of Mademoiselle Rochas, add a touch of light and joy.",
+      "source_name": "unichem-shopify-suggest",
+      "source_url": "https://www.unichem.co.nz/products/rochas-mademoiselle-in-paris-edp-30ml",
+      "source_price": 54,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "unichem",
+          "source_name": "unichem-shopify-suggest",
+          "source_url": "https://www.unichem.co.nz/products/rochas-mademoiselle-in-paris-edp-30ml",
+          "brand": "Rochas",
+          "name": "Rochas Mademoiselle In Paris EDP 30ml",
+          "size": "30ml",
+          "price": 54,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0642/9949/9707/files/GXH_20030562-0.jpg?v=1769484426"
         }
       ]
     },
@@ -149321,7 +149645,7 @@
       "price_per_100ml": 199.98,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/1-fbf9a73879-181157_novaengel_full.webp?v=1763605524",
-      "description": "Dolce & Gabbana The One Pour Homme Eau de Parfum 50ml for Men Dolce & Gabbana The One Pour Homme Eau de Parfum 50ml is a warm woody spicy men’s fragrance with grapefruit, coriander, basil, cardamom, ginger, orange blossom, tobacco, amber and cedarwood. It carries the smooth, refined character of The One line in a practical 50ml Eau de Parfum size for customers who prefer depth, warmth and easy everyday handling. This 50ml Eau de Parfum is a strong choice for men who enjoy polished designer fragrances that feel masculine, elegant and easy to wear. It suits dinner, date nights, cooler weather, smart casual outfits, travel, gifting and signature-scent use. Buy Dolce & Gabbana fragrances from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery and Auckland pickup when available. This retail bottle is supplied in brand-new original packaging unless otherwise stated. Fragrance Notes Top Notes: Grapefruit, coriander and basil. Heart Notes: Cardamom, ginger and orange blossom. Base Notes: Tobacco, amber and cedarwood. Scent Profile The One Pour Homme Eau de Parfum opens with aromatic citrus and herbal freshness before moving into a warm spicy heart of cardamom, ginger and orange blossom. The dry-down is smooth and masculine, blending tobacco, amber and cedarwood for a refined woody spicy finish. Who Is It For? This fragrance is ideal for men who enjoy warm designer scents with a smooth tobacco amber base. It is well suited to customers who want something more dressed-up than a fresh everyday fragrance, while the 50ml size makes it easy to keep, travel with or gift. When to Wear Daytime: Smart casual wear, cooler days and confident everyday use. Evening: Dinner, date nights, events and dressed-up occasions. Season: Best suited to autumn, winter and cooler spring evenings. Occasion: Ideal for gifting, travel, signature-scent use and refined evening wear. Longevity & Sillage As an Eau de Parfum, The One Pour Homme offers a warmer and deeper scent impression than many lighter fresh fragrances. Longevity and sillage can vary depending on skin chemistry, application, weather and storage, but the tobacco amber base gives it a smooth lasting character. More Dolce & Gabbana Fragrances to Explore Dolce & Gabbana The One EDP 150ml — the deeper Eau de Parfum character in a generous 150ml signature size. Dolce & Gabbana The One EDT 150ml — a lighter, fresher interpretation of The One in a larger 150ml bottle. Dolce & Gabbana The One EDT 100ml — the fresher Eau de Toilette direction in a versatile 100ml size. Dolce & Gabbana The One Intense EDP 100ml — a darker amber woody direction for customers wanting greater evening depth. Similar Designer Fragrances Gucci Guilty Pour Homme Parfum 90ml — a smooth aromatic woody designer fragrance with a modern, dressed-up character. Bvlgari Man in Black EDP 100ml — a warm amber spicy alternative with rum, leather, tobacco and woods. Givenchy Gentleman Reserve Privée EDP 100ml — a richer woody amber style with whisky, chestnut and iris. Emporio Armani Stronger With You Parfum 100ml — a deeper sweet amber option with a smooth, concentrated evening profile. Premium & Niche Alternatives Tom Ford Noir Extreme EDP 100ml — a luxurious amber spicy fragrance with cardamom, creamy gourmand warmth and vanilla. Parfums de Marly Layton EDP 125ml — a premium aromatic spicy option combining apple and lavender with warm vanilla and woods. Parfums de Marly Herod EDP 125ml — a deeper niche alternative centred on tobacco, cinnamon, vanilla and woods. Explore More Fragrances Explore more men’s perfumes , perfumes and fragrances and perfume gift sets available from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. Brand-new original retail packaging unless otherwise stated. GST invoice supplied with purchase. Product Details Brand: Dolce & Gabbana Fragrance: The One Pour Homme Eau de Parfum Size: 50ml Concentration: Eau de Parfum Gender: Men Fragrance Family: Woody Spicy Format: Retail spray bottle Packaging: Brand-new original packaging unless otherwise stated What’s Included: One Dolce and Gabbana The One Pour Homme Eau de Parfum 50ml retail spray bottle. Fragrance Care Tips Apply to pulse points such as the neck and wrists, beginning with a lighter application. Avoid rubbing the fragrance after spraying, as this can affect how the scent develops. Store the bottle upright in a cool, dry place away from direct sunlight, heat and humidity. Keep the cap secure and avoid prolonged temperature changes to help preserve the fragrance. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
+      "description": "Dolce&amp;Gabbana The One For Men Eau de Parfum. A timeless icon gets reimagined, with ah enhanced fragrance that reveals new olfactory depths, crafter for a refined man with an elegant, distinctive character. A blend of intense, sophisticated, and instantly recognizable notes. THE DESIGN The packaging gets a modern touch. Vintage dégradé is gone, replaced by clear glass that lets the rich amber juice shine.",
       "source_name": "bargain-chemist-shopify-suggest",
       "source_url": "https://www.bargainchemist.co.nz/products/dolce-gabbana-the-one-pour-homme-edt-50ml",
       "source_price": 99.99,
@@ -150461,6 +150785,34 @@
           "price": 159.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/87029/3DF_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Yves Saint Laurent",
+      "name": "Yves Saint Laurent Yvresse EDT Women 80ml",
+      "size": "80ml",
+      "size_ml": 80,
+      "price": 159.99,
+      "price_per_100ml": 199.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/10459354038302.jpg?v=1778351761",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/yves-saint-laurent-yvresse-edt-women-80ml",
+      "source_price": 159.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/yves-saint-laurent-yvresse-edt-women-80ml",
+          "brand": "Yves Saint Laurent",
+          "name": "Yves Saint Laurent Yvresse EDT Women 80ml",
+          "size": "80ml",
+          "price": 159.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/10459354038302.jpg?v=1778351761"
         }
       ]
     },
@@ -164515,7 +164867,7 @@
           "brand": "Gucci",
           "name": "Gucci Flora Gorgeous Magnolia EDP 30ml",
           "size": "30ml",
-          "price": 98.99,
+          "price": 109.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/4131727_na_1f.jpg?v=1757285776"
         },
@@ -169153,6 +169505,45 @@
       ]
     },
     {
+      "brand": "Jimmy Choo",
+      "name": "Jimmy Choo I Want Choo Midnight 40ml",
+      "size": "40ml",
+      "size_ml": 40,
+      "price": 97.99,
+      "price_per_100ml": 244.97,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/jimmy-choo-i-want-choo-midnight-40ml.png?v=1797373293",
+      "description": "I Want Choo Midnight by Jimmy Choo 40ml Eau De Parfum Spray for Women I Want Choo Midnight' celebrates the unbreakable bond between friends, living boldly and capturing memories at midnight. Step into the mystery of the night with a fragrance that captures the essence of a free-spirited, after-hours rendezvous. Designer: Jimmy Choo Year Introduced: 2026 Type: EDP Category: Women Fragrance Notes: This scent is an olfactory celebration of bold encounters and the deep friendships that turn a single evening into a lasting memory. The journey begins with an energetic burst of blackberry granita and pink pepper, accented by blackcurrant bud. This vibrant opening radiates pure confidence and high-octane glamour. At the heart, the night orchid accord takes center stage with magnetic allure. Paired with violet leaf and crystallized rose, it infuses the scent with a hypnotic, couture-inspired elegance. As the night peaks, the fragrance settles into a smooth, creamy base of benzoin, cedarwood, and ambrofix, a sophisticated, woody trail that lingers beautifully until sunrise. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/i-want-choo-midnight-by-jimmy-choo-40ml-edp",
+      "source_price": 97.99,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/i-want-choo-midnight-by-jimmy-choo-40ml-edp",
+          "brand": "Jimmy Choo",
+          "name": "I Want Choo Midnight by Jimmy Choo 40ml EDP",
+          "size": "40ml",
+          "price": 97.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/jimmy-choo-i-want-choo-midnight-40ml.png?v=1797373293"
+        },
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/jimmy-choo-i-want-choo-midnight-edp-40ml",
+          "brand": "Jimmy Choo",
+          "name": "Jimmy Choo I Want Choo Midnight EDP 40ml",
+          "size": "40ml",
+          "price": 109,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/jimmy-choo-i-want-choo-midnight-edp-40ml-click-4.jpg?v=1796256887"
+        }
+      ]
+    },
+    {
       "brand": "Karen Walker",
       "name": "Karen Walker Runaway EDP 100ml",
       "size": "100ml",
@@ -171621,34 +172012,6 @@
           "price": 377,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/dior-jadore-edp-150ml-3348901738231-1.webp?v=1791697140"
-        }
-      ]
-    },
-    {
-      "brand": "Chloe",
-      "name": "Chloe By Chloe EDP Women 50ml",
-      "size": "50ml",
-      "size_ml": 50,
-      "price": 125.99,
-      "price_per_100ml": 251.98,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_f45715de-991c-45f6-b33c-73fef1bfd11f.jpg?v=1795984254",
-      "description": "Delicate and feminine, the aude Parfum unveils the sensual intimacy of the rose. A subtle combination of elegance and sensuality, the new Fleur de Parfum feels like the touch of soft silk on bare skin. Fragrance Notes: Chloé de Parfum is a unique floral composition that plunges into an infusion of rose petals. Fresh notes of verbena softened by freesia unveil a tender rose heart enlightened by cherry blossoms and warmed with soft woods. Soft, feminine, delightful.",
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/chloe-by-chloe-edp-50ml-for-women",
-      "source_price": 125.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/chloe-by-chloe-edp-50ml-for-women",
-          "brand": "Chloe",
-          "name": "Chloe By Chloe EDP Women 50ml",
-          "size": "50ml",
-          "price": 125.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_f45715de-991c-45f6-b33c-73fef1bfd11f.jpg?v=1795984254"
         }
       ]
     },
@@ -177425,34 +177788,6 @@
       ]
     },
     {
-      "brand": "DOLCE & GABBANA",
-      "name": "Dolce & Gabbana The Only One EDP Women 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 80.99,
-      "price_per_100ml": 269.97,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/GXH_20024521-1.webp?v=1763605545",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/dolce-gabbana-the-only-one-edp-women-30ml",
-      "source_price": 80.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/dolce-gabbana-the-only-one-edp-women-30ml",
-          "brand": "DOLCE & GABBANA",
-          "name": "Dolce & Gabbana The Only One EDP Women 30ml",
-          "size": "30ml",
-          "price": 80.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/GXH_20024521-1.webp?v=1763605545"
-        }
-      ]
-    },
-    {
       "brand": "Marc Jacobs",
       "name": "Marc Jacobs Daisy EDT 50ml 2 piece Set",
       "size": "50ml",
@@ -177939,34 +178274,6 @@
           "price": 136,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/gxh_11274827-1.jpg?v=1758675319"
-        }
-      ]
-    },
-    {
-      "brand": "Jimmy Choo",
-      "name": "Jimmy Choo I Want Choo Midnight 40ml",
-      "size": "40ml",
-      "size_ml": 40,
-      "price": 109,
-      "price_per_100ml": 272.5,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/jimmy-choo-i-want-choo-midnight-edp-40ml-click-4.jpg?v=1796256887",
-      "description": "Jimmy Choo I Want Choo Midnight EDP 40ml for Women Jimmy Choo I Want Choo Midnight EDP 40ml brings juicy dark-fruit accents together with a luminous floral heart and a creamy woody finish. This women’s Eau de Parfum expresses the dressed-up, evening spirit of the I Want Choo collection through blackberry, orchid, rose and benzoin. It is a fragrance to explore when you enjoy sweetness with floral detail and a warmer base. This 40ml Eau de Parfum is supplied as a retail spray bottle. The compact 40ml size is convenient for a smaller fragrance wardrobe or a first retail bottle of Midnight. Buy Jimmy Choo fragrances from Gadgets Online NZ, a NZ-owned business since 2008. Shop with our Onehunga, Auckland store support, NZ-wide delivery and Auckland pickup when stock and order status allow. Brand-new original manufacturer retail presentation. Outer artwork and bottle or container details may vary by production batch. Fragrance Composition Top notes: Blackberry granita; pink peppercorn; blackcurrant bud. Heart notes: Night orchid; violet leaf; crystallized rose. Base notes: Cedarwood essence; creamy benzoin; ambrofix. Scent Profile Blackberry granita and blackcurrant bud give the opening a dark-fruit impression, while pink pepper adds lift. Night orchid, rose and violet leaf form the floral heart, making the composition more textured than a simple fruit-led perfume. Cedar, creamy benzoin and ambrofix provide the warmer finish. Let the fragrance settle to appreciate how its juicy opening and smoother base work together. Who Is It For? For women who enjoy fruity florals with gourmand warmth and a woody finish. I Want Choo Midnight suits customers looking for an evening fragrance, or a fuller addition to a collection that already includes lighter daytime perfumes. When to Wear Daytime: Work, lunches, weekends and dressed-up daytime occasions with light application. Evening: Dinners, date nights, celebrations and evenings out. Season: Especially appealing for cooler evenings and autumn or winter wear; adaptable year-round with considered application. Occasion: Personal wear or gifting for someone who enjoys this fragrance style. Longevity & Sillage As an Eau de Parfum, I Want Choo Midnight offers a developed fragrance impression that changes as it settles. Start with a modest application and let the scent develop before deciding whether to reapply. Longevity, projection and perceived notes vary with skin chemistry, application, weather and storage; no fixed performance is guaranteed. More Jimmy Choo Fragrances to Explore Jimmy Choo I Want Choo Midnight EDP 100ml — Choose another bottle size of I Want Choo Midnight. Jimmy Choo I Want Choo Forever EDP 60ml — Compare another fragrance from the I Want Choo collection. Jimmy Choo EDP 100ml — Explore the original Jimmy Choo Eau de Parfum. Jimmy Choo Illicit EDP 100ml — Consider another feminine Jimmy Choo fragrance. Similar Designer Fragrances Giorgio Armani My Way Intense EDP 50ml — Explore a fuller floral designer fragrance. Carolina Herrera Good Girl Blush EDP 50ml — Consider a softer floral direction for your fragrance collection. Premium & Niche Alternatives Parfums de Marly Delina EDP 75ml — Explore a premium floral fragrance with a contrasting character. Explore More Fragrances Browse Jimmy Choo perfumes , women’s perfumes and our complete perfumes and fragrances collection to compare styles and formats. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup when stock and order status allow. Authentic products sourced through trusted supply channels. Original retail size and format clearly stated. Product Details Brand: Jimmy Choo Fragrance: I Want Choo Midnight Size / Contents: 40ml Concentration: Eau de Parfum Gender: Women Fragrance Family: Floral Gourmand Woody Format: Retail spray bottle Packaging: Brand-new original manufacturer retail presentation. Outer artwork and bottle or container details may vary by production batch. What’s Included: One Jimmy Choo I Want Choo Midnight Eau de Parfum 40ml retail spray bottle. Fragrance Care Tips Spray lightly onto pulse points such as the wrists and neck. Allow the fragrance to dry without rubbing. Adjust application to the setting, weather and your own preference; avoid direct application to delicate fabrics. Store closed in a cool, dry place away from direct sunlight, heat and humidity. For external use only. Avoid contact with eyes and irritated skin. Keep away from children and flames; fragrance is flammable until dry. Disclaimer: Fragrance performance, longevity, scent impression and recommendations vary with skin chemistry, application, weather and storage. Packaging artwork, bottle or vial details and fragrance liquid colour can vary between production batches or manufacturer updates without affecting authenticity or quality. Images are for presentation; the size supplied is 40ml.",
-      "source_name": "gadgets-online-shopify-suggest",
-      "source_url": "https://www.gadgetsonline.co.nz/products/jimmy-choo-i-want-choo-midnight-edp-40ml",
-      "source_price": 109,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "gadgets-online",
-          "source_name": "gadgets-online-shopify-suggest",
-          "source_url": "https://www.gadgetsonline.co.nz/products/jimmy-choo-i-want-choo-midnight-edp-40ml",
-          "brand": "Jimmy Choo",
-          "name": "Jimmy Choo I Want Choo Midnight EDP 40ml",
-          "size": "40ml",
-          "price": 109,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/jimmy-choo-i-want-choo-midnight-edp-40ml-click-4.jpg?v=1796256887"
         }
       ]
     },
@@ -178966,6 +179273,34 @@
       ]
     },
     {
+      "brand": "Yves Saint Laurent",
+      "name": "Yves Saint Laurent Y EDP 100ml Gift Sets 2pcs",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 275,
+      "price_per_100ml": 275,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044617-0.jpg?v=1797370096",
+      "description": "Reimagined with a couture-inspired design featuring an oversized Cassandre and the iconic chevron pattern, this gift set contains Y EAU DE PARFUM 100 ML and a 10 ML TRAVEL SPRAY to embody the blossoming freshness of Spring. Express your gratitude without limits, and make every moment an ode to blossoming connection.",
+      "source_name": "life-pharmacy-shopify-suggest",
+      "source_url": "https://www.lifepharmacy.co.nz/products/yves-saint-laurent-y-edp-100ml-gift-sets-2pcs",
+      "source_price": 275,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/yves-saint-laurent-y-edp-100ml-gift-sets-2pcs",
+          "brand": "Yves Saint Laurent",
+          "name": "Yves Saint Laurent Y EDP 100ml Gift Sets 2pcs",
+          "size": "100ml",
+          "price": 275,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044617-0.jpg?v=1797370096"
+        }
+      ]
+    },
+    {
       "brand": "Giorgio Armani",
       "name": "Giorgio Armani My Way Nectar EDP 90ml",
       "size": "90ml",
@@ -179741,6 +180076,34 @@
           "price": 69.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/67081/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Chloe",
+      "name": "Chloe By Chloe EDP Women 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 139.99,
+      "price_per_100ml": 279.98,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_f45715de-991c-45f6-b33c-73fef1bfd11f.jpg?v=1795984254",
+      "description": "Delicate and feminine, the aude Parfum unveils the sensual intimacy of the rose. A subtle combination of elegance and sensuality, the new Fleur de Parfum feels like the touch of soft silk on bare skin. Fragrance Notes: Chloé de Parfum is a unique floral composition that plunges into an infusion of rose petals. Fresh notes of verbena softened by freesia unveil a tender rose heart enlightened by cherry blossoms and warmed with soft woods. Soft, feminine, delightful.",
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/chloe-by-chloe-edp-50ml-for-women",
+      "source_price": 139.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/chloe-by-chloe-edp-50ml-for-women",
+          "brand": "Chloe",
+          "name": "Chloe By Chloe EDP Women 50ml",
+          "size": "50ml",
+          "price": 139.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_f45715de-991c-45f6-b33c-73fef1bfd11f.jpg?v=1795984254"
         }
       ]
     },
@@ -186317,6 +186680,34 @@
       ]
     },
     {
+      "brand": "DOLCE & GABBANA",
+      "name": "Dolce & Gabbana The Only One EDP Women 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 89.99,
+      "price_per_100ml": 299.97,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/GXH_20024521-1.webp?v=1763605545",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/dolce-gabbana-the-only-one-edp-women-30ml",
+      "source_price": 89.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/dolce-gabbana-the-only-one-edp-women-30ml",
+          "brand": "DOLCE & GABBANA",
+          "name": "Dolce & Gabbana The Only One EDP Women 30ml",
+          "size": "30ml",
+          "price": 89.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/GXH_20024521-1.webp?v=1763605545"
+        }
+      ]
+    },
+    {
       "brand": "Bargain Chemist",
       "name": "MARCJ Perfect EDP 30ml",
       "size": "30ml",
@@ -186480,34 +186871,6 @@
           "price": 89.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/GXH_20024521-1.webp?v=1763605545"
-        }
-      ]
-    },
-    {
-      "brand": "Paco Rabanne",
-      "name": "Paco Rabanne Lady Million EDP Women 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 89.99,
-      "price_per_100ml": 299.97,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/15357737533470.jpg?v=1780226812",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/paco-rabanne-lady-million-edp-women-30ml",
-      "source_price": 89.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/paco-rabanne-lady-million-edp-women-30ml",
-          "brand": "Paco Rabanne",
-          "name": "Paco Rabanne Lady Million EDP Women 30ml",
-          "size": "30ml",
-          "price": 89.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/15357737533470.jpg?v=1780226812"
         }
       ]
     },
@@ -187603,7 +187966,7 @@
       "price_per_100ml": 299.98,
       "currency": "NZD",
       "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/142329/F2D_200.jpg",
-      "description": "Burberry Goddess is a story of self-discovery found through confidence, strength and kindness. In this new chapter, Emma Mackey now radiates the power within, creating an intense magnetism that captivates those around her. Inspired by the shades of a radiant sunset, Burberry Goddess Parfum is housed in a refillable bronzed square bottle. Its elegant light brown packaging with a gold label is inspired by Burberry’s signature gabardine fabric. The refill to this Burberry perfume is sold separately. At the top of the fragrance, a vibrant raspberry accord complements the radiant lavender essence from Burberry Goddess Eau de Parfum. The signature trio of vanilla extracts unveils its richness at the heart, while a suede leather accord brings more warmth, texture and sensuality to the gourmand vanilla base of this powerful scent.",
+      "description": "Burberry Goddess Parfum 50ml for Women Burberry Goddess Parfum 50ml for Women is a rich aromatic gourmand leather Parfum with lavender, raspberry, vanilla and leather. It gives the Goddess fragrance line a deeper, smoother and more textured finish while keeping warm vanilla at the centre. This 50ml Parfum is ideal for women who enjoy richer vanilla fragrances with aromatic lavender, fruity raspberry and a smooth leather dry-down. It suits evenings, cooler weather, autumn, winter, gifting and customers who want the strongest Goddess profile in a practical 50ml size. Buy Burberry perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Lavender and raspberry. Heart Note: Vanilla. Base Note: Leather. Scent Profile Burberry Goddess Parfum opens with lavender and raspberry for an aromatic, fruity and slightly brighter introduction. Vanilla adds warm gourmand smoothness, while leather gives the dry-down a richer, more textured and more powerful finish. Who Is It For? This Burberry women’s fragrance is ideal for customers who enjoy vanilla perfumes with more depth, texture and confidence. It is a strong choice for women who like lavender, raspberry, smooth leather and richer designer Parfum styles. When to Wear Daytime: Cooler daytime wear, polished weekends and richer fragrance styling. Evening: Dinners, date nights, celebrations, events and confident evening wear. Season: Best suited to autumn, winter and cooler New Zealand evenings. Occasion: A premium gifting choice for customers who enjoy richer vanilla and leather perfumes. Longevity & Sillage As a Parfum, Burberry Goddess Parfum is designed to feel richer, smoother and more concentrated than lighter formats. Longevity and projection can vary depending on skin chemistry, application, weather and storage conditions. More Burberry Goddess Fragrances to Explore Burberry Goddess Parfum 100ml — the same Goddess Parfum profile in the larger 100ml size. Burberry Goddess EDP 50ml — the original Goddess Eau de Parfum with lavender, cacao, ginger and vanilla. Burberry Goddess EDP Intense 50ml — a rich vanilla and patchouli interpretation. Burberry Goddess EDP 50ml 2pc Gift Set — a gift-ready Goddess option with fragrance and body lotion. Similar Designer Fragrances Billie Eilish EDP 100ml — a warm amber vanilla celebrity fragrance with sweet gourmand appeal. Carolina Herrera Good Girl Very Elixir EDP 80ml — a deeper sweet floral designer fragrance with cherry, almond, rose, vanilla and cocoa warmth. Coach Gold Parfum 90ml — a warm amber vanilla designer fragrance with fruit, vanilla, almond blossom and amber. Premium & Niche Alternatives Roja Parfums Amber Aoud Parfum 100ml — a luxury amber fragrance for customers wanting richer warmth and depth. Bond No. 9 Tribeca EDP 100ml — a premium amber vanilla gourmand with cacao, hazelnut, caramel, jasmine, cedar and ambroxan. Creed Centaurus EDP 50ml — a premium amber spicy fragrance with cardamom, cinnamon, sandalwood, jasmine, benzoin and bourbon vanilla. Explore More Fragrances Browse more Burberry perfumes , women’s perfumes , perfume gift sets and perfumes and fragrances from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Burberry Fragrance: Goddess Parfum Size: 50ml Concentration: Parfum Gender: Women Fragrance Family: Aromatic Gourmand Leather Format: Spray Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Burberry Goddess Parfum 50ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
       "source_name": "chemist-warehouse-search-suggest",
       "source_url": "https://www.chemistwarehouse.co.nz/buy/142329/burberry-goddess-eau-de-parfum-50ml",
       "source_price": 149.99,
@@ -192540,6 +192903,34 @@
       ]
     },
     {
+      "brand": "Givenchy",
+      "name": "L'Interdit Tubereuse Noire by Givenchy 50ml EDP",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 159.99,
+      "price_per_100ml": 319.98,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/givenchy-l_interdit-tubereuse-noire.png?v=1797301508",
+      "description": "L'Interdit Tubereuse Noire by Givenchy 50ml Eau De Parfum Spray At the heart of this limited-edition fragrance, the immaculate whiteness of sulphurous Tuberose conceals a devastating charm. One of the world’s most fragrant flowers, its heady, sensual scent conquers anyone who crosses its path... Indian Tuberose Absolute provides the addictive sillage of this new creation. Designer: Givenchy Year Introduced: 2024 Type: EDP Category: Women Fragrance Notes: Thanks to an extraction technique that captures the uncapturable, Givenchy pushes olfactory boundaries and unveils a unique new facet of Tuberose. Each bottle encapsulates at least eight hand-picked Tuberose flowers and an original accord of burnt Tuberose petals. Combined with roasted coffee notes, the composition leaves a magnetic scent on the skin while a base of Vetiver and Patchouli enhances its addictive sensuality. Flirting with the dark side, L'Interdit Tubéreuse Noire Eau de Parfum is as captivating as those who wear it. Experience the thrill of the forbidden with L'Interdit, a fragrance that invites you to defy convention and embrace your singularity. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/linterdit-tubereuse-noire-by-givenchy-50ml-edp",
+      "source_price": 159.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/linterdit-tubereuse-noire-by-givenchy-50ml-edp",
+          "brand": "Givenchy",
+          "name": "L'Interdit Tubereuse Noire by Givenchy 50ml EDP",
+          "size": "50ml",
+          "price": 159.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/givenchy-l_interdit-tubereuse-noire.png?v=1797301508"
+        }
+      ]
+    },
+    {
       "brand": "Christian Dior",
       "name": "Dior Homme Parfum by Christian Dior 75ml Parfum",
       "size": "75ml",
@@ -196618,6 +197009,34 @@
           "price": 333,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/products/chanel-coco-mademoiselle-intense-100ml-edp-spray-542505.jpg?v=1777622068"
+        }
+      ]
+    },
+    {
+      "brand": "Paco Rabanne",
+      "name": "Paco Rabanne Lady Million EDP Women 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 99.99,
+      "price_per_100ml": 333.3,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/15357737533470.jpg?v=1780226812",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/paco-rabanne-lady-million-edp-women-30ml",
+      "source_price": 99.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/paco-rabanne-lady-million-edp-women-30ml",
+          "brand": "Paco Rabanne",
+          "name": "Paco Rabanne Lady Million EDP Women 30ml",
+          "size": "30ml",
+          "price": 99.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/15357737533470.jpg?v=1780226812"
         }
       ]
     },
@@ -202149,34 +202568,6 @@
       ]
     },
     {
-      "brand": "Carolina Herrara",
-      "name": "Carolina Herrera Good Girl Legere EDP 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 107.99,
-      "price_per_100ml": 359.97,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/15366510739486.jpg?v=1763676868",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/carolina-herrera-good-girl-legere-edp-30ml",
-      "source_price": 107.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/carolina-herrera-good-girl-legere-edp-30ml",
-          "brand": "Carolina Herrara",
-          "name": "Carolina Herrera Good Girl Legere EDP 30ml",
-          "size": "30ml",
-          "price": 107.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/15366510739486.jpg?v=1763676868"
-        }
-      ]
-    },
-    {
       "brand": "Yves Saint Laurent",
       "name": "Yves Saint Laurent Libre EDP 50ml",
       "size": "50ml",
@@ -206082,34 +206473,6 @@
           "price": 336,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20045770-0.jpg?v=1794432873"
-        }
-      ]
-    },
-    {
-      "brand": "Rochas",
-      "name": "Rochas Mademoiselle In Paris EDP 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 112,
-      "price_per_100ml": 373.33,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0642/9949/9707/files/GXH_20030562-0.jpg?v=1769484426",
-      "description": "MORE PARISIAN THAN EVER Strolling in the heart of the most beautiful avenues of the world, having a drink at an outdoor café or admiring the view at the top of Montmartre, Mademoiselle Rochas in Paris lives life and enjoy the city to the fullest! AN IRRESISTIBLE TRAIL Mademoiselle Rochas in Paris eau de parfum is a Floral Chypre whose trail reflects the joyful parisian impertinence. The fruity opening, where the juicy alliance of pear and raspberry is reinforced by the tangy freshness of bergamot, evokes a typically Parisian allure, resolutely chic. At the heart, a large feminine bouquet of jasmine and rose, sublimated by an orchid velvet brings a very couture facet. At the base, the milky sweetness of a creamy sandalwood and the spicy sensuality of vanilla give way to an undeniably elegant and addictive trail. SPARKLING AND SOPHISTICATED The rounded curves bottle is dressed in a new shade of bright pink. The glitters, echoing the sparkling personality of Mademoiselle Rochas, add a touch of light and joy.",
-      "source_name": "unichem-shopify-suggest",
-      "source_url": "https://www.unichem.co.nz/products/rochas-mademoiselle-in-paris-edp-30ml",
-      "source_price": 112,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "unichem",
-          "source_name": "unichem-shopify-suggest",
-          "source_url": "https://www.unichem.co.nz/products/rochas-mademoiselle-in-paris-edp-30ml",
-          "brand": "Rochas",
-          "name": "Rochas Mademoiselle In Paris EDP 30ml",
-          "size": "30ml",
-          "price": 112,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0642/9949/9707/files/GXH_20030562-0.jpg?v=1769484426"
         }
       ]
     },
@@ -214250,6 +214613,34 @@
           "price": 399,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0161/2974/files/TheGhostintheShell100ml_9a024a0b-8f4d-4344-a336-a8b078710e19.jpg?v=1795735464"
+        }
+      ]
+    },
+    {
+      "brand": "Carolina Herrara",
+      "name": "Carolina Herrera Good Girl Legere EDP 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 119.99,
+      "price_per_100ml": 399.97,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/15366510739486.jpg?v=1763676868",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/carolina-herrera-good-girl-legere-edp-30ml",
+      "source_price": 119.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/carolina-herrera-good-girl-legere-edp-30ml",
+          "brand": "Carolina Herrara",
+          "name": "Carolina Herrera Good Girl Legere EDP 30ml",
+          "size": "30ml",
+          "price": 119.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/15366510739486.jpg?v=1763676868"
         }
       ]
     },
@@ -225407,6 +225798,34 @@
       ]
     },
     {
+      "brand": "Thierry Mugler",
+      "name": "Thierry Mugler Angel Refillable EDP Women 25ml",
+      "size": "25ml",
+      "size_ml": 25,
+      "price": 119.99,
+      "price_per_100ml": 479.96,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/c41c2eeb-7e1a-49e7-b571-9cad75d3d04b.jpg?v=1783518902",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/thierry-mugler-angel-refillable-edp-women-25ml",
+      "source_price": 119.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/thierry-mugler-angel-refillable-edp-women-25ml",
+          "brand": "Thierry Mugler",
+          "name": "Thierry Mugler Angel Refillable EDP Women 25ml",
+          "size": "25ml",
+          "price": 119.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/c41c2eeb-7e1a-49e7-b571-9cad75d3d04b.jpg?v=1783518902"
+        }
+      ]
+    },
+    {
       "brand": "Tom Ford",
       "name": "Grey Vetiver by Tom Ford 50ml Parfum",
       "size": "50ml",
@@ -231898,6 +232317,34 @@
           "price": 264.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/superz-space-cake.png?v=1796611337"
+        }
+      ]
+    },
+    {
+      "brand": "Yves Saint Laurent",
+      "name": "Libre Vanille Couture by Yves Saint Laurent 50ml EDP",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 264.99,
+      "price_per_100ml": 529.98,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ysl-libre-vanille-couture.png?v=1797290726",
+      "description": "Libre Vanille Couture by Yves Saint Laurent 50ml Eau De Parfum Spray for Women Libre Vanille Couture is a golden delight. A decadently sensual reinterpretation of LIBRE, radiating gold inside and out. A reflection of the LIBRE woman's own radiant spirit. For her, freedom is gold. She lives and breathes her freedom, igniting her own destiny, defining her own rules. The iconic LIBRE bottle is transformed into a precious untamed jewel dressed inside and out with gold. Outside, its sharp, geometric silhouette, is enveloped in richly textured metallic gold, inspired by the Saint Laurent wardrobe. An audacious yet ultra-feminine couture object, reflecting bold sophistication and warm sensuality. Designer: YSL Year Introduced: 2025 Type: EDP Category: Women Fragrance Notes: The juice is a pure rush of golden vanilla caviar, dripping in sensuality. An ambery, gourmand twist on LIBRE's iconic floral signature. Fresh, androgynous lavender harvested in France, and feminine, sensual orange blossom from Yves Saint Laurent's Ourika gardens in Morocco are enveloped in Rich Black Bourbon Vanilla Caviar from Madagascar. Meticulously hand-pollinated and cured over 18 months, this premium vanilla extract captures the multifaceted essence of the matured pod, amplified by a captivatingly liquorous Rum Absolute. Sweet yet bold, addictive yet untamed, a scent that lingers like a golden fragrance, leaving a trail of pure opulence, as precious as freedom. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/libre-vanille-couture-by-yves-saint-laurent-50ml-edp",
+      "source_price": 264.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/libre-vanille-couture-by-yves-saint-laurent-50ml-edp",
+          "brand": "Yves Saint Laurent",
+          "name": "Libre Vanille Couture by Yves Saint Laurent 50ml EDP",
+          "size": "50ml",
+          "price": 264.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/ysl-libre-vanille-couture.png?v=1797290726"
         }
       ]
     },
@@ -245569,10 +246016,21 @@
       "image_url": "https://cdn.shopify.com/s/files/1/1936/4225/files/imgi_154_best-of-the-best-santal-rouge-gypsy-8530303_1400x_bed70978-6a08-4e1b-9008-75d561e68d82.jpg?v=1792027758",
       "description": "Santal Inspired by Santal 33 (Fresh) Soft and smoky, Santal is an addictive scent that evokes the freedom and rugged beauty of the American West. This refined unisex scent is renowned for its fresh, clean finish - perfect for all occasions. Contains notes of Cedar, Cardamon, Violet, Leather, Amber, Iris & Sandalwood. Rouge Inspired by Baccarat Rouge 540 (Sweet) One of the world's most iconic modern scents, Rouge is a delicate, feminine balance of oriental blooms with a sweet finish and delicate woody undertones. Effortlessly luxurious, this fragrance will leave intrigue wherever it is worn. Contains notes of Saffron, Jasmine, Amberwood, Fir Resin & Cedar. Gypsy Inspired by Gypsy Water (Fresh) Inspired by wanderlust and freedom, Gypsy is a delicate yet exotic fragrance loved by both men and women.This scent is a unique mix of fresh fruits and woody notes creating a colourful yet serene effect that can travel anywhere. Contains notes of Bergamot, Lemon Incense, Orris, Amber & Sandalwood Vanilla.",
       "source_name": "flo-and-frankie-shopify-suggest",
-      "source_url": "https://www.floandfrankie.com/products/roll-on-best-of-the-best-trio-collection-5ml-perfume-oil?_pos=8&_psq=roll+on+perfume&_psid=f51bef4f8&_ss=e",
+      "source_url": "https://www.floandfrankie.com/products/roll-on-best-of-the-best-trio-collection-5ml-perfume-oil",
       "source_price": 69.9,
-      "source_count": 2,
+      "source_count": 3,
       "sources": [
+        {
+          "retailer_slug": "flo-and-frankie",
+          "source_name": "flo-and-frankie-shopify-suggest",
+          "source_url": "https://www.floandfrankie.com/products/roll-on-best-of-the-best-trio-collection-5ml-perfume-oil",
+          "brand": "The Perfume Oil Company",
+          "name": "Roll On Best of the Best Trio Collection 5ml Perfume Oil",
+          "size": "5ml",
+          "price": 69.9,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/1936/4225/files/imgi_154_best-of-the-best-santal-rouge-gypsy-8530303_1400x_bed70978-6a08-4e1b-9008-75d561e68d82.jpg?v=1792027758"
+        },
         {
           "retailer_slug": "flo-and-frankie",
           "source_name": "flo-and-frankie-shopify-suggest",
@@ -246792,6 +247250,10 @@
     }
   ],
   "errors": [
+    {
+      "retailer_slug": "chemist-warehouse-nz",
+      "error": "chemist-warehouse-nz returned no usable product responses. Last error: HTTP 403 from www.chemistwarehouse.co.nz"
+    },
     {
       "retailer_slug": "the-warehouse",
       "error": "Client error '403 Forbidden' for url 'https://www.thewarehouse.co.nz/c/health-beauty/fragrances?sr=perfume&sz=48'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
