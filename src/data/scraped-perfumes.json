@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T13:59:31.908Z",
+  "generated_at": "2026-12-17T09:19:14.776Z",
   "count": 5435,
   "cheapest": {
     "brand": "VV Love",
@@ -247362,6 +247362,10 @@
     }
   ],
   "errors": [
+    {
+      "retailer_slug": "chemist-warehouse-nz",
+      "error": "chemist-warehouse-nz returned no usable product responses. Last error: HTTP 403 from www.chemistwarehouse.co.nz"
+    },
     {
       "retailer_slug": "bargain-chemist",
       "error": "bargain-chemist returned no usable product responses. Last error: HTTP 429 from www.bargainchemist.co.nz"
