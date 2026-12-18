@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T09:19:14.776Z",
-  "count": 5435,
+  "generated_at": "2026-12-18T09:11:50.770Z",
+  "count": 5440,
   "cheapest": {
     "brand": "VV Love",
     "name": "VV Love Hello Mist Body Mist 250ml",
@@ -4386,6 +4386,34 @@
           "price": 14.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/100572/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Juicy",
+      "name": "Juicy Couture Viva La Juicy Rose Fine Fragrance Mist 236ml",
+      "size": "236ml",
+      "size_ml": 236,
+      "price": 14.99,
+      "price_per_100ml": 6.35,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/172866/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/172866/juicy-couture-viva-la-juicy-rose-fine-fragrance-mist-236ml",
+      "source_price": 14.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/172866/juicy-couture-viva-la-juicy-rose-fine-fragrance-mist-236ml",
+          "brand": "Juicy",
+          "name": "Juicy Couture Viva La Juicy Rose Fine Fragrance Mist 236ml",
+          "size": "236ml",
+          "price": 14.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/172866/F2D_200.jpg"
         }
       ]
     },
@@ -25103,6 +25131,34 @@
       ]
     },
     {
+      "brand": "CS Company NZ Auckland",
+      "name": "David Beckham Intimately For Men Eau De Toilette 75ml",
+      "size": "75ml",
+      "size_ml": 75,
+      "price": 19.99,
+      "price_per_100ml": 26.65,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57736/3DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/57736/david-beckham-intimately-for-men-eau-de-toilette-75ml",
+      "source_price": 19.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/57736/david-beckham-intimately-for-men-eau-de-toilette-75ml",
+          "brand": "CS Company NZ Auckland",
+          "name": "David Beckham Intimately For Men Eau De Toilette 75ml",
+          "size": "75ml",
+          "price": 19.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57736/3DF_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Body Luxuries",
       "name": "Body Lux Bad Girl EDT 100ml 4pc Set",
       "size": "100ml",
@@ -27374,6 +27430,34 @@
       ]
     },
     {
+      "brand": "CS Company NZ Auckland",
+      "name": "Joop! Homme Eau De Toilette 125ml",
+      "size": "125ml",
+      "size_ml": 125,
+      "price": 39.99,
+      "price_per_100ml": 31.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/42826/2DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/42826/joop!-homme-eau-de-toilette-125ml",
+      "source_price": 39.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/42826/joop!-homme-eau-de-toilette-125ml",
+          "brand": "CS Company NZ Auckland",
+          "name": "Joop! Homme Eau De Toilette 125ml",
+          "size": "125ml",
+          "price": 39.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/42826/2DF_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Ted Baker",
       "name": "TED BAKER Mens EDT Spray 75ml",
       "size": "75ml",
@@ -28210,34 +28294,6 @@
           "price": 33,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/incanto-bloom_1024x1024_60198b69-8303-46bf-b019-00b4a746154d.jpg?v=1619049811"
-        }
-      ]
-    },
-    {
-      "brand": "CS Company NZ Auckland",
-      "name": "David Beckham Intimately For Men Eau De Toilette 75ml",
-      "size": "75ml",
-      "size_ml": 75,
-      "price": 24.99,
-      "price_per_100ml": 33.32,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57736/3DF_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/57736/david-beckham-intimately-for-men-eau-de-toilette-75ml",
-      "source_price": 24.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/57736/david-beckham-intimately-for-men-eau-de-toilette-75ml",
-          "brand": "CS Company NZ Auckland",
-          "name": "David Beckham Intimately For Men Eau De Toilette 75ml",
-          "size": "75ml",
-          "price": 24.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57736/3DF_200.jpg"
         }
       ]
     },
@@ -31401,34 +31457,6 @@
           "price": 44.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/48128/3DF_200.jpg"
-        }
-      ]
-    },
-    {
-      "brand": "CS Company NZ Auckland",
-      "name": "Joop! Homme Eau De Toilette 125ml",
-      "size": "125ml",
-      "size_ml": 125,
-      "price": 44.99,
-      "price_per_100ml": 35.99,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/42826/2DF_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/42826/joop!-homme-eau-de-toilette-125ml",
-      "source_price": 44.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/42826/joop!-homme-eau-de-toilette-125ml",
-          "brand": "CS Company NZ Auckland",
-          "name": "Joop! Homme Eau De Toilette 125ml",
-          "size": "125ml",
-          "price": 44.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/42826/2DF_200.jpg"
         }
       ]
     },
@@ -41502,6 +41530,73 @@
       ]
     },
     {
+      "brand": "CS Company NZ Auckland",
+      "name": "Calvin Klein Eternity For Women Eau De Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 49.99,
+      "price_per_100ml": 49.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/52548/2DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/52548/calvin-klein-eternity-for-men-eau-de-toilette-100ml",
+      "source_price": 49.99,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/52548/calvin-klein-eternity-for-men-eau-de-toilette-100ml",
+          "brand": "CS Company NZ Auckland",
+          "name": "Calvin Klein Eternity For Men Eau De Toilette 100ml",
+          "size": "100ml",
+          "price": 49.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/52548/2DF_200.jpg"
+        },
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/52550/calvin-klein-eternity-for-women-eau-de-parfum-100ml",
+          "brand": "CS Company NZ Auckland",
+          "name": "Calvin Klein Eternity For Women Eau De Parfum 100ml",
+          "size": "100ml",
+          "price": 54.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/52550/2DF_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Lattafa Asad Bourbon Eau de Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 49.99,
+      "price_per_100ml": 49.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/154421/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/154421/lattafa-asad-bourbon-eau-de-parfum-100ml",
+      "source_price": 49.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/154421/lattafa-asad-bourbon-eau-de-parfum-100ml",
+          "brand": "Lattafa",
+          "name": "Lattafa Asad Bourbon Eau de Parfum 100ml",
+          "size": "100ml",
+          "price": 49.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/154421/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Issey Miyake",
       "name": "Issey Miyake Pleats Please Eau De Toilette 50ml",
       "size": "50ml",
@@ -43069,45 +43164,6 @@
           "price": 54.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/lattafa-ladies-yara-candy-edp-spray-34-oz-fragrances-6290360599168.jpg?v=1763924454"
-        }
-      ]
-    },
-    {
-      "brand": "CS Company NZ Auckland",
-      "name": "Calvin Klein Eternity For Women Eau De Parfum 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 54.99,
-      "price_per_100ml": 54.99,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/52550/2DF_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/52550/calvin-klein-eternity-for-women-eau-de-parfum-100ml",
-      "source_price": 54.99,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/52550/calvin-klein-eternity-for-women-eau-de-parfum-100ml",
-          "brand": "CS Company NZ Auckland",
-          "name": "Calvin Klein Eternity For Women Eau De Parfum 100ml",
-          "size": "100ml",
-          "price": 54.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/52550/2DF_200.jpg"
-        },
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/52548/calvin-klein-eternity-for-men-eau-de-toilette-100ml",
-          "brand": "CS Company NZ Auckland",
-          "name": "Calvin Klein Eternity For Men Eau De Toilette 100ml",
-          "size": "100ml",
-          "price": 54.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/52548/2DF_200.jpg"
         }
       ]
     },
@@ -50141,34 +50197,6 @@
           "price": 59.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/85148/F2D_200.jpg"
-        }
-      ]
-    },
-    {
-      "brand": "Lattafa",
-      "name": "Lattafa Asad Bourbon Eau de Parfum 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 59.99,
-      "price_per_100ml": 59.99,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/154421/F2D_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/154421/lattafa-asad-bourbon-eau-de-parfum-100ml",
-      "source_price": 59.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/154421/lattafa-asad-bourbon-eau-de-parfum-100ml",
-          "brand": "Lattafa",
-          "name": "Lattafa Asad Bourbon Eau de Parfum 100ml",
-          "size": "100ml",
-          "price": 59.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/154421/F2D_200.jpg"
         }
       ]
     },
@@ -82062,6 +82090,34 @@
       ]
     },
     {
+      "brand": "Cosmax",
+      "name": "Jimmy Choo Floral Eau De Toilette 90ml",
+      "size": "90ml",
+      "size_ml": 90,
+      "price": 79.99,
+      "price_per_100ml": 88.88,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/115398/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/115398/jimmy-choo-floral-eau-de-toilette-90ml",
+      "source_price": 79.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/115398/jimmy-choo-floral-eau-de-toilette-90ml",
+          "brand": "Cosmax",
+          "name": "Jimmy Choo Floral Eau De Toilette 90ml",
+          "size": "90ml",
+          "price": 79.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/115398/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Narciso Rodriguez",
       "name": "Narciso Rodriguez All of Me EDP 90ml",
       "size": "90ml",
@@ -93075,34 +93131,6 @@
           "price": 79.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/french-avenue-sultana-the-joyful.png?v=1787280507"
-        }
-      ]
-    },
-    {
-      "brand": "Cosmax",
-      "name": "Jimmy Choo Floral Eau De Toilette 90ml",
-      "size": "90ml",
-      "size_ml": 90,
-      "price": 89.99,
-      "price_per_100ml": 99.99,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/115398/F2D_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/115398/jimmy-choo-floral-eau-de-toilette-90ml",
-      "source_price": 89.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/115398/jimmy-choo-floral-eau-de-toilette-90ml",
-          "brand": "Cosmax",
-          "name": "Jimmy Choo Floral Eau De Toilette 90ml",
-          "size": "90ml",
-          "price": 89.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/115398/F2D_200.jpg"
         }
       ]
     },
@@ -106131,6 +106159,34 @@
       ]
     },
     {
+      "brand": "Jimmy Choo",
+      "name": "Jimmy Choo Eau De Toilette 40ml",
+      "size": "40ml",
+      "size_ml": 40,
+      "price": 49.99,
+      "price_per_100ml": 124.98,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/156493/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/156493/jimmy-choo-eau-de-toilette-40ml",
+      "source_price": 49.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/156493/jimmy-choo-eau-de-toilette-40ml",
+          "brand": "Jimmy Choo",
+          "name": "Jimmy Choo Eau De Toilette 40ml",
+          "size": "40ml",
+          "price": 49.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/156493/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Lalique",
       "name": "Soleil Lunar by Lalique 100ml EDP for Women",
       "size": "100ml",
@@ -108033,6 +108089,34 @@
           "price": 64.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/mykonos-constantine.png?v=1790721584"
+        }
+      ]
+    },
+    {
+      "brand": "Burberry",
+      "name": "Burberry Mr Burberry Eau De Parfum 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 64.99,
+      "price_per_100ml": 129.98,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/87637/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/87637/burberry-mr-burberry-eau-de-parfum-50ml",
+      "source_price": 64.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/87637/burberry-mr-burberry-eau-de-parfum-50ml",
+          "brand": "Burberry",
+          "name": "Burberry Mr Burberry Eau De Parfum 50ml",
+          "size": "50ml",
+          "price": 64.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/87637/F2D_200.jpg"
         }
       ]
     },
@@ -153019,7 +153103,7 @@
       "price_per_100ml": 205,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/MaisonMargielaReplicaByTheFireplaceEDT100mlUnisex.jpg?v=1781827832",
-      "description": "Maison Margiela REPLICA By The Fireplace EDT 100ml Unisex Maison Margiela REPLICA By The Fireplace EDT 100ml is a woody amber unisex fragrance inspired by the comforting warmth of a crackling fireplace. Pink pepper, orange flower and clove create a spicy opening before chestnut, guaiac wood and smoky cade develop into a smooth base of vanilla, Peru balsam and cashmeran. This 100ml Eau de Toilette is ideal for customers who enjoy smoky woods, roasted chestnut, warm spice and soft vanilla. Its cosy character is especially suited to autumn and winter, relaxed evenings, date nights, dinners and distinctive cooler-weather signature wear. Buy Maison Margiela REPLICA fragrances from Gadgets Online NZ, a New Zealand-owned business operating since 2008, with NZ-wide delivery, our Mount Eden, Auckland retail store, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Pink pepper essence, orange flower absolute and clove oil. Heart Notes: Chestnut accord, guaiac wood oil and cade oil. Base Notes: Vanilla accord, Peru balsam resinoid and cashmeran. Scent Profile By The Fireplace opens with peppery spice, luminous orange flower and clove. A roasted chestnut accord adds warmth through the heart, while guaiac wood and cade create the impression of glowing embers and gently smoked timber. Vanilla, Peru balsam and cashmeran soften the dry-down with a smooth, resinous and comforting finish. Who Is It For? Recommended for customers who enjoy warm woody fragrances, smoky notes, chestnut, vanilla, balsamic resins and cosy seasonal scents. Maison Margiela presents By The Fireplace as a universal fragrance, making it suitable for anyone drawn to rich, comforting and atmospheric compositions. When to Wear Daytime: Cool-weather weekends, relaxed outings and smart-casual autumn or winter wear. Evening: Date nights, dinners, fireside gatherings, celebrations and quiet evenings. Season: Autumn, winter and cooler spring days in New Zealand. Gifting: A memorable fragrance gift for customers who enjoy smoky woods, chestnut and vanilla. Longevity & Sillage As an Eau de Toilette centred on woods, chestnut, spice, balsams and vanilla, By The Fireplace is designed to create a warm and noticeable scent impression. Actual longevity and projection vary according to skin chemistry, application, climate and storage. More Maison Margiela REPLICA Fragrances Maison Margiela REPLICA Jazz Club EDT 100ml — a warm amber woody fragrance with rum, tobacco leaf and vanilla. Maison Margiela REPLICA Lazy Sunday Morning EDT 100ml — a clean floral musk inspired by fresh linen and soft skin. Maison Margiela REPLICA Bubble Bath EDT 100ml — a comforting clean fragrance with soap bubbles, lavender, coconut milk and white musks. Maison Margiela REPLICA Autumn Vibes EDT 100ml — an earthy woody fragrance with pink pepper, cardamom, cedarwood, moss and fir balsam. Similar Designer Fragrances Azzaro The Most Wanted Parfum 100ml — a sweeter warm-spicy fragrance with ginger, woods and vanilla. Emporio Armani Stronger With You Intensely EDP 100ml — a rich amber fragrance with warm spice, toffee and vanilla. Givenchy Gentleman Réserve Privée EDP 100ml — a polished woody-amber fragrance with iris and whisky-inspired warmth. Premium & Niche Alternatives Parfums de Marly Herod EDP 125ml — a refined tobacco fragrance with cinnamon, incense and vanilla. Xerjoff Naxos EDP 100ml — a luxurious aromatic fragrance with lavender, honey, tobacco and vanilla. Kilian Angel’s Share EDP 50ml — a rich cognac-inspired amber gourmand with cinnamon, tonka bean and oak. Explore More Fragrances Explore our men’s perfumes , unisex fragrances , luxury niche fragrances and complete perfumes and fragrances collection from Gadgets Online NZ. Why Buy From Gadgets Online NZ? New Zealand-owned business operating since 2008. Mount Eden, Auckland retail store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Maison Margiela Fragrance: REPLICA By The Fireplace Collection: REPLICA Memory Evoked: The warmth of a crackling fireplace and roasted chestnuts Size: 100ml Concentration: Eau de Toilette Gender: Unisex Fragrance Family: Woody Amber Format: Retail spray bottle Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Maison Margiela REPLICA By The Fireplace EDT 100ml retail spray bottle Fragrance Care Tips Apply lightly to pulse points such as the neck and wrists. Avoid rubbing the fragrance after application, as this can affect how the scent develops. Store the bottle upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
+      "description": null,
       "source_name": "gadgets-online-shopify-suggest",
       "source_url": "https://www.gadgetsonline.co.nz/products/maison-margiela-replica-by-the-fireplace-edt-100ml-unisex",
       "source_price": 205,
@@ -159284,6 +159368,34 @@
           "price": 109.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/products/marc-jacobs-perfect-50ml.png?v=1669338167"
+        }
+      ]
+    },
+    {
+      "brand": "Dolce & Gabbana",
+      "name": "Dolce & Gabbana The Only One Eau De Parfum 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 109.99,
+      "price_per_100ml": 219.98,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/99734/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/99734/dolce-gabbana-the-only-one-eau-de-parfum-50ml",
+      "source_price": 109.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/99734/dolce-gabbana-the-only-one-eau-de-parfum-50ml",
+          "brand": "Dolce & Gabbana",
+          "name": "Dolce & Gabbana The Only One Eau De Parfum 50ml",
+          "size": "50ml",
+          "price": 109.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/99734/F2D_200.jpg"
         }
       ]
     },
@@ -188250,6 +188362,34 @@
           "price": 299.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_11_f5f99637-4704-43d9-ac0d-0dfa849e813f.jpg?v=1728892887"
+        }
+      ]
+    },
+    {
+      "brand": "Jo",
+      "name": "Jo Malone Cypress & Grapevine Cologne Intense 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 299.99,
+      "price_per_100ml": 299.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/171039/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/171039/jo-malone-cypress-grapevine-cologne-intense-100ml",
+      "source_price": 299.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/171039/jo-malone-cypress-grapevine-cologne-intense-100ml",
+          "brand": "Jo",
+          "name": "Jo Malone Cypress & Grapevine Cologne Intense 100ml",
+          "size": "100ml",
+          "price": 299.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/171039/F2D_200.jpg"
         }
       ]
     },
@@ -247362,10 +247502,6 @@
     }
   ],
   "errors": [
-    {
-      "retailer_slug": "chemist-warehouse-nz",
-      "error": "chemist-warehouse-nz returned no usable product responses. Last error: HTTP 403 from www.chemistwarehouse.co.nz"
-    },
     {
       "retailer_slug": "bargain-chemist",
       "error": "bargain-chemist returned no usable product responses. Last error: HTTP 429 from www.bargainchemist.co.nz"
