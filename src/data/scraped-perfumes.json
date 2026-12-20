@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T08:55:32.931Z",
-  "count": 5440,
+  "generated_at": "2026-12-20T09:01:12.001Z",
+  "count": 5446,
   "cheapest": {
     "brand": "VV Love",
     "name": "VV Love Hello Mist Body Mist 250ml",
@@ -1790,34 +1790,6 @@
     },
     {
       "brand": "Daise",
-      "name": "Daise Body Mist Oh So 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 4.49,
-      "price_per_100ml": 4.49,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc67470cd/images/hi-res/33/0B/R2988271_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-oh-so-100ml/R2988271.html",
-      "source_price": 4.49,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-oh-so-100ml/R2988271.html",
-          "brand": "Daise",
-          "name": "Daise Body Mist Oh So 100ml",
-          "size": "100ml",
-          "price": 4.49,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc67470cd/images/hi-res/33/0B/R2988271_30.jpg?sw=292&sh=292"
-        }
-      ]
-    },
-    {
-      "brand": "Daise",
       "name": "Daise Body Mist Hello 100ml",
       "size": "100ml",
       "size_ml": 100,
@@ -1869,34 +1841,6 @@
           "price": 4.49,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwe6a1b993/images/hi-res/D3/9D/R2988250_30.jpg?sw=292&sh=292"
-        }
-      ]
-    },
-    {
-      "brand": "Daise",
-      "name": "Daise Body Mist Sunny 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 4.49,
-      "price_per_100ml": 4.49,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw8639565b/images/hi-res/53/B4/R2988272_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-sunny-100ml/R2988272.html",
-      "source_price": 4.49,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-sunny-100ml/R2988272.html",
-          "brand": "Daise",
-          "name": "Daise Body Mist Sunny 100ml",
-          "size": "100ml",
-          "price": 4.49,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw8639565b/images/hi-res/53/B4/R2988272_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -2442,6 +2386,34 @@
           "price": 4.99,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwa483d720/images/hi-res/7A/0D/R3113091_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Mountaineer Green Mens EDT",
+      "size": null,
+      "size_ml": null,
+      "price": 4.99,
+      "price_per_100ml": null,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw0ad0468c/images/hi-res/27/73/R3054367_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-mountaineer-green-mens-edt/R3054367.html",
+      "source_price": 4.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-mountaineer-green-mens-edt/R3054367.html",
+          "brand": "VV Love",
+          "name": "VV Love Mountaineer Green Mens EDT",
+          "size": null,
+          "price": 4.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw0ad0468c/images/hi-res/27/73/R3054367_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -7554,34 +7526,6 @@
       ]
     },
     {
-      "brand": "So...?",
-      "name": "So...? Bossa Nova Tropical Tango Body Mist 150ml",
-      "size": "150ml",
-      "size_ml": 150,
-      "price": 12.59,
-      "price_per_100ml": 8.39,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwfb8056ba/images/hi-res/62/99/R3060058_40.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/so...%3F-bossa-nova-tropical-tango-body-mist-150ml/R3060058.html",
-      "source_price": 12.59,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/so...%3F-bossa-nova-tropical-tango-body-mist-150ml/R3060058.html",
-          "brand": "So...?",
-          "name": "So...? Bossa Nova Tropical Tango Body Mist 150ml",
-          "size": "150ml",
-          "price": 12.59,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwfb8056ba/images/hi-res/62/99/R3060058_40.jpg?sw=292&sh=292"
-        }
-      ]
-    },
-    {
       "brand": "Ariana Grande",
       "name": "Ariana Grande Thank U Next Body Mist 236ml",
       "size": "236ml",
@@ -8261,6 +8205,34 @@
       ]
     },
     {
+      "brand": "Guess",
+      "name": "Guess Travel Stories Kyoto Hair And Body Mist 250ml",
+      "size": "250ml",
+      "size_ml": 250,
+      "price": 21.99,
+      "price_per_100ml": 8.8,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw1f115d39/images/hi-res/85/50/R3023028_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/guess-travel-stories-kyoto-hair-and-body-mist-250ml/R3023028.html",
+      "source_price": 21.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/guess-travel-stories-kyoto-hair-and-body-mist-250ml/R3023028.html",
+          "brand": "Guess",
+          "name": "Guess Travel Stories Kyoto Hair And Body Mist 250ml",
+          "size": "250ml",
+          "price": 21.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw1f115d39/images/hi-res/85/50/R3023028_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
       "brand": "Dear Body",
       "name": "Dear Body Wild At Kiss EDP 90ml",
       "size": "90ml",
@@ -8313,6 +8285,62 @@
           "price": 7.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/1-25.jpg?v=1737598236"
+        }
+      ]
+    },
+    {
+      "brand": "Daise",
+      "name": "Daise Body Mist Oh So 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 8.99,
+      "price_per_100ml": 8.99,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc67470cd/images/hi-res/33/0B/R2988271_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-oh-so-100ml/R2988271.html",
+      "source_price": 8.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-oh-so-100ml/R2988271.html",
+          "brand": "Daise",
+          "name": "Daise Body Mist Oh So 100ml",
+          "size": "100ml",
+          "price": 8.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc67470cd/images/hi-res/33/0B/R2988271_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "Daise",
+      "name": "Daise Body Mist Sunny 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 8.99,
+      "price_per_100ml": 8.99,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw8639565b/images/hi-res/53/B4/R2988272_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-sunny-100ml/R2988272.html",
+      "source_price": 8.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-sunny-100ml/R2988272.html",
+          "brand": "Daise",
+          "name": "Daise Body Mist Sunny 100ml",
+          "size": "100ml",
+          "price": 8.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw8639565b/images/hi-res/53/B4/R2988272_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -10251,6 +10279,34 @@
       ]
     },
     {
+      "brand": "So...?",
+      "name": "So...? Bossa Nova Tropical Tango Body Mist 150ml",
+      "size": "150ml",
+      "size_ml": 150,
+      "price": 17.99,
+      "price_per_100ml": 11.99,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwfb8056ba/images/hi-res/62/99/R3060058_40.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/so...%3F-bossa-nova-tropical-tango-body-mist-150ml/R3060058.html",
+      "source_price": 17.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/so...%3F-bossa-nova-tropical-tango-body-mist-150ml/R3060058.html",
+          "brand": "So...?",
+          "name": "So...? Bossa Nova Tropical Tango Body Mist 150ml",
+          "size": "150ml",
+          "price": 17.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwfb8056ba/images/hi-res/62/99/R3060058_40.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
       "brand": "VV Love",
       "name": "VV Love Summer Island Fragrance Mist Set 6 Pack",
       "size": null,
@@ -10353,7 +10409,7 @@
       "price": 17.99,
       "price_per_100ml": 11.99,
       "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw33fd2f1f/images/hi-res/36/B5/R3060050_40.jpg?sw=292&sh=292",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw9e54b1d9/images/hi-res/36/B5/R3060050_40.jpg?sw=292&sh=292",
       "description": null,
       "source_name": "the-warehouse-fragrance-page",
       "source_url": "https://www.thewarehouse.co.nz/p/so...%3F-bossa-nova-copacabana-body-mist-150ml/R3060050.html",
@@ -10369,7 +10425,35 @@
           "size": "150ml",
           "price": 17.99,
           "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw33fd2f1f/images/hi-res/36/B5/R3060050_40.jpg?sw=292&sh=292"
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw9e54b1d9/images/hi-res/36/B5/R3060050_40.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "So...?",
+      "name": "So...? Bossa Nova Rainforest Body Mist 150ml",
+      "size": "150ml",
+      "size_ml": 150,
+      "price": 17.99,
+      "price_per_100ml": 11.99,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw2b6572d1/images/hi-res/4C/17/R3060056_40.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/so...%3F-bossa-nova-rainforest-body-mist-150ml/R3060056.html",
+      "source_price": 17.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/so...%3F-bossa-nova-rainforest-body-mist-150ml/R3060056.html",
+          "brand": "So...?",
+          "name": "So...? Bossa Nova Rainforest Body Mist 150ml",
+          "size": "150ml",
+          "price": 17.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw2b6572d1/images/hi-res/4C/17/R3060056_40.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -14787,6 +14871,34 @@
       ]
     },
     {
+      "brand": "Designer Brands",
+      "name": "Designer Brands Fragrance Vanille Intense Eau de Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 13.29,
+      "price_per_100ml": 13.29,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwaaa8c981/images/hi-res/2B/E4/R3026573_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/designer-brands-fragrance-vanille-intense-eau-de-parfum-100ml/R3026573.html",
+      "source_price": 13.29,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/designer-brands-fragrance-vanille-intense-eau-de-parfum-100ml/R3026573.html",
+          "brand": "Designer Brands",
+          "name": "Designer Brands Fragrance Vanille Intense Eau de Parfum 100ml",
+          "size": "100ml",
+          "price": 13.29,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwaaa8c981/images/hi-res/2B/E4/R3026573_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
       "brand": "Bulk Frag",
       "name": "JOVAN Musk Men Cologne Spray 88ml",
       "size": "88ml",
@@ -15261,6 +15373,62 @@
           "price": 4.99,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw1c61b684/images/hi-res/7B/32/R3067225_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "Victoria's Secret",
+      "name": "Victoria's Secret Bare Vanilla Joy Shimmer Body Mist 250 ml",
+      "size": "250ml",
+      "size_ml": 250,
+      "price": 35.99,
+      "price_per_100ml": 14.4,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw03d4a23f/images/hi-res/1E/5E/R3113559_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/victorias-secret-bare-vanilla-joy-shimmer-body-mist-250-ml/R3113559.html",
+      "source_price": 35.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/victorias-secret-bare-vanilla-joy-shimmer-body-mist-250-ml/R3113559.html",
+          "brand": "Victoria's Secret",
+          "name": "Victoria's Secret Bare Vanilla Joy Shimmer Body Mist 250 ml",
+          "size": "250ml",
+          "price": 35.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw03d4a23f/images/hi-res/1E/5E/R3113559_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "Victoria's Secret",
+      "name": "Victoria's Secret Pure Seduction Joy Shimmer Body Mist 250 ml",
+      "size": "250ml",
+      "size_ml": 250,
+      "price": 35.99,
+      "price_per_100ml": 14.4,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw59691fa4/images/hi-res/A1/B1/R3113558_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/victorias-secret-pure-seduction-joy-shimmer-body-mist-250-ml/R3113558.html",
+      "source_price": 35.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/victorias-secret-pure-seduction-joy-shimmer-body-mist-250-ml/R3113558.html",
+          "brand": "Victoria's Secret",
+          "name": "Victoria's Secret Pure Seduction Joy Shimmer Body Mist 250 ml",
+          "size": "250ml",
+          "price": 35.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw59691fa4/images/hi-res/A1/B1/R3113558_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -19298,7 +19466,7 @@
       "price": 17.99,
       "price_per_100ml": null,
       "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw0a15e48a/images/hi-res/48/36/R2847087_30.jpg?sw=292&sh=292",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw4aee837a/images/hi-res/48/36/R2847087_30.jpg?sw=292&sh=292",
       "description": null,
       "source_name": "the-warehouse-fragrance-page",
       "source_url": "https://www.thewarehouse.co.nz/p/ariana-grande-cloud-body-mist/R2847087.html",
@@ -19314,7 +19482,35 @@
           "size": null,
           "price": 17.99,
           "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw0a15e48a/images/hi-res/48/36/R2847087_30.jpg?sw=292&sh=292"
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw4aee837a/images/hi-res/48/36/R2847087_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "Ariana Grande",
+      "name": "Ariana Grande Thank You Next Body Mist",
+      "size": null,
+      "size_ml": null,
+      "price": 17.99,
+      "price_per_100ml": null,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw7249d7cf/images/hi-res/0D/2C/R2847089_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/ariana-grande-thank-you-next-body-mist/R2847089.html",
+      "source_price": 17.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/ariana-grande-thank-you-next-body-mist/R2847089.html",
+          "brand": "Ariana Grande",
+          "name": "Ariana Grande Thank You Next Body Mist",
+          "size": null,
+          "price": 17.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw7249d7cf/images/hi-res/0D/2C/R2847089_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -20397,34 +20593,6 @@
           "price": 9.49,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/adidasfra.webp?v=1794783374"
-        }
-      ]
-    },
-    {
-      "brand": "Designer Brands",
-      "name": "Designer Brands Fragrance Vanille Intense Eau de Parfum 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 18.99,
-      "price_per_100ml": 18.99,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwaaa8c981/images/hi-res/2B/E4/R3026573_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/designer-brands-fragrance-vanille-intense-eau-de-parfum-100ml/R3026573.html",
-      "source_price": 18.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/designer-brands-fragrance-vanille-intense-eau-de-parfum-100ml/R3026573.html",
-          "brand": "Designer Brands",
-          "name": "Designer Brands Fragrance Vanille Intense Eau de Parfum 100ml",
-          "size": "100ml",
-          "price": 18.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwaaa8c981/images/hi-res/2B/E4/R3026573_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -23864,6 +24032,34 @@
           "price": 22,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0642/9949/9707/files/GXH_20032092-0.jpg?v=1769484486"
+        }
+      ]
+    },
+    {
+      "brand": "Viktor & Rolf",
+      "name": "Viktor & Rolf Flowerbomb EDP 3 Piece Giftset",
+      "size": null,
+      "size_ml": null,
+      "price": 24.5,
+      "price_per_100ml": null,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwbd3ec9ac/images/hi-res/A5/6C/R3071012_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/viktor-rolf-flowerbomb-edp-3-piece-giftset/R3071012.html",
+      "source_price": 24.5,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/viktor-rolf-flowerbomb-edp-3-piece-giftset/R3071012.html",
+          "brand": "Viktor & Rolf",
+          "name": "Viktor & Rolf Flowerbomb EDP 3 Piece Giftset",
+          "size": null,
+          "price": 24.5,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwbd3ec9ac/images/hi-res/A5/6C/R3071012_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -39535,34 +39731,6 @@
           "price": 36.5,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_11222649-0.jpg?v=1737425390"
-        }
-      ]
-    },
-    {
-      "brand": "Viktor & Rolf",
-      "name": "Viktor & Rolf Flowerbomb EDP 3 Piece Giftset",
-      "size": null,
-      "size_ml": null,
-      "price": 49,
-      "price_per_100ml": null,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwbd3ec9ac/images/hi-res/A5/6C/R3071012_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/viktor-rolf-flowerbomb-edp-3-piece-giftset/R3071012.html",
-      "source_price": 49,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/viktor-rolf-flowerbomb-edp-3-piece-giftset/R3071012.html",
-          "brand": "Viktor & Rolf",
-          "name": "Viktor & Rolf Flowerbomb EDP 3 Piece Giftset",
-          "size": null,
-          "price": 49,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwbd3ec9ac/images/hi-res/A5/6C/R3071012_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -92361,45 +92529,6 @@
       ]
     },
     {
-      "brand": "Ariana Grande",
-      "name": "Ariana Grande God is a Woman EDP 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 29.99,
-      "price_per_100ml": 99.97,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd872a0a0/images/hi-res/BB/F1/R2807010_30.jpg?sw=292&sh=292",
-      "description": "Ariana Grande God is a Woman 30ml EDP – Sensual, Empowering, Irresistible Discover Ariana Grande's God is a Woman Eau de Parfum, a captivating fragrance that embodies femininity, empowerment, and irresistible charm. This luxurious 30ml bottle presents an enchanting blend of juicy pear and ambrette, seamlessly combined with delicate notes of Turkish rose petals and creamy coconut to create a sensual and unforgettable aroma. Crafted for confident, modern individuals seeking a fragrance that speaks volumes, this vegan-friendly perfume is cruelty-free and sustainably designed, aligning perfectly with your conscious lifestyle. Ideal for daily wear or special occasions, its alluring scent lingers gracefully, leaving an impression that turns heads wherever you go. Experience self-expression, elegance, and confidence in every spritz. Elevate your fragrance collection today with Ariana Grande God is a Woman 30ml EDP—your signature scent awaits. Order now and embrace your inner goddess with every spray.",
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/ariana-grande-god-is-a-woman-edp-30ml/R2807010.html",
-      "source_price": 29.99,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/ariana-grande-god-is-a-woman-edp-30ml/R2807010.html",
-          "brand": "Ariana Grande",
-          "name": "Ariana Grande God is a Woman EDP 30ml",
-          "size": "30ml",
-          "price": 29.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd872a0a0/images/hi-res/BB/F1/R2807010_30.jpg?sw=292&sh=292"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/ariana-grande-god-is-a-woman-edp-30ml",
-          "brand": "Ariana Grande",
-          "name": "Ariana Grande God is a Woman EDP 30ml",
-          "size": "30ml",
-          "price": 54.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/f3gv4bhapyz_grande_grande_2e4f0f8a-245d-4f0b-8bd6-b87a396e846a.jpg?v=1714610555"
-        }
-      ]
-    },
-    {
       "brand": "Sabrina",
       "name": "Sabrina Carpenter Caramel Dream Eau De Parfum 30ml 3 Piece Set",
       "size": "30ml",
@@ -137236,6 +137365,45 @@
       ]
     },
     {
+      "brand": "Ariana Grande",
+      "name": "Ariana Grande God is a Woman EDP 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 54.99,
+      "price_per_100ml": 183.3,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/f3gv4bhapyz_grande_grande_2e4f0f8a-245d-4f0b-8bd6-b87a396e846a.jpg?v=1714610555",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/ariana-grande-god-is-a-woman-edp-30ml",
+      "source_price": 54.99,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/ariana-grande-god-is-a-woman-edp-30ml",
+          "brand": "Ariana Grande",
+          "name": "Ariana Grande God is a Woman EDP 30ml",
+          "size": "30ml",
+          "price": 54.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/f3gv4bhapyz_grande_grande_2e4f0f8a-245d-4f0b-8bd6-b87a396e846a.jpg?v=1714610555"
+        },
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/ariana-grande-god-is-a-woman-edp-30ml/R2807010.html",
+          "brand": "Ariana Grande",
+          "name": "Ariana Grande God is a Woman EDP 30ml",
+          "size": "30ml",
+          "price": 59.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd872a0a0/images/hi-res/BB/F1/R2807010_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
       "brand": "Bargain Chemist",
       "name": "Viva La Juicy EDP Spr 30ml",
       "size": "30ml",
@@ -147569,30 +147737,19 @@
     },
     {
       "brand": "Ariana Grande",
-      "name": "Ariana Grande R.E.M. EDP 30ml",
+      "name": "Ariana Grande R.E.M EDP 30ml",
       "size": "30ml",
       "size_ml": 30,
       "price": 59.99,
       "price_per_100ml": 199.97,
       "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/5630053.jpg?v=1714610506",
-      "description": "Ariana Grande R.E.M. 30ml EDP – Dreamy, Captivating, Unforgettable Immerse yourself in the enchanting aura of Ariana Grande's R.E.M. Eau de Parfum (30ml). Inspired by dreams and cosmic adventures, this irresistible fragrance perfectly blends femininity, sensuality, and playful charm. Opening notes of juicy pear, fig, and salted caramel captivate instantly, transitioning elegantly into a heart of delicate lavender and pear blossom. The base is a warm, seductive fusion of tonka bean, musk, and sandalwood, leaving a comforting, lasting impression. The sleek, crystal-like bottle beautifully reflects its dreamy essence, making it an ideal gift or personal indulgence. Key features include: Long-lasting Eau de Parfum formulation Compact 30ml size, perfect for travel or everyday use Unique, uplifting fragrance profile for any occasion Experience the fragrance that evokes wonder and confidence—choose Ariana Grande's R.E.M. 30ml EDP today and step into your own cosmic adventure.",
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/ariana-grande-r-e-m-edp-30ml",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw79b7b964/images/hi-res/33/73/R2736598_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/ariana-grande-r.e.m-edp-30ml/R2736598.html",
       "source_price": 59.99,
       "source_count": 2,
       "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/ariana-grande-r-e-m-edp-30ml",
-          "brand": "Ariana Grande",
-          "name": "Ariana Grande R.E.M. EDP 30ml",
-          "size": "30ml",
-          "price": 59.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/5630053.jpg?v=1714610506"
-        },
         {
           "retailer_slug": "the-warehouse",
           "source_name": "the-warehouse-fragrance-page",
@@ -147603,6 +147760,17 @@
           "price": 59.99,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw79b7b964/images/hi-res/33/73/R2736598_30.jpg?sw=292&sh=292"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/ariana-grande-r-e-m-edp-30ml",
+          "brand": "Ariana Grande",
+          "name": "Ariana Grande R.E.M. EDP 30ml",
+          "size": "30ml",
+          "price": 59.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/5630053.jpg?v=1714610506"
         }
       ]
     },
@@ -247511,10 +247679,6 @@
       "error": "bargain-chemist returned no usable product responses. Last error: HTTP 429 from www.bargainchemist.co.nz"
     },
     {
-      "retailer_slug": "the-warehouse",
-      "error": "Client error '403 Forbidden' for url 'https://www.thewarehouse.co.nz/c/health-beauty/fragrances?sr=perfume&sz=48'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
       "retailer_slug": "scent-boutique",
       "error": "scent-boutique returned no usable product responses. Last error: HTTP 429 from scentboutique.co.nz"
     },
@@ -247525,10 +247689,6 @@
     {
       "retailer_slug": "unichem",
       "error": "unichem returned no usable product responses. Last error: HTTP 429 from www.unichem.co.nz"
-    },
-    {
-      "retailer_slug": "flo-and-frankie",
-      "error": "flo-and-frankie returned no usable product responses. Last error: HTTP 429 from www.floandfrankie.com"
     },
     {
       "retailer_slug": "gadgets-online",
