@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T09:37:47.213Z",
-  "count": 5495,
+  "generated_at": "2026-12-24T09:54:11.181Z",
+  "count": 5509,
   "cheapest": {
     "brand": "VV Love",
     "name": "VV Love Crimson Bloom Body Mist 250ml",
@@ -19543,6 +19543,45 @@
       ]
     },
     {
+      "brand": "MCoBeauty",
+      "name": "MCoBeauty Fragrance Mist No.7 Guava & Fresh Coconut Shimmer 90ml",
+      "size": "90ml",
+      "size_ml": 90,
+      "price": 15.99,
+      "price_per_100ml": 17.77,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2DF_800_13.jpg?v=1760996238",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/mcobeauty-fragrance-mist-no-7-guava-fresh-coconut-shimmer-90ml",
+      "source_price": 15.99,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/mcobeauty-fragrance-mist-no-7-guava-fresh-coconut-shimmer-90ml",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.7 Guava & Fresh Coconut Shimmer 90ml",
+          "size": "90ml",
+          "price": 15.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/2DF_800_13.jpg?v=1760996238"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/mcobeauty-fragrance-mist-no-7-guava-fresh-coconut-90ml",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.7 Guava & Fresh Coconut 90ml",
+          "size": "90ml",
+          "price": 15.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/R2984875_40.jpg?v=1760995810"
+        }
+      ]
+    },
+    {
       "brand": "Ariana Grande",
       "name": "Ariana Grande Cloud Body Mist",
       "size": null,
@@ -21958,7 +21997,7 @@
       "price_per_100ml": 20,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20041624-0.jpg?v=1781127092",
-      "description": "Spritz on sweetness! This Hair &amp; Body Mist adds a fruity, candy-inspired scent with every spray. Comes in a pastel bottle with a cute detachable charm.",
+      "description": "Spritz on sweetness! This Hair & Body Mist adds a fruity, candy-inspired scent with every spray. Comes in a pastel bottle with a cute detachable charm.",
       "source_name": "life-pharmacy-shopify-suggest",
       "source_url": "https://www.lifepharmacy.co.nz/products/dreampop-hair-body-mist-with-charm-cherry-kiss-35ml",
       "source_price": 7,
@@ -71012,6 +71051,56 @@
       ]
     },
     {
+      "brand": "Britney Spears",
+      "name": "Britney Spears Fantasy EDP 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 22.99,
+      "price_per_100ml": 76.63,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/s-l500.webp?v=1764527370",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-fantasy-edt-30ml",
+      "source_price": 22.99,
+      "source_count": 3,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-fantasy-edt-30ml",
+          "brand": "Britney Spears",
+          "name": "Britney Spears Fantasy EDT 30ml",
+          "size": "30ml",
+          "price": 22.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/s-l500.webp?v=1764527370"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-fantasy-edp-30ml",
+          "brand": "Britney Spears",
+          "name": "Britney Spears Fantasy EDP 30ml",
+          "size": "30ml",
+          "price": 25.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSFANTASYEDP30ML_2.jpg?v=1731026937"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/bs-fantasy-edp-spr-30ml",
+          "brand": "Britney Spears",
+          "name": "Britney Spears Fantasy EDP 30ml",
+          "size": "30ml",
+          "price": 25.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSFANTASYEDP30ML_2.jpg?v=1731026937"
+        }
+      ]
+    },
+    {
       "brand": "Hugo Boss",
       "name": "Hugo Boss In Motion EDT 90ml",
       "size": "90ml",
@@ -73029,6 +73118,34 @@
           "price": 79,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/rayhaan-pacific-aloha-edp-100ml-02-bottle-and-box.webp?v=1797455674"
+        }
+      ]
+    },
+    {
+      "brand": "Dolce & Gabbana",
+      "name": "Dolce & Gabbana Light Blue EDT 200ml",
+      "size": "200ml",
+      "size_ml": 200,
+      "price": 157.99,
+      "price_per_100ml": 79,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/dolce_light_blue_200ml_womens_2_675x675_c5f89f1c-d692-487b-bc20-7a4ac71fca35.webp?v=1757288117",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/dolce-gabbana-light-blue-edt-200ml",
+      "source_price": 157.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/dolce-gabbana-light-blue-edt-200ml",
+          "brand": "Dolce & Gabbana",
+          "name": "Dolce & Gabbana Light Blue EDT 200ml",
+          "size": "200ml",
+          "price": 157.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/dolce_light_blue_200ml_womens_2_675x675_c5f89f1c-d692-487b-bc20-7a4ac71fca35.webp?v=1757288117"
         }
       ]
     },
@@ -81752,45 +81869,6 @@
     },
     {
       "brand": "Britney Spears",
-      "name": "Britney Spears Fantasy EDP 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 25.99,
-      "price_per_100ml": 86.63,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSFANTASYEDP30ML_2.jpg?v=1731026937",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-fantasy-edp-30ml",
-      "source_price": 25.99,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/britney-spears-fantasy-edp-30ml",
-          "brand": "Britney Spears",
-          "name": "Britney Spears Fantasy EDP 30ml",
-          "size": "30ml",
-          "price": 25.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSFANTASYEDP30ML_2.jpg?v=1731026937"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/bs-fantasy-edp-spr-30ml",
-          "brand": "Britney Spears",
-          "name": "Britney Spears Fantasy EDP 30ml",
-          "size": "30ml",
-          "price": 25.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/BRITNEYSPEARSFANTASYEDP30ML_2.jpg?v=1731026937"
-        }
-      ]
-    },
-    {
-      "brand": "Britney Spears",
       "name": "Britney Spears Believe EDP Women 30ml",
       "size": "30ml",
       "size_ml": 30,
@@ -82125,6 +82203,34 @@
           "price": 64.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/hugo-boss-femme-75ml_675x675_65867cd9-8c66-4d32-9d2f-8047d27d893c.png?v=1760046917"
+        }
+      ]
+    },
+    {
+      "brand": "Mont Blanc",
+      "name": "Montblanc Individuelle Femme EDT 75ml",
+      "size": "75ml",
+      "size_ml": 75,
+      "price": 64.99,
+      "price_per_100ml": 86.65,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/mont_blanc_individuelle_581x581_0b73222f-6d40-4100-8904-74295b2c8840.webp?v=1757283510",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/montblanc-individuelle-femme-edt-75ml",
+      "source_price": 64.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/montblanc-individuelle-femme-edt-75ml",
+          "brand": "Mont Blanc",
+          "name": "Montblanc Individuelle Femme EDT 75ml",
+          "size": "75ml",
+          "price": 64.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/mont_blanc_individuelle_581x581_0b73222f-6d40-4100-8904-74295b2c8840.webp?v=1757283510"
         }
       ]
     },
@@ -97038,6 +97144,34 @@
       ]
     },
     {
+      "brand": "Mont Blanc",
+      "name": "Montblanc Lady Emblem EDP 75ml",
+      "size": "75ml",
+      "size_ml": 75,
+      "price": 79.99,
+      "price_per_100ml": 106.65,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/mont-blanc-lady-emblem-edp_675x675_91b2d564-fe0b-4d6d-9174-1d08188525c2.webp?v=1757283432",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/montblanc-lady-emblem-edp-75ml",
+      "source_price": 79.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/montblanc-lady-emblem-edp-75ml",
+          "brand": "Mont Blanc",
+          "name": "Montblanc Lady Emblem EDP 75ml",
+          "size": "75ml",
+          "price": 79.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/mont-blanc-lady-emblem-edp_675x675_91b2d564-fe0b-4d6d-9174-1d08188525c2.webp?v=1757283432"
+        }
+      ]
+    },
+    {
       "brand": "Coach",
       "name": "Coach Dreams Sunset by Coach 150ml EDP",
       "size": "150ml",
@@ -109854,7 +109988,7 @@
       "source_name": "bargain-chemist-shopify-suggest",
       "source_url": "https://www.bargainchemist.co.nz/products/boss-grey-edp-100ml?_pos=10&_psq=Hugo+Boss&_psid=2b508a322&_ss=e",
       "source_price": 129.99,
-      "source_count": 5,
+      "source_count": 6,
       "sources": [
         {
           "retailer_slug": "bargain-chemist",
@@ -109897,6 +110031,17 @@
           "name": "Hugo Boss Grey EDP 100ml",
           "size": "100ml",
           "price": 129.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/hbna58000026_999_250__69455.jpg?v=1757367432"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/hugo-boss-grey-edp-100ml",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss Grey EDP 100ml",
+          "size": "100ml",
+          "price": 139.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/hbna58000026_999_250__69455.jpg?v=1757367432"
         },
@@ -112714,6 +112859,34 @@
       ]
     },
     {
+      "brand": "Diesel",
+      "name": "Only Desire by Diesel 80ml EDP for Women",
+      "size": "80ml",
+      "size_ml": 80,
+      "price": 109.99,
+      "price_per_100ml": 137.49,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/diesel-only-desire---b.png?v=1795749345",
+      "description": "Only Desire by Diesel 80ml Eau De Parfum Spray for Women A bold manifesto capturing the transformative energy of feminine desire today. Only Desire Eau de Parfum is more than just a fragrance, it's Diesel's most powerful declaration for today’s woman. It embodies the very essence of life, a celebration of feminine desire empowerment that invites every woman to embrace her deepest desire and own the power that comes with it. Designer: Diesel Year Introduced: 2026 Type: EDP Category: Women Fragrance Notes: Diesel Only Desire Eau de Parfum is a modern and enveloping feminine fragrance that interprets desire in an audacious and contemporary way. A perfume that blends sweet, creamy, and slightly spicy notes to create a unique, intense, and deeply seductive olfactory experience. Only Desire opens with a bright and fruity burst of aldehydes, pear, bergamot, and banana, giving it an original and unexpected twist. The heart of the fragrance reveals a warmer, more sensual soul thanks to vanilla orchid, jasmine, rum, and a spicy hint of cumin. At the base, the fragrance settles into a gourmand and enveloping blend of bourbon vanilla, praline, and amber, leaving a sweet and long-lasting trail on the skin. Only Desire is presented in clear, sculpted, skin-smooth glass with a silhouette inspired by an orchid, a symbol of femininity, resilience, and sensual vitality. A bold and sensual object, the bottle is a result of craftsmanship and savoir-faire. Within the vessel, the deep red fragrance glows with the emotional intensity of desire. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
+      "source_name": "perfume-nz-shopify-suggest",
+      "source_url": "https://www.perfumenz.co.nz/products/only-desire-by-diesel-80ml-edp-for-women",
+      "source_price": 109.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "perfume-nz",
+          "source_name": "perfume-nz-shopify-suggest",
+          "source_url": "https://www.perfumenz.co.nz/products/only-desire-by-diesel-80ml-edp-for-women",
+          "brand": "Diesel",
+          "name": "Only Desire by Diesel 80ml EDP for Women",
+          "size": "80ml",
+          "price": 109.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/diesel-only-desire---b.png?v=1795749345"
+        }
+      ]
+    },
+    {
       "brand": "Oscar De La Renta",
       "name": "Oscar De La Renta Alibi EDP 50ml",
       "size": "50ml",
@@ -113835,6 +114008,45 @@
           "price": 69.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/47796/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Dolce & Gabbana",
+      "name": "Dolce & Gabbana Dolce Rose EDT 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 69.99,
+      "price_per_100ml": 139.98,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/dolce-gabbana-dolce-rose-edt-perfume-cologne-464321.webp?v=1757287911",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/dolce-gabbana-dolce-rose-edt-50ml",
+      "source_price": 69.99,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/dolce-gabbana-dolce-rose-edt-50ml",
+          "brand": "Dolce & Gabbana",
+          "name": "Dolce & Gabbana Dolce Rose EDT 50ml",
+          "size": "50ml",
+          "price": 69.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/dolce-gabbana-dolce-rose-edt-perfume-cologne-464321.webp?v=1757287911"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/dg-dolce-rose-edt-50ml?_pos=10&_psq=Dolce+%26+Gabbana&_psid=b523df8f8&_ss=e",
+          "brand": "Dolce & Gabbana",
+          "name": "Dolce & Gabbana Dolce Rose EDT 50ml",
+          "size": "50ml",
+          "price": 87.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/dolce-gabbana-dolce-rose-edt-perfume-cologne-464321.webp?v=1757287911"
         }
       ]
     },
@@ -119769,7 +119981,7 @@
       "source_name": "bargain-chemist-shopify-suggest",
       "source_url": "https://www.bargainchemist.co.nz/products/gucci-flora-gorgeous-jasm-edp-100ml?_pos=4&_psq=Gucci&_psid=c8193892e&_ss=e",
       "source_price": 149.99,
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
         {
           "retailer_slug": "bargain-chemist",
@@ -119790,6 +120002,17 @@
           "name": "Gucci Flora Gorgeous Jasmine EDP 100ml",
           "size": "100ml",
           "price": 149.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/shop-pf-03684-03-flora-gorgeous-jasmine-edp---100ml--1.jpg?v=1757285715"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/gucci-flora-gorgeous-jasmine-edp-100ml",
+          "brand": "Gucci",
+          "name": "Gucci Flora Gorgeous Jasmine EDP 100ml",
+          "size": "100ml",
+          "price": 199.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/shop-pf-03684-03-flora-gorgeous-jasmine-edp---100ml--1.jpg?v=1757285715"
         },
@@ -123622,34 +123845,6 @@
       ]
     },
     {
-      "brand": "Diesel",
-      "name": "Only Desire by Diesel 80ml EDP for Women",
-      "size": "80ml",
-      "size_ml": 80,
-      "price": 124.99,
-      "price_per_100ml": 156.24,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/diesel-only-desire---b.png?v=1795749345",
-      "description": "Only Desire by Diesel 80ml Eau De Parfum Spray for Women A bold manifesto capturing the transformative energy of feminine desire today. Only Desire Eau de Parfum is more than just a fragrance, it's Diesel's most powerful declaration for today’s woman. It embodies the very essence of life, a celebration of feminine desire empowerment that invites every woman to embrace her deepest desire and own the power that comes with it. Designer: Diesel Year Introduced: 2026 Type: EDP Category: Women Fragrance Notes: Diesel Only Desire Eau de Parfum is a modern and enveloping feminine fragrance that interprets desire in an audacious and contemporary way. A perfume that blends sweet, creamy, and slightly spicy notes to create a unique, intense, and deeply seductive olfactory experience. Only Desire opens with a bright and fruity burst of aldehydes, pear, bergamot, and banana, giving it an original and unexpected twist. The heart of the fragrance reveals a warmer, more sensual soul thanks to vanilla orchid, jasmine, rum, and a spicy hint of cumin. At the base, the fragrance settles into a gourmand and enveloping blend of bourbon vanilla, praline, and amber, leaving a sweet and long-lasting trail on the skin. Only Desire is presented in clear, sculpted, skin-smooth glass with a silhouette inspired by an orchid, a symbol of femininity, resilience, and sensual vitality. A bold and sensual object, the bottle is a result of craftsmanship and savoir-faire. Within the vessel, the deep red fragrance glows with the emotional intensity of desire. ** Boxed, Sealed & Brand New ** We only sell Genuine, Brand New and Authentic Products in original packaging. ** We do not sell imitations, knock-offs or testers. ** Other products and sizes are also available. Please ask. Our perfumes are in stock and ready to mail. Postage can be combined with all our other listings.",
-      "source_name": "perfume-nz-shopify-suggest",
-      "source_url": "https://www.perfumenz.co.nz/products/only-desire-by-diesel-80ml-edp-for-women",
-      "source_price": 124.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "perfume-nz",
-          "source_name": "perfume-nz-shopify-suggest",
-          "source_url": "https://www.perfumenz.co.nz/products/only-desire-by-diesel-80ml-edp-for-women",
-          "brand": "Diesel",
-          "name": "Only Desire by Diesel 80ml EDP for Women",
-          "size": "80ml",
-          "price": 124.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/diesel-only-desire---b.png?v=1795749345"
-        }
-      ]
-    },
-    {
       "brand": "Giorgio Armani",
       "name": "Si by Giorgio Armani 150ml EDP for Women",
       "size": "150ml",
@@ -125807,6 +126002,34 @@
           "price": 199.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/0ba5acbe-8093-4f7f-bc72-eb6b4ec5052d.jpg?v=1779724562"
+        }
+      ]
+    },
+    {
+      "brand": "Giorgio Armani",
+      "name": "Giorgio Armani Code Refillable EDT Men 125ml",
+      "size": "125ml",
+      "size_ml": 125,
+      "price": 199.99,
+      "price_per_100ml": 159.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/13043449036830.jpg?v=1778320717",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/giorgio-armani-code-refillable-edt-men-125ml",
+      "source_price": 199.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/giorgio-armani-code-refillable-edt-men-125ml",
+          "brand": "Giorgio Armani",
+          "name": "Giorgio Armani Code Refillable EDT Men 125ml",
+          "size": "125ml",
+          "price": 199.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/13043449036830.jpg?v=1778320717"
         }
       ]
     },
@@ -132479,6 +132702,34 @@
       ]
     },
     {
+      "brand": "Marc Jacobs",
+      "name": "Marc Jacobs Daisy Ever So Fresh EDP Women 75ml",
+      "size": "75ml",
+      "size_ml": 75,
+      "price": 129.99,
+      "price_per_100ml": 173.32,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/marc-daisy-ever-so-fresh-75ml_675x675_4aea9ee0-705d-4a9b-8762-aa53272c2aa3.webp?v=1757286435",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/marc-jacobs-daisy-ever-so-fresh-edp-women-75ml",
+      "source_price": 129.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/marc-jacobs-daisy-ever-so-fresh-edp-women-75ml",
+          "brand": "Marc Jacobs",
+          "name": "Marc Jacobs Daisy Ever So Fresh EDP Women 75ml",
+          "size": "75ml",
+          "price": 129.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/marc-daisy-ever-so-fresh-75ml_675x675_4aea9ee0-705d-4a9b-8762-aa53272c2aa3.webp?v=1757286435"
+        }
+      ]
+    },
+    {
       "brand": "Thierry Mugler",
       "name": "Thierry Mugler Alien EDT Spray 60ml",
       "size": "60ml",
@@ -133255,34 +133506,6 @@
           "price": 219,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/products/jean-paul-gaultier-le-beau-le-parfum-edp-125ml-for-men-748330.jpg?v=1781826340"
-        }
-      ]
-    },
-    {
-      "brand": "Dolce & Gabbana",
-      "name": "Dolce & Gabbana Dolce Rose EDT 50ml",
-      "size": "50ml",
-      "size_ml": 50,
-      "price": 87.99,
-      "price_per_100ml": 175.98,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/dolce-gabbana-dolce-rose-edt-perfume-cologne-464321.webp?v=1757287911",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/dg-dolce-rose-edt-50ml?_pos=10&_psq=Dolce+%26+Gabbana&_psid=b523df8f8&_ss=e",
-      "source_price": 87.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/dg-dolce-rose-edt-50ml?_pos=10&_psq=Dolce+%26+Gabbana&_psid=b523df8f8&_ss=e",
-          "brand": "Dolce & Gabbana",
-          "name": "Dolce & Gabbana Dolce Rose EDT 50ml",
-          "size": "50ml",
-          "price": 87.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/dolce-gabbana-dolce-rose-edt-perfume-cologne-464321.webp?v=1757287911"
         }
       ]
     },
@@ -141427,6 +141650,34 @@
       ]
     },
     {
+      "brand": "Narciso Rodriguez",
+      "name": "Narciso Rodriguez Cristal EDP Women 90ml",
+      "size": "90ml",
+      "size_ml": 90,
+      "price": 169.99,
+      "price_per_100ml": 188.88,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/narciso-cristal-90ml_675x675_a26c74ce-d622-4154-a041-cec9b7cd784e.webp?v=1757284311",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/narciso-rodriguez-cristal-edp-women-90ml",
+      "source_price": 169.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/narciso-rodriguez-cristal-edp-women-90ml",
+          "brand": "Narciso Rodriguez",
+          "name": "Narciso Rodriguez Cristal EDP Women 90ml",
+          "size": "90ml",
+          "price": 169.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/narciso-cristal-90ml_675x675_a26c74ce-d622-4154-a041-cec9b7cd784e.webp?v=1757284311"
+        }
+      ]
+    },
+    {
       "brand": "Versace",
       "name": "Versace Eros Pour Homme EDP 50ml",
       "size": "50ml",
@@ -144544,6 +144795,34 @@
           "price": 189.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/106434/2DF_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Giorgio Armani",
+      "name": "Giorgio Armani Acqua Di Gio Pour Homme EDT Men 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 189.99,
+      "price_per_100ml": 189.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/11107898097694.jpg?v=1778347291",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/giorgio-armani-acqua-di-gio-pour-homme-edt-men-100ml",
+      "source_price": 189.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/giorgio-armani-acqua-di-gio-pour-homme-edt-men-100ml",
+          "brand": "Giorgio Armani",
+          "name": "Giorgio Armani Acqua Di Gio Pour Homme EDT Men 100ml",
+          "size": "100ml",
+          "price": 189.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/11107898097694.jpg?v=1778347291"
         }
       ]
     },
@@ -151358,6 +151637,34 @@
       ]
     },
     {
+      "brand": "Miu Miu",
+      "name": "Miu Miu Fleur D'Argent EDP Absolue 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 99.99,
+      "price_per_100ml": 199.98,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/miu-miu-fleur-dargent-edp-absolue-perfume-for-her-138173.webp?v=1757287537",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/miu-miu-fleur-dargent-edp-absolue-50ml",
+      "source_price": 99.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/miu-miu-fleur-dargent-edp-absolue-50ml",
+          "brand": "Miu Miu",
+          "name": "Miu Miu Fleur D'Argent EDP Absolue 50ml",
+          "size": "50ml",
+          "price": 99.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/miu-miu-fleur-dargent-edp-absolue-perfume-for-her-138173.webp?v=1757287537"
+        }
+      ]
+    },
+    {
       "brand": "Gucci",
       "name": "Gucci Guilty Absolute Pour Femme EDP 90ml",
       "size": "90ml",
@@ -152861,45 +153168,6 @@
           "price": 89.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/10459153694750.jpg?v=1778352577"
-        }
-      ]
-    },
-    {
-      "brand": "Maison Crivelli",
-      "name": "Maison Crivelli Fleur Diamantine EDP 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 200,
-      "price_per_100ml": 200,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_21_2eb93702-e07d-4de9-a68d-2956dd3595b8.jpg?v=1728893091",
-      "description": null,
-      "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/maison-crivelli-fleur-diamantine-edp-100ml",
-      "source_price": 200,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/maison-crivelli-fleur-diamantine-edp-100ml",
-          "brand": "Maison Crivelli",
-          "name": "Maison Crivelli Fleur Diamantine EDP 100ml",
-          "size": "100ml",
-          "price": 200,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_21_2eb93702-e07d-4de9-a68d-2956dd3595b8.jpg?v=1728893091"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/maisonc-fleur-diamantine-edp-100ml",
-          "brand": "Maison Crivelli",
-          "name": "Maison Crivelli Fleur Diamantine EDP 100ml",
-          "size": "100ml",
-          "price": 299.99,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_21_2eb93702-e07d-4de9-a68d-2956dd3595b8.jpg?v=1728893091"
         }
       ]
     },
@@ -156121,6 +156389,34 @@
           "price": 104.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/135672/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Estee Lauder",
+      "name": "Estee Lauder Modern Muse EDP Women 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 104.99,
+      "price_per_100ml": 209.98,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/Estee-Lauder-Modern-Muse-EDP-Spray-100ml---Beauty-Affairs-1630652677_532x_a215f21a-f852-4761-b716-a3067eea9435.webp?v=1757367485",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/estee-lauder-modern-muse-edp-women-50ml",
+      "source_price": 104.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/estee-lauder-modern-muse-edp-women-50ml",
+          "brand": "Estee Lauder",
+          "name": "Estee Lauder Modern Muse EDP Women 50ml",
+          "size": "50ml",
+          "price": 104.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/Estee-Lauder-Modern-Muse-EDP-Spray-100ml---Beauty-Affairs-1630652677_532x_a215f21a-f852-4761-b716-a3067eea9435.webp?v=1757367485"
         }
       ]
     },
@@ -180061,10 +180357,21 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/gxh_20000231-1.jpg?v=1757286275",
       "description": null,
       "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/gucci-guilty-revolution-pf-edp-50ml?_pos=7&_psq=edp&_psid=719ff1265&_ss=e",
+      "source_url": "https://www.bargainchemist.co.nz/products/gucci-guilty-revolution-pour-femme-edp-50ml",
       "source_price": 136.99,
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/gucci-guilty-revolution-pour-femme-edp-50ml",
+          "brand": "Gucci",
+          "name": "Gucci Guilty Revolution Pour Femme EDP 50ml",
+          "size": "50ml",
+          "price": 136.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/gxh_20000231-1.jpg?v=1757286275"
+        },
         {
           "retailer_slug": "bargain-chemist",
           "source_name": "bargain-chemist-shopify-suggest",
@@ -188659,6 +188966,34 @@
       ]
     },
     {
+      "brand": "Marc Jacobs",
+      "name": "Marc Jacobs Perfect Intense EDP Women 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 89.99,
+      "price_per_100ml": 299.97,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/marc-jacobs-perfect-intense-50ml_675x675_6b96bb7f-a75c-4dd0-9f1c-5762a5a28835.webp?v=1757286326",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/marc-jacobs-perfect-intense-edp-women-30ml",
+      "source_price": 89.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/marc-jacobs-perfect-intense-edp-women-30ml",
+          "brand": "Marc Jacobs",
+          "name": "Marc Jacobs Perfect Intense EDP Women 30ml",
+          "size": "30ml",
+          "price": 89.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/marc-jacobs-perfect-intense-50ml_675x675_6b96bb7f-a75c-4dd0-9f1c-5762a5a28835.webp?v=1757286326"
+        }
+      ]
+    },
+    {
       "brand": "Narciso Rodriguez",
       "name": "Narciso Rodriguez Cristal EDP Women 50ml",
       "size": "50ml",
@@ -189900,6 +190235,45 @@
           "price": 149.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/b05ded0d-8f92-4cca-90d3-cfb4afbf79d3.jpg?v=1779724703"
+        }
+      ]
+    },
+    {
+      "brand": "Maison Crivelli",
+      "name": "Maison Crivelli Fleur Diamantine EDP 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 299.99,
+      "price_per_100ml": 299.99,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_21_2eb93702-e07d-4de9-a68d-2956dd3595b8.jpg?v=1728893091",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/maison-crivelli-fleur-diamantine-edp-100ml",
+      "source_price": 299.99,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maison-crivelli-fleur-diamantine-edp-100ml",
+          "brand": "Maison Crivelli",
+          "name": "Maison Crivelli Fleur Diamantine EDP 100ml",
+          "size": "100ml",
+          "price": 299.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_21_2eb93702-e07d-4de9-a68d-2956dd3595b8.jpg?v=1728893091"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/maisonc-fleur-diamantine-edp-100ml",
+          "brand": "Maison Crivelli",
+          "name": "Maison Crivelli Fleur Diamantine EDP 100ml",
+          "size": "100ml",
+          "price": 299.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/OIP_21_2eb93702-e07d-4de9-a68d-2956dd3595b8.jpg?v=1728893091"
         }
       ]
     },
@@ -194795,6 +195169,34 @@
           "price": 159.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/givenchy-l_interdit-tubereuse-noire.png?v=1797301508"
+        }
+      ]
+    },
+    {
+      "brand": "Giorgio Armani",
+      "name": "Giorgio Armani Si Passione EDP Women 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 159.99,
+      "price_per_100ml": 319.98,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/30276e8f-d63a-424e-8e67-97b25529886c.jpg?v=1783457832",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/giorgio-armani-si-passione-edp-women-50ml",
+      "source_price": 159.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/giorgio-armani-si-passione-edp-women-50ml",
+          "brand": "Giorgio Armani",
+          "name": "Giorgio Armani Si Passione EDP Women 50ml",
+          "size": "50ml",
+          "price": 159.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/30276e8f-d63a-424e-8e67-97b25529886c.jpg?v=1783457832"
         }
       ]
     },
@@ -205258,6 +205660,34 @@
       ]
     },
     {
+      "brand": "Giorgio Armani",
+      "name": "Giorgio Armani My Way EDP Women 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 179.99,
+      "price_per_100ml": 359.98,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/13043487408158.jpg?v=1778270464",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/giorgio-armani-my-way-edp-women-50ml",
+      "source_price": 179.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/giorgio-armani-my-way-edp-women-50ml",
+          "brand": "Giorgio Armani",
+          "name": "Giorgio Armani My Way EDP Women 50ml",
+          "size": "50ml",
+          "price": 179.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/13043487408158.jpg?v=1778270464"
+        }
+      ]
+    },
+    {
       "brand": "Parfums De Marly",
       "name": "Greenley by Parfums De Marly 125ml EDP",
       "size": "125ml",
@@ -206876,10 +207306,21 @@
       "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_20.jpg?v=1757285637",
       "description": null,
       "source_name": "bargain-chemist-shopify-suggest",
-      "source_url": "https://www.bargainchemist.co.nz/products/gucci-flora-gorgeous-jasm-edp-30ml?_pos=5&_psq=Gucci&_psid=aa5c248c9&_ss=e",
+      "source_url": "https://www.bargainchemist.co.nz/products/gucci-flora-gorgeous-jasmine-edp-30ml",
       "source_price": 109.99,
-      "source_count": 6,
+      "source_count": 7,
       "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/gucci-flora-gorgeous-jasmine-edp-30ml",
+          "brand": "Gucci",
+          "name": "Gucci Flora Gorgeous Jasmine EDP 30ml",
+          "size": "30ml",
+          "price": 109.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_20.jpg?v=1757285637"
+        },
         {
           "retailer_slug": "bargain-chemist",
           "source_name": "bargain-chemist-shopify-suggest",
@@ -231684,7 +232125,7 @@
       "price_per_100ml": 506,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20045760-0.jpg?v=1791322068",
-      "description": "The Iconic Sensual Coffee-Floral Fragrance Turns Pink With The Sexiest Ingredient, A Juicy Strawberry. The Scent That Makes You Unlock The Party. The Scent. New Strawberry Craze. A Sultry Strawberry, 100% Naturally Extracted Effortlessly Melts Into Head-Turning Sensual Jasmine. A Vibey Reinterpretation Of Black Opium’S Coffee-Floral Signature Notes. A True-To-Taste Smell, As Seductive As It Is Delicious. The Reflection Of The New Black Opium Woman: Magnetic, Confident, Main Character Energy. The Bottle. New Bolder &amp; Sexier It-Design. The Signature Black Opium Bottle Takes On New Daring Shape And Shade. A Dark Pink Lacquered Tone Contrasting With A Powerful Black Core. Cassandre At Heart. Sharp Lines, New Transparency, Modern And Unapologetically Cool. The Edgiest Confidence Booster Accessory. Pink Is The New Black.",
+      "description": "The Iconic Sensual Coffee-Floral Fragrance Turns Pink With The Sexiest Ingredient, A Juicy Strawberry. The Scent That Makes You Unlock The Party. The Scent. New Strawberry Craze. A Sultry Strawberry, 100% Naturally Extracted Effortlessly Melts Into Head-Turning Sensual Jasmine. A Vibey Reinterpretation Of Black Opium’S Coffee-Floral Signature Notes. A True-To-Taste Smell, As Seductive As It Is Delicious. The Reflection Of The New Black Opium Woman: Magnetic, Confident, Main Character Energy. The Bottle. New Bolder & Sexier It-Design. The Signature Black Opium Bottle Takes On New Daring Shape And Shade. A Dark Pink Lacquered Tone Contrasting With A Powerful Black Core. Cassandre At Heart. Sharp Lines, New Transparency, Modern And Unapologetically Cool. The Edgiest Confidence Booster Accessory. Pink Is The New Black.",
       "source_name": "life-pharmacy-shopify-suggest",
       "source_url": "https://www.lifepharmacy.co.nz/products/yves-saint-laurent-black-opium-pink-glaze-edp-50ml",
       "source_price": 253,
@@ -244528,6 +244969,34 @@
           "price": 439,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0161/2974/files/Viride.webp?v=1779862535"
+        }
+      ]
+    },
+    {
+      "brand": "Creed",
+      "name": "Creed Carmina EDP Women 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 265.99,
+      "price_per_100ml": 886.63,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/creed-carmina-30ml_675x675_ac9615a4-5219-4f6b-b6a0-368e44bf2a87.webp?v=1757367644",
+      "description": null,
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/creed-carmina-edp-women-30ml",
+      "source_price": 265.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/creed-carmina-edp-women-30ml",
+          "brand": "Creed",
+          "name": "Creed Carmina EDP Women 30ml",
+          "size": "30ml",
+          "price": 265.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/creed-carmina-30ml_675x675_ac9615a4-5219-4f6b-b6a0-368e44bf2a87.webp?v=1757367644"
         }
       ]
     },
