@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-27T09:51:58.968Z",
-  "count": 5509,
+  "generated_at": "2026-12-28T10:54:47.135Z",
+  "count": 5532,
   "cheapest": {
     "brand": "VV Love",
     "name": "VV Love Crimson Bloom Body Mist 250ml",
@@ -4363,34 +4363,6 @@
     },
     {
       "brand": "Ariana Grande",
-      "name": "Ariana Grande Ari Body Mist 236ml",
-      "size": "236ml",
-      "size_ml": 236,
-      "price": 14.99,
-      "price_per_100ml": 6.35,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/100570/F2D_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/100570/ariana-grande-ari-body-mist-236ml",
-      "source_price": 14.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/100570/ariana-grande-ari-body-mist-236ml",
-          "brand": "Ariana Grande",
-          "name": "Ariana Grande Ari Body Mist 236ml",
-          "size": "236ml",
-          "price": 14.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/100570/F2D_200.jpg"
-        }
-      ]
-    },
-    {
-      "brand": "Ariana Grande",
       "name": "Ariana Grande Moonlight Body Mist 236ml",
       "size": "236ml",
       "size_ml": 236,
@@ -5170,6 +5142,34 @@
           "price": 2.49,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwf861ad19/images/hi-res/DE/D9/R3118959_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "Ariana Grande",
+      "name": "Ariana Grande Ari Body Mist 236ml",
+      "size": "236ml",
+      "size_ml": 236,
+      "price": 16.99,
+      "price_per_100ml": 7.2,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/100570/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/100570/ariana-grande-ari-body-mist-236ml",
+      "source_price": 16.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/100570/ariana-grande-ari-body-mist-236ml",
+          "brand": "Ariana Grande",
+          "name": "Ariana Grande Ari Body Mist 236ml",
+          "size": "236ml",
+          "price": 16.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/100570/F2D_200.jpg"
         }
       ]
     },
@@ -8585,6 +8585,34 @@
       ]
     },
     {
+      "brand": "Gem",
+      "name": "Gem Fragrance Mist For Body & Hair Coconut Vanilla 90ml",
+      "size": "90ml",
+      "size_ml": 90,
+      "price": 8.39,
+      "price_per_100ml": 9.32,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/160671/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/160671/gem-fragrance-mist-for-body-hair-coconut-vanilla-90ml",
+      "source_price": 8.39,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/160671/gem-fragrance-mist-for-body-hair-coconut-vanilla-90ml",
+          "brand": "Gem",
+          "name": "Gem Fragrance Mist For Body & Hair Coconut Vanilla 90ml",
+          "size": "90ml",
+          "price": 8.39,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/160671/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Natio",
       "name": "Natio Men Calming Aftershave Balm 200ml",
       "size": "200ml",
@@ -9079,34 +9107,6 @@
           "price": 9.99,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw33ebaa62/images/hi-res/38/4F/R3054376_30.jpg?sw=292&sh=292"
-        }
-      ]
-    },
-    {
-      "brand": "Gem",
-      "name": "Gem Fragrance Mist For Body & Hair Coconut Vanilla 90ml",
-      "size": "90ml",
-      "size_ml": 90,
-      "price": 8.99,
-      "price_per_100ml": 9.99,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/160671/F2D_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/160671/gem-fragrance-mist-for-body-hair-coconut-vanilla-90ml",
-      "source_price": 8.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/160671/gem-fragrance-mist-for-body-hair-coconut-vanilla-90ml",
-          "brand": "Gem",
-          "name": "Gem Fragrance Mist For Body & Hair Coconut Vanilla 90ml",
-          "size": "90ml",
-          "price": 8.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/160671/F2D_200.jpg"
         }
       ]
     },
@@ -19024,6 +19024,34 @@
           "price": 16.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F2D_800_31.jpg?v=1761599228"
+        }
+      ]
+    },
+    {
+      "brand": "David",
+      "name": "David Beckham Homme Eau De Toilette 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 16.99,
+      "price_per_100ml": 16.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/124275/3DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/124275/david-beckham-homme-eau-de-toilette-100ml",
+      "source_price": 16.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/124275/david-beckham-homme-eau-de-toilette-100ml",
+          "brand": "David",
+          "name": "David Beckham Homme Eau De Toilette 100ml",
+          "size": "100ml",
+          "price": 16.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/124275/3DF_200.jpg"
         }
       ]
     },
@@ -38738,24 +38766,13 @@
       "price": 34.99,
       "price_per_100ml": 46.65,
       "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/51844/F2D_200.jpg",
+      "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/8018365260757versace_blue_jeans_875x875_fa469b31-c979-45da-b650-f3bc93433960.webp?v=1772742980",
       "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/51844/versace-blue-jeans-man-eau-de-toilette-75ml",
+      "source_name": "bargain-chemist-shopify-suggest",
+      "source_url": "https://www.bargainchemist.co.nz/products/versace-blue-jeans-edt-75ml",
       "source_price": 34.99,
       "source_count": 2,
       "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/51844/versace-blue-jeans-man-eau-de-toilette-75ml",
-          "brand": "Versace",
-          "name": "Versace Blue Jeans Man Eau De Toilette 75ml",
-          "size": "75ml",
-          "price": 34.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/51844/F2D_200.jpg"
-        },
         {
           "retailer_slug": "bargain-chemist",
           "source_name": "bargain-chemist-shopify-suggest",
@@ -38766,6 +38783,17 @@
           "price": 34.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/8018365260757versace_blue_jeans_875x875_fa469b31-c979-45da-b650-f3bc93433960.webp?v=1772742980"
+        },
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/51844/versace-blue-jeans-man-eau-de-toilette-75ml",
+          "brand": "Versace",
+          "name": "Versace Blue Jeans Man Eau De Toilette 75ml",
+          "size": "75ml",
+          "price": 39.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/51844/F2D_200.jpg"
         }
       ]
     },
@@ -42302,6 +42330,45 @@
       ]
     },
     {
+      "brand": "CS Company NZ Auckland",
+      "name": "Calvin Klein Eternity For Men Eau De Toilette 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 49.99,
+      "price_per_100ml": 49.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/52548/2DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/52548/calvin-klein-eternity-for-men-eau-de-toilette-100ml",
+      "source_price": 49.99,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/52548/calvin-klein-eternity-for-men-eau-de-toilette-100ml",
+          "brand": "CS Company NZ Auckland",
+          "name": "Calvin Klein Eternity For Men Eau De Toilette 100ml",
+          "size": "100ml",
+          "price": 49.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/52548/2DF_200.jpg"
+        },
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/52550/calvin-klein-eternity-for-women-eau-de-parfum-100ml",
+          "brand": "CS Company NZ Auckland",
+          "name": "Calvin Klein Eternity For Women Eau De Parfum 100ml",
+          "size": "100ml",
+          "price": 54.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/52550/2DF_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Issey Miyake",
       "name": "Issey Miyake Pleats Please Eau De Toilette 50ml",
       "size": "50ml",
@@ -45137,6 +45204,45 @@
       ]
     },
     {
+      "brand": "Lattafa",
+      "name": "Lattafa Yara Elixir Eau De Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 54.99,
+      "price_per_100ml": 54.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/163830/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/163830/lattafa-yara-elixir-eau-de-parfum-100ml",
+      "source_price": 54.99,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/163830/lattafa-yara-elixir-eau-de-parfum-100ml",
+          "brand": "Lattafa",
+          "name": "Lattafa Yara Elixir Eau De Parfum 100ml",
+          "size": "100ml",
+          "price": 54.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/163830/F2D_200.jpg"
+        },
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/lattafa-yara-elixir-eau-de-parfum-100ml-for-women",
+          "brand": "Lattafa",
+          "name": "Lattafa Yara Elixir EDP 100ml",
+          "size": "100ml",
+          "price": 89,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/6290362346531-01.jpg?v=1788213411"
+        }
+      ]
+    },
+    {
       "brand": "Calvin Klein",
       "name": "CK Everyone EDT 100ml",
       "size": "100ml",
@@ -45906,6 +46012,34 @@
           "price": 59.99,
           "currency": "NZD",
           "image_url": null
+        }
+      ]
+    },
+    {
+      "brand": "Armaf",
+      "name": "Armaf Club De Nuit Intense Man Eau De Toilette 105ml",
+      "size": "105ml",
+      "size_ml": 105,
+      "price": 59.99,
+      "price_per_100ml": 57.13,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/98599/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/98599/armaf-club-de-nuit-intense-man-eau-de-toilette-105ml",
+      "source_price": 59.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/98599/armaf-club-de-nuit-intense-man-eau-de-toilette-105ml",
+          "brand": "Armaf",
+          "name": "Armaf Club De Nuit Intense Man Eau De Toilette 105ml",
+          "size": "105ml",
+          "price": 59.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/98599/F2D_200.jpg"
         }
       ]
     },
@@ -51186,6 +51320,62 @@
       ]
     },
     {
+      "brand": "Juicy Couture",
+      "name": "Juicy Couture Eau De Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 59.99,
+      "price_per_100ml": 59.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57911/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/57911/juicy-couture-eau-de-parfum-100ml",
+      "source_price": 59.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/57911/juicy-couture-eau-de-parfum-100ml",
+          "brand": "Juicy Couture",
+          "name": "Juicy Couture Eau De Parfum 100ml",
+          "size": "100ml",
+          "price": 59.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57911/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Lattafa",
+      "name": "Lattafa Khamrah Qahwa Eau De Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 59.99,
+      "price_per_100ml": 59.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/154420/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/154420/lattafa-khamrah-qahwa-eau-de-parfum-100ml",
+      "source_price": 59.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/154420/lattafa-khamrah-qahwa-eau-de-parfum-100ml",
+          "brand": "Lattafa",
+          "name": "Lattafa Khamrah Qahwa Eau De Parfum 100ml",
+          "size": "100ml",
+          "price": 59.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/154420/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Elizabeth Arden",
       "name": "Elizabeth Arden 5th Avenue EDP Spray 75ml",
       "size": "75ml",
@@ -55948,6 +56138,34 @@
           "price": 64.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/159720/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Tommy",
+      "name": "Tommy Hilfiger Tommy Girl Poolside Edition Eau De Toilette 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 64.99,
+      "price_per_100ml": 64.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/171687/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/171687/tommy-hilfiger-tommy-girl-poolside-edition-eau-de-toilette-100ml",
+      "source_price": 64.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/171687/tommy-hilfiger-tommy-girl-poolside-edition-eau-de-toilette-100ml",
+          "brand": "Tommy",
+          "name": "Tommy Hilfiger Tommy Girl Poolside Edition Eau De Toilette 100ml",
+          "size": "100ml",
+          "price": 64.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/171687/F2D_200.jpg"
         }
       ]
     },
@@ -93815,6 +94033,34 @@
       ]
     },
     {
+      "brand": "Burberry",
+      "name": "Burberry Brit For Him Eau De Toilette 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 49.99,
+      "price_per_100ml": 99.98,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/69031/2DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/69031/burberry-brit-for-him-eau-de-toilette-50ml",
+      "source_price": 49.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/69031/burberry-brit-for-him-eau-de-toilette-50ml",
+          "brand": "Burberry",
+          "name": "Burberry Brit For Him Eau De Toilette 50ml",
+          "size": "50ml",
+          "price": 49.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/69031/2DF_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Dolce & Gabbana",
       "name": "Dolce & Gabbana Light Blue Pour Homme EDP 100ml",
       "size": "100ml",
@@ -93823,7 +94069,7 @@
       "price_per_100ml": 99.99,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/8057971188116dolce-light-blue-125ml_864x864_83672e52-dd82-4450-bc6f-bf98c5895326.webp?v=1772743045",
-      "description": "Dolce &amp; Gabbana Light Blue Pour Homme Eau de Parfum evokes the sea breeze caressing the skin. A luminous fragrance that holds an unusual ingredient at its heart: seawater cypress, whose essential oil is extracted after the branches are immersed in sea water. The aromatic notes blend with salty and mineral nuances, offering authentic masculine freshness. THE DESIGN The transparent glass bottle reveals the bright golden hues of the fragrance itself, while the sinuous lines are embellished with elegant gold details. The blue enamel cap, inspired by the ceramics of the Amalfi coast, is completed by the famous DG monogram, now in its golden version.",
+      "description": "Dolce & Gabbana Light Blue Pour Homme Eau de Parfum evokes the sea breeze caressing the skin. A luminous fragrance that holds an unusual ingredient at its heart: seawater cypress, whose essential oil is extracted after the branches are immersed in sea water. The aromatic notes blend with salty and mineral nuances, offering authentic masculine freshness. THE DESIGN The transparent glass bottle reveals the bright golden hues of the fragrance itself, while the sinuous lines are embellished with elegant gold details. The blue enamel cap, inspired by the ceramics of the Amalfi coast, is completed by the famous DG monogram, now in its golden version.",
       "source_name": "bargain-chemist-shopify-suggest",
       "source_url": "https://www.bargainchemist.co.nz/products/dg-light-blue-pour-homme-edt-100ml",
       "source_price": 99.99,
@@ -95424,6 +95670,34 @@
           "price": 99.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/99046/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Hugo Boss",
+      "name": "Hugo Boss The Scent For Men Eau De Toilette 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 99.99,
+      "price_per_100ml": 99.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/76881/2DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/76881/hugo-boss-the-scent-for-men-eau-de-toilette-100ml",
+      "source_price": 99.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/76881/hugo-boss-the-scent-for-men-eau-de-toilette-100ml",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss The Scent For Men Eau De Toilette 100ml",
+          "size": "100ml",
+          "price": 99.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/76881/2DF_200.jpg"
         }
       ]
     },
@@ -98612,6 +98886,34 @@
       ]
     },
     {
+      "brand": "Burberry",
+      "name": "Burberry Brit Sheer For Her Eau De Toilette 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 54.99,
+      "price_per_100ml": 109.98,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/83329/2DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/83329/burberry-brit-sheer-for-her-eau-de-toilette-50ml",
+      "source_price": 54.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/83329/burberry-brit-sheer-for-her-eau-de-toilette-50ml",
+          "brand": "Burberry",
+          "name": "Burberry Brit Sheer For Her Eau De Toilette 50ml",
+          "size": "50ml",
+          "price": 54.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/83329/2DF_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Juliette Has a Gun",
       "name": "Juliette Has a Gun Midnight Oud EDP 100ml",
       "size": "100ml",
@@ -99881,6 +100183,34 @@
       ]
     },
     {
+      "brand": "Jimmy Choo",
+      "name": "Jimmy Choo I Want Choo Forever Eau De Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 109.99,
+      "price_per_100ml": 109.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/147044/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/147044/jimmy-choo-i-want-choo-forever-eau-de-parfum-100ml",
+      "source_price": 109.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/147044/jimmy-choo-i-want-choo-forever-eau-de-parfum-100ml",
+          "brand": "Jimmy Choo",
+          "name": "Jimmy Choo I Want Choo Forever Eau De Parfum 100ml",
+          "size": "100ml",
+          "price": 109.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/147044/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Versace",
       "name": "Versace Yellow Diamond EDT Spray 90ml",
       "size": "90ml",
@@ -100479,7 +100809,7 @@
           "brand": "Versace",
           "name": "Versace Crystal Noir EDP 90ml",
           "size": "90ml",
-          "price": 130.49,
+          "price": 144.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/6924188_00_W500_H652.avif?v=1794440062"
         },
@@ -103049,34 +103379,6 @@
           "price": 39.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/1-9a3b33e5c0-318057741.webp?v=1757288362"
-        }
-      ]
-    },
-    {
-      "brand": "Juicy Couture",
-      "name": "Juicy Couture Viva La Juicy Eau De Parfum 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 34.99,
-      "price_per_100ml": 116.63,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/67630/F2D_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/67630/juicy-couture-viva-la-juicy-eau-de-parfum-30ml",
-      "source_price": 34.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/67630/juicy-couture-viva-la-juicy-eau-de-parfum-30ml",
-          "brand": "Juicy Couture",
-          "name": "Juicy Couture Viva La Juicy Eau De Parfum 30ml",
-          "size": "30ml",
-          "price": 34.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/67630/F2D_200.jpg"
         }
       ]
     },
@@ -106455,6 +106757,62 @@
           "price": 89.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/mcm-crush.png?v=1795399449"
+        }
+      ]
+    },
+    {
+      "brand": "Dolce & Gabbana",
+      "name": "Dolce & Gabbana The One For Men Eau De Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 119.99,
+      "price_per_100ml": 119.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/102525/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/102525/dolce-gabbana-the-one-for-men-eau-de-parfum-100ml",
+      "source_price": 119.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/102525/dolce-gabbana-the-one-for-men-eau-de-parfum-100ml",
+          "brand": "Dolce & Gabbana",
+          "name": "Dolce & Gabbana The One For Men Eau De Parfum 100ml",
+          "size": "100ml",
+          "price": 119.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/102525/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Versace",
+      "name": "Versace Eros Eau De Toilette 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 119.99,
+      "price_per_100ml": 119.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/69077/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/69077/versace-eros-eau-de-toilette-100ml",
+      "source_price": 119.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/69077/versace-eros-eau-de-toilette-100ml",
+          "brand": "Versace",
+          "name": "Versace Eros Eau De Toilette 100ml",
+          "size": "100ml",
+          "price": 119.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/69077/F2D_200.jpg"
         }
       ]
     },
@@ -110956,6 +111314,34 @@
           "price": 279,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Versace-Crystal-Noir-Parfum-90ml-for-Women-8011003891061.jpg?v=1781827604"
+        }
+      ]
+    },
+    {
+      "brand": "Juicy Couture",
+      "name": "Juicy Couture Viva La Juicy Eau De Parfum 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 39.99,
+      "price_per_100ml": 133.3,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/67630/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/67630/juicy-couture-viva-la-juicy-eau-de-parfum-30ml",
+      "source_price": 39.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/67630/juicy-couture-viva-la-juicy-eau-de-parfum-30ml",
+          "brand": "Juicy Couture",
+          "name": "Juicy Couture Viva La Juicy Eau De Parfum 30ml",
+          "size": "30ml",
+          "price": 39.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/67630/F2D_200.jpg"
         }
       ]
     },
@@ -118238,6 +118624,34 @@
       ]
     },
     {
+      "brand": "CS Company NZ Auckland",
+      "name": "Marc Jacobs Daisy Dream Eau De Toilette 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 44.99,
+      "price_per_100ml": 149.97,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/76346/3DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/76346/marc-jacobs-daisy-dream-eau-de-toilette-30ml",
+      "source_price": 44.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/76346/marc-jacobs-daisy-dream-eau-de-toilette-30ml",
+          "brand": "CS Company NZ Auckland",
+          "name": "Marc Jacobs Daisy Dream Eau De Toilette 30ml",
+          "size": "30ml",
+          "price": 44.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/76346/3DF_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Calvin Klein",
       "name": "Calvin Klein Defy EDT Men 50ml",
       "size": "50ml",
@@ -118418,6 +118832,34 @@
           "price": 74.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/products/jimmy-choo-man-blue-50ml.png?v=1649135914"
+        }
+      ]
+    },
+    {
+      "brand": "Gucci",
+      "name": "Gucci Guilty Pour Homme Eau De Toilette 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 74.99,
+      "price_per_100ml": 149.98,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/64283/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/64283/gucci-guilty-pour-homme-eau-de-toilette-50ml",
+      "source_price": 74.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/64283/gucci-guilty-pour-homme-eau-de-toilette-50ml",
+          "brand": "Gucci",
+          "name": "Gucci Guilty Pour Homme Eau De Toilette 50ml",
+          "size": "50ml",
+          "price": 74.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/64283/F2D_200.jpg"
         }
       ]
     },
@@ -129005,6 +129447,34 @@
       ]
     },
     {
+      "brand": "Ariana Grande",
+      "name": "Ariana Grande Cloud Eau De Parfum 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 49.99,
+      "price_per_100ml": 166.63,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/89385/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/89385/ariana-grande-cloud-eau-de-parfum-30ml",
+      "source_price": 49.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/89385/ariana-grande-cloud-eau-de-parfum-30ml",
+          "brand": "Ariana Grande",
+          "name": "Ariana Grande Cloud Eau De Parfum 30ml",
+          "size": "30ml",
+          "price": 49.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/89385/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Gucci",
       "name": "Gucci Bamboo Eau De Parfum 75ml",
       "size": "75ml",
@@ -134752,7 +135222,7 @@
       "price_per_100ml": 179,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Maison-Margiela-Replica-Lazy-Sunday-Morning-100ml-EDT-Unisex-3605521932464.jpg?v=1781827717",
-      "description": null,
+      "description": "Maison Margiela REPLICA Lazy Sunday Morning EDT 100ml Unisex Maison Margiela REPLICA Lazy Sunday Morning EDT 100ml is a floral musk unisex fragrance inspired by freshly washed cotton sheets and soft skin warmed by morning light. Pear, lily of the valley and airy aldehydes create a luminous opening before iris, rose and orange flower develop into a clean base of ambrette seeds, white musks and patchouli. This 100ml Eau de Toilette is ideal for customers who enjoy clean fragrances, soft florals, white musk, powdery iris and understated everyday scents. Its light, polished character suits work, errands, relaxed weekends, daytime events and fresh signature wear across warmer New Zealand seasons. Buy Maison Margiela REPLICA fragrances from Gadgets Online NZ, a New Zealand-owned business operating since 2008, with NZ-wide delivery, our Onehunga, Auckland retail store, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Pear accord, lily of the valley accord and aldehydes. Heart Notes: Iris accord, rose absolute and orange flower accord. Base Notes: Indonesian patchouli oil, ambrette seeds absolute and white musks. Scent Profile Lazy Sunday Morning opens with airy aldehydes, dewy pear and delicate lily of the valley. Iris, rose and orange flower bring a softly powdery floral character to the heart, while ambrette seeds and white musks create the impression of clean skin and fresh linen. Patchouli adds subtle depth without disturbing the fragrance’s calm, weightless finish. Who Is It For? Recommended for customers who enjoy clean musk, fresh linen effects, soft florals, powdery iris and understated fragrances. Maison Margiela presents Lazy Sunday Morning as a universal fragrance, making it suitable for anyone who prefers polished, comforting and easy-to-wear scents. When to Wear Daytime: Work, office wear, errands, brunch, travel and relaxed weekends. Evening: Quiet dinners, casual gatherings and light warm-weather evening wear. Season: Spring, summer and mild New Zealand autumn days. Gifting: An elegant fragrance gift for customers who enjoy clean florals, white musk and soft skin scents. Longevity & Sillage As an Eau de Toilette centred on soft florals, aldehydes, ambrette and white musks, Lazy Sunday Morning is designed to create a clean and gently noticeable scent impression. Actual longevity and projection vary according to skin chemistry, application, climate and storage. More Maison Margiela REPLICA Fragrances Maison Margiela REPLICA Jazz Club EDT 100ml — a warm amber woody fragrance with rum, tobacco leaf and vanilla. Maison Margiela REPLICA By The Fireplace EDT 100ml — a cosy woody amber fragrance with chestnut, smoky woods and vanilla. Maison Margiela REPLICA Bubble Bath EDT 100ml — a comforting clean fragrance with soap bubbles, lavender, coconut milk and white musks. Maison Margiela REPLICA Autumn Vibes EDT 100ml — an earthy woody fragrance with pink pepper, cardamom, cedarwood, moss and fir balsam. Similar Designer Fragrances Narciso Rodriguez Pure Musc EDP 100ml — a clean modern musk with soft florals and cashmeran. Narciso Rodriguez For Her EDP 100ml — a polished floral musk with rose, peach and patchouli. Narciso Rodriguez Fleur Musc EDP 100ml — a brighter floral musk with rose, pink pepper and warm woods. Premium & Niche Alternatives Jo Malone London Wood Sage & Sea Salt Cologne 100ml — an airy mineral fragrance with sea salt, ambrette and aromatic woods. Tom Ford Neroli Portofino EDP 100ml — a luminous citrus-floral fragrance with neroli, orange flower and clean amber. Chanel Allure EDT 100ml — a refined fresh floral fragrance with citrus, rose, jasmine and soft vanilla. Explore More Fragrances Explore our women’s perfumes , unisex fragrances , luxury niche fragrances and complete perfumes and fragrances collection from Gadgets Online NZ. Why Buy From Gadgets Online NZ? New Zealand-owned business operating since 2008. Onehunga, Auckland retail store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Maison Margiela Fragrance: REPLICA Lazy Sunday Morning Collection: REPLICA Memory Evoked: Freshly washed cotton sheets and soft skin warmed by morning light Size: 100ml Concentration: Eau de Toilette Gender: Unisex Fragrance Family: Floral Musk Format: Retail spray bottle Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Maison Margiela REPLICA Lazy Sunday Morning EDT 100ml retail spray bottle Fragrance Care Tips Apply lightly to pulse points such as the neck and wrists. Avoid rubbing the fragrance after application, as this can affect how the scent develops. Store the bottle upright in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
       "source_name": "gadgets-online-shopify-suggest",
       "source_url": "https://www.gadgetsonline.co.nz/products/maison-margiela-replica-lazy-sunday-morning-100ml-edt-unisex",
       "source_price": 179,
@@ -139068,34 +139538,6 @@
           "price": 54.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/108210/2DF_200.jpg"
-        }
-      ]
-    },
-    {
-      "brand": "CS Company NZ Auckland",
-      "name": "Marc Jacobs Daisy Dream Eau De Toilette 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 54.99,
-      "price_per_100ml": 183.3,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/76346/3DF_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/76346/marc-jacobs-daisy-dream-eau-de-toilette-30ml",
-      "source_price": 54.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/76346/marc-jacobs-daisy-dream-eau-de-toilette-30ml",
-          "brand": "CS Company NZ Auckland",
-          "name": "Marc Jacobs Daisy Dream Eau De Toilette 30ml",
-          "size": "30ml",
-          "price": 54.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/76346/3DF_200.jpg"
         }
       ]
     },
@@ -159032,6 +159474,34 @@
       ]
     },
     {
+      "brand": "Narciso",
+      "name": "Narciso Rodriguez Narciso Poudree Eau De Parfum 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 64.99,
+      "price_per_100ml": 216.63,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/145596/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/145596/narciso-rodriguez-narciso-poudree-eau-de-parfum-30ml",
+      "source_price": 64.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/145596/narciso-rodriguez-narciso-poudree-eau-de-parfum-30ml",
+          "brand": "Narciso",
+          "name": "Narciso Rodriguez Narciso Poudree Eau De Parfum 30ml",
+          "size": "30ml",
+          "price": 64.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/145596/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "LOreal Luxe New Zealand Auckland",
       "name": "Yves Saint Laurent Y For Men Eau De Parfum 60ml",
       "size": "60ml",
@@ -163614,6 +164084,34 @@
           "price": 289,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Dolce_GabbanaYourDevotionEDPIntense100ml.jpg?v=1788482002"
+        }
+      ]
+    },
+    {
+      "brand": "Jean",
+      "name": "Jean Paul Gaultier Scandal Le Parfum Her 80ml",
+      "size": "80ml",
+      "size_ml": 80,
+      "price": 179.99,
+      "price_per_100ml": 224.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/156323/3DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/156323/jean-paul-gaultier-scandal-le-parfum-her-80ml",
+      "source_price": 179.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/156323/jean-paul-gaultier-scandal-le-parfum-her-80ml",
+          "brand": "Jean",
+          "name": "Jean Paul Gaultier Scandal Le Parfum Her 80ml",
+          "size": "80ml",
+          "price": 179.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/156323/3DF_200.jpg"
         }
       ]
     },
@@ -176401,6 +176899,34 @@
       ]
     },
     {
+      "brand": "Christian Dior",
+      "name": "Dior Dolce Vita EDT 100ml – Dioriginals",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 259,
+      "price_per_100ml": 259,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/dior-dolce-vita-edt-100ml-dioriginals-bottle.jpg?v=1798423973",
+      "description": "Dior Dolce Vita EDT 100ml — The Radiance of a Dior Original A study in contrasts: the brightness of ripe fruit, the softness of rose and the warmth of gently spiced woods. With Dolce Vita, Dior presents a joyful interpretation of feminine floral perfumery that moves from luminous peach into the richness of vanilla and cedar. The Dioriginals edition revives the spirit of Pierre Bourdon’s original composition through Francis Kurkdjian’s work on the house’s fragrance heritage. For the fragrance enthusiast who appreciates character and craftsmanship alongside everyday elegance, this 100ml retail Eau de Toilette offers the enduring charm of a Dior classic in its new presentation. Scent at a Glance Opening: Peach — ripe, rounded fruit with an inviting brightness. Heart: Rose absolute and vanilla — graceful floral richness and gentle gourmand warmth. Dry-down: Woody accord with cedar accents — soft, textured warmth with a subtle spicy dimension. Heritage & Craftsmanship — A New Chapter for Dolce Vita Created for Dior in 1995 by Pierre Bourdon, Dolce Vita captured the pleasure and refinement of an Italian-inspired way of life. Its combination of fruit, florals and gourmand woods made it distinctive within the house’s feminine fragrance wardrobe. Dior has revisited its archive with the Dioriginals collection, entrusting Francis Kurkdjian with restoring the character of its emblematic compositions. This edition brings Dolce Vita into the current collection, housed in the house’s historic 1948 Oval bottle rather than the familiar round bottle of the earlier retail presentation. The Olfactive Architecture Fragrance family: Fruity Floral Woody | Concentration: Eau de Toilette | Key accords: Fruity, floral, vanilla, gourmand, woody and softly spicy. The Opening — Peach A rounded peach note gives the composition its luminous first impression. Its gentle, ripe sweetness suggests the warmth of sunlit fruit rather than the sharp brightness of a citrus-led opening. The Heart — Rose Absolute & Vanilla Rose absolute lends a rich floral character, while vanilla gives the heart a softer and more comforting gourmand quality. Together they form the bridge between the fruity introduction and the warmer woods beneath. The Base — Woody Accord & Cedar Accents Woods lend a measured structure to the sweetness, with cedar-like spicy nuances adding depth and texture. The dry-down feels warm and composed, balancing the softer floral and gourmand facets. How Dolce Vita Develops on Skin Expect an inviting peach impression that gradually becomes more floral as the rose and vanilla emerge. The deeper woody character grows more noticeable as the composition settles. Individual skin chemistry can bring different facets forward: some wearers may notice the rose and fruit more readily, while others may find the vanilla and gentle spice increasingly prominent. Allow the fragrance to evolve naturally before deciding how it suits you. Who Should Choose Dolce Vita? For those drawn to elegant fruit, rich florals and warmer woods, Dolce Vita offers a distinctive alternative to a purely fresh or straightforward sweet perfume. It suits a longstanding Dior enthusiast exploring the restored Dioriginals collection, a fragrance lover seeking a characterful daytime-to-evening signature, or a customer selecting a considered luxury gift. Although presented as a women’s fragrance, anyone who enjoys this floral woody style can wear it. When to Wear It in New Zealand Autumn & winter: The vanilla and woody warmth suit cool Auckland days and crisp evenings. Spring & summer: Its peach and floral brightness can feel at home in milder spring weather; apply lightly on warmer days. Evening & occasion: An elegant choice for dinner, anniversaries, celebrations or a theatre visit. Daytime: A moderate application suits relaxed lunches, special outings and a refined everyday wardrobe. Longevity, Projection & Sillage The Eau de Toilette is built around a contrast of fruit, florals and warmer woods. Its peach and rose may be more apparent at first, while vanilla and woods provide a softer background as it develops. Actual wear time, projection and sillage depend on skin, application, climate and storage; a concentration label does not guarantee particular performance. Begin with a light application and adjust to your preference and surroundings. Where Dolce Vita Sits in the Dior Collection Why choose Dolce Vita? Its peach, rose, vanilla and cedar-accented woody foundation distinguish it from Dior’s fresher florals and darker amber compositions. For those seeking a radiant, warm floral woody signature with a sense of history, Dolce Vita is a distinctive choice. Already familiar with Dior? Here is how other exceptional interpretations differ: Dior Dune EDT 100ml – Dioriginals — a more airy floral woody interpretation with a marine impression. Dior Poison EDT 100ml — for a darker and more dramatic floral-spicy signature. Dior Hypnotic Poison EDT 100ml — for a richer gourmand style with almond and vanilla warmth. Dior Addict EDP 100ml — for a more enveloping white-floral and vanilla direction. The Bottle & Presentation Set within clear glass, the golden fragrance is presented in Dior’s current 1948 Oval bottle, with a textured oval label, sculptural transparent cap and a finely striated gold-tone collar engraved with the CD monogram. The 100ml format is a considered choice for a signature scent, a Dior collection or an exceptional gift. This is the new Dioriginals presentation, not the earlier round bottle. Supplied brand new in original Dior retail packaging. Why Choose Gadgets Online NZ? Authentic fragrance. Local confidence. Shop with Gadgets Online NZ, a New Zealand-owned retailer established in 2008. Receive your genuine Dior fragrance in original retail packaging, with a GST invoice and local customer support. Choose delivery within New Zealand or pickup, when available, from our physical store at Unit 6, 31 Princes Street, Onehunga, Auckland. Please wait for pickup confirmation before visiting. Explore the Dior fragrance collection or browse our women’s perfumes . Product Details & Fragrance Care House: Christian Dior Fragrance: Dolce Vita — Dioriginals Perfumer: Pierre Bourdon (original 1995 composition); restored by Francis Kurkdjian Family: Fruity Floral Woody Size & format: 100ml Eau de Toilette retail spray Included: One 100ml bottle in original Dior retail packaging. Apply lightly to clean, dry pulse points, such as the neck or wrists. For layering, use an unscented moisturiser so the composition can speak for itself. Allow the perfume to settle naturally; avoid rubbing the skin. Store upright, away from direct sunlight, excessive heat and humidity. Before You Choose Dolce Vita Is this the new Dioriginals Dolce Vita? Yes. This is the current 100ml Eau de Toilette presented in the 1948 Oval bottle, with the oval label and gold-tone monogram collar. It is distinct from the earlier round-bottle retail presentation. Is this exactly the same as the earlier Dolce Vita formula? Dior describes the Dioriginals collection as a restoration of its original fragrance compositions under Francis Kurkdjian. It retains the original’s fruity, floral and woody character, but we do not claim that the ingredient formula is identical to every previous production batch or edition. Is Dolce Vita a good choice for a first Dior fragrance? Choose Dolce Vita if you enjoy ripe fruit, rose, vanilla and warm woods. If you prefer a particularly fresh or airy fragrance, explore a lighter floral style first; if uncertain, consider exploring a sample of the styles you are interested in, where available. Fragrance note: Scent impressions and performance vary by skin chemistry, application, weather and storage. Retail packaging, bottle details and liquid colour can vary slightly with production updates. Authenticity is guaranteed. Discover More Exceptional Fragrances For the fragrance connoisseur building a considered wardrobe, these three distinctive compositions explore different aspects of the floral, gourmand and woody character that defines Dolce Vita. Chanel Allure Sensuelle EDP 100ml — for a more sensual floral-amber profile with warm spice. Parfums de Marly Oriana EDP 75ml — for a lighter, playful fruity gourmand direction. Nishane Hundred Silent Ways X Extrait 100ml — for a multidimensional floral gourmand with a more prominent suede-like depth.",
+      "source_name": "gadgets-online-shopify-suggest",
+      "source_url": "https://www.gadgetsonline.co.nz/products/dior-dolce-vita-edt-100ml-dioriginals",
+      "source_price": 259,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/dior-dolce-vita-edt-100ml-dioriginals",
+          "brand": "Christian Dior",
+          "name": "Dior Dolce Vita EDT 100ml – Dioriginals",
+          "size": "100ml",
+          "price": 259,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/dior-dolce-vita-edt-100ml-dioriginals-bottle.jpg?v=1798423973"
+        }
+      ]
+    },
+    {
       "brand": "Gucci",
       "name": "Gucci Guilty Absolute Pour Femme EDP 50ml",
       "size": "50ml",
@@ -179025,6 +179551,34 @@
           "price": 79.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/products/11777577615390.jpg?v=1662089919"
+        }
+      ]
+    },
+    {
+      "brand": "Paco Rabanne",
+      "name": "Paco Rabanne Lady Million Eau De Parfum 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 79.99,
+      "price_per_100ml": 266.63,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/61290/3DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/61290/paco-rabanne-lady-million-eau-de-parfum-30ml",
+      "source_price": 79.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/61290/paco-rabanne-lady-million-eau-de-parfum-30ml",
+          "brand": "Paco Rabanne",
+          "name": "Paco Rabanne Lady Million Eau De Parfum 30ml",
+          "size": "30ml",
+          "price": 79.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/61290/3DF_200.jpg"
         }
       ]
     },
@@ -190085,7 +190639,7 @@
       "price_per_100ml": 299.98,
       "currency": "NZD",
       "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/142329/F2D_200.jpg",
-      "description": "Burberry Goddess Parfum 50ml for Women Burberry Goddess Parfum 50ml for Women is a rich aromatic gourmand leather Parfum with lavender, raspberry, vanilla and leather. It gives the Goddess fragrance line a deeper, smoother and more textured finish while keeping warm vanilla at the centre. This 50ml Parfum is ideal for women who enjoy richer vanilla fragrances with aromatic lavender, fruity raspberry and a smooth leather dry-down. It suits evenings, cooler weather, autumn, winter, gifting and customers who want the strongest Goddess profile in a practical 50ml size. Buy Burberry perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Lavender and raspberry. Heart Note: Vanilla. Base Note: Leather. Scent Profile Burberry Goddess Parfum opens with lavender and raspberry for an aromatic, fruity and slightly brighter introduction. Vanilla adds warm gourmand smoothness, while leather gives the dry-down a richer, more textured and more powerful finish. Who Is It For? This Burberry women’s fragrance is ideal for customers who enjoy vanilla perfumes with more depth, texture and confidence. It is a strong choice for women who like lavender, raspberry, smooth leather and richer designer Parfum styles. When to Wear Daytime: Cooler daytime wear, polished weekends and richer fragrance styling. Evening: Dinners, date nights, celebrations, events and confident evening wear. Season: Best suited to autumn, winter and cooler New Zealand evenings. Occasion: A premium gifting choice for customers who enjoy richer vanilla and leather perfumes. Longevity & Sillage As a Parfum, Burberry Goddess Parfum is designed to feel richer, smoother and more concentrated than lighter formats. Longevity and projection can vary depending on skin chemistry, application, weather and storage conditions. More Burberry Goddess Fragrances to Explore Burberry Goddess Parfum 100ml — the same Goddess Parfum profile in the larger 100ml size. Burberry Goddess EDP 50ml — the original Goddess Eau de Parfum with lavender, cacao, ginger and vanilla. Burberry Goddess EDP Intense 50ml — a rich vanilla and patchouli interpretation. Burberry Goddess EDP 50ml 2pc Gift Set — a gift-ready Goddess option with fragrance and body lotion. Similar Designer Fragrances Billie Eilish EDP 100ml — a warm amber vanilla celebrity fragrance with sweet gourmand appeal. Carolina Herrera Good Girl Very Elixir EDP 80ml — a deeper sweet floral designer fragrance with cherry, almond, rose, vanilla and cocoa warmth. Coach Gold Parfum 90ml — a warm amber vanilla designer fragrance with fruit, vanilla, almond blossom and amber. Premium & Niche Alternatives Roja Parfums Amber Aoud Parfum 100ml — a luxury amber fragrance for customers wanting richer warmth and depth. Bond No. 9 Tribeca EDP 100ml — a premium amber vanilla gourmand with cacao, hazelnut, caramel, jasmine, cedar and ambroxan. Creed Centaurus EDP 50ml — a premium amber spicy fragrance with cardamom, cinnamon, sandalwood, jasmine, benzoin and bourbon vanilla. Explore More Fragrances Browse more Burberry perfumes , women’s perfumes , perfume gift sets and perfumes and fragrances from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Burberry Fragrance: Goddess Parfum Size: 50ml Concentration: Parfum Gender: Women Fragrance Family: Aromatic Gourmand Leather Format: Spray Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Burberry Goddess Parfum 50ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
+      "description": "Burberry Goddess is a story of self-discovery found through confidence, strength and kindness. In this new chapter, Emma Mackey now radiates the power within, creating an intense magnetism that captivates those around her. Inspired by the shades of a radiant sunset, Burberry Goddess Parfum is housed in a refillable bronzed square bottle. Its elegant light brown packaging with a gold label is inspired by Burberry’s signature gabardine fabric. The refill to this Burberry perfume is sold separately. At the top of the fragrance, a vibrant raspberry accord complements the radiant lavender essence from Burberry Goddess Eau de Parfum. The signature trio of vanilla extracts unveils its richness at the heart, while a suede leather accord brings more warmth, texture and sensuality to the gourmand vanilla base of this powerful scent.",
       "source_name": "chemist-warehouse-search-suggest",
       "source_url": "https://www.chemistwarehouse.co.nz/buy/142329/burberry-goddess-eau-de-parfum-50ml",
       "source_price": 149.99,
@@ -190380,6 +190934,34 @@
           "price": 299.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/171039/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Jo",
+      "name": "Jo Malone Oud & Bergamont Cologne Intense 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 299.99,
+      "price_per_100ml": 299.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/142418/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/142418/jo-malone-oud-bergamont-cologne-intense-100ml",
+      "source_price": 299.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/142418/jo-malone-oud-bergamont-cologne-intense-100ml",
+          "brand": "Jo",
+          "name": "Jo Malone Oud & Bergamont Cologne Intense 100ml",
+          "size": "100ml",
+          "price": 299.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/142418/F2D_200.jpg"
         }
       ]
     },
@@ -195197,6 +195779,34 @@
           "price": 159.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/30276e8f-d63a-424e-8e67-97b25529886c.jpg?v=1783457832"
+        }
+      ]
+    },
+    {
+      "brand": "LOreal Luxe New Zealand Auckland",
+      "name": "Yves Saint Laurent Libre Eau De Parfum 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 159.99,
+      "price_per_100ml": 319.98,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/101415/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/101415/yves-saint-laurent-libre-eau-de-parfum-50ml",
+      "source_price": 159.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/101415/yves-saint-laurent-libre-eau-de-parfum-50ml",
+          "brand": "LOreal Luxe New Zealand Auckland",
+          "name": "Yves Saint Laurent Libre Eau De Parfum 50ml",
+          "size": "50ml",
+          "price": 159.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/101415/F2D_200.jpg"
         }
       ]
     },
@@ -207810,6 +208420,34 @@
           "price": 109.99,
           "currency": "NZD",
           "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/92192/F2D_200.jpg"
+        }
+      ]
+    },
+    {
+      "brand": "Jo",
+      "name": "Jo Malone Pomegranate Noir Eau De Cologne 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 109.99,
+      "price_per_100ml": 366.63,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/171037/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/171037/jo-malone-pomegranate-noir-eau-de-cologne-30ml",
+      "source_price": 109.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/171037/jo-malone-pomegranate-noir-eau-de-cologne-30ml",
+          "brand": "Jo",
+          "name": "Jo Malone Pomegranate Noir Eau De Cologne 30ml",
+          "size": "30ml",
+          "price": 109.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/171037/F2D_200.jpg"
         }
       ]
     },
@@ -235753,6 +236391,34 @@
       ]
     },
     {
+      "brand": "BDK Parfums",
+      "name": "BDK Rouge Smoking 100ml EDP",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 538,
+      "price_per_100ml": 538,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0161/2974/files/206-Large.jpg?v=1798422356",
+      "description": "MORE BDK PARFUMS IN-STORES At nightfall, the sky becomes misty letting the red light of the mill glimpsing through the window. The horns sound and the spirit of celebration comes to the city. In front of her mirror, she’s getting ready and doing her makeup. It’s time for beauty to go on stage. She goes toward her wardrobe, inspired by that tuxedo that will enhance her bodylines. It is the Parisian glam, she knows it well, the trends too. Her bohemian style and erotic energy leaves indelible footprints on the streets. She is Pigalle, beautiful and mysterious… Olfactive Pyramid Top notes: Pink berries, Bergamot, Cherry Heart notes: Vanilla, Heliotrope Base notes: Cashmeran, White musk, Ambroxan, Tonka bean, Cistus labdanum.",
+      "source_name": "world-shopify-suggest",
+      "source_url": "https://worldbrand.co.nz/products/bdk-rouge-smoking-100ml-edp",
+      "source_price": 538,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "world",
+          "source_name": "world-shopify-suggest",
+          "source_url": "https://worldbrand.co.nz/products/bdk-rouge-smoking-100ml-edp",
+          "brand": "BDK Parfums",
+          "name": "BDK Rouge Smoking 100ml EDP",
+          "size": "100ml",
+          "price": 538,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0161/2974/files/206-Large.jpg?v=1798422356"
+        }
+      ]
+    },
+    {
       "brand": "Bond No. 9",
       "name": "Bond No. 9 The Scent Of Peace For Him EDP 100ml",
       "size": "100ml",
@@ -249654,10 +250320,6 @@
     }
   ],
   "errors": [
-    {
-      "retailer_slug": "chemist-warehouse-nz",
-      "error": "chemist-warehouse-nz returned no usable product responses. Last error: HTTP 403 from www.chemistwarehouse.co.nz"
-    },
     {
       "retailer_slug": "the-warehouse",
       "error": "Client error '403 Forbidden' for url 'https://www.thewarehouse.co.nz/c/health-beauty/fragrances?sr=perfume&sz=48'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
