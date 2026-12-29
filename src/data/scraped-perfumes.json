@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T10:54:47.135Z",
+  "generated_at": "2026-12-29T10:29:42.049Z",
   "count": 5532,
   "cheapest": {
     "brand": "VV Love",
@@ -179924,7 +179924,7 @@
       "price_per_100ml": 267,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20044783-0.jpg?v=1796765627",
-      "description": "Contains: Amarige 100ml EDT &amp; Travel Spray 12.5ml",
+      "description": "Contains: Amarige 100ml EDT & Travel Spray 12.5ml",
       "source_name": "life-pharmacy-shopify-suggest",
       "source_url": "https://www.lifepharmacy.co.nz/products/givenchy-amarige-edt-100ml-set-2pcs",
       "source_price": 267,
@@ -190639,7 +190639,7 @@
       "price_per_100ml": 299.98,
       "currency": "NZD",
       "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/142329/F2D_200.jpg",
-      "description": "Burberry Goddess is a story of self-discovery found through confidence, strength and kindness. In this new chapter, Emma Mackey now radiates the power within, creating an intense magnetism that captivates those around her. Inspired by the shades of a radiant sunset, Burberry Goddess Parfum is housed in a refillable bronzed square bottle. Its elegant light brown packaging with a gold label is inspired by Burberry’s signature gabardine fabric. The refill to this Burberry perfume is sold separately. At the top of the fragrance, a vibrant raspberry accord complements the radiant lavender essence from Burberry Goddess Eau de Parfum. The signature trio of vanilla extracts unveils its richness at the heart, while a suede leather accord brings more warmth, texture and sensuality to the gourmand vanilla base of this powerful scent.",
+      "description": "Burberry Goddess Parfum 50ml for Women Burberry Goddess Parfum 50ml for Women is a rich aromatic gourmand leather Parfum with lavender, raspberry, vanilla and leather. It gives the Goddess fragrance line a deeper, smoother and more textured finish while keeping warm vanilla at the centre. This 50ml Parfum is ideal for women who enjoy richer vanilla fragrances with aromatic lavender, fruity raspberry and a smooth leather dry-down. It suits evenings, cooler weather, autumn, winter, gifting and customers who want the strongest Goddess profile in a practical 50ml size. Buy Burberry perfumes from Gadgets Online NZ, a NZ-owned business since 2008 with our Onehunga, Auckland store, NZ-wide delivery, Auckland pickup when available and GST invoice supplied. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Notes: Lavender and raspberry. Heart Note: Vanilla. Base Note: Leather. Scent Profile Burberry Goddess Parfum opens with lavender and raspberry for an aromatic, fruity and slightly brighter introduction. Vanilla adds warm gourmand smoothness, while leather gives the dry-down a richer, more textured and more powerful finish. Who Is It For? This Burberry women’s fragrance is ideal for customers who enjoy vanilla perfumes with more depth, texture and confidence. It is a strong choice for women who like lavender, raspberry, smooth leather and richer designer Parfum styles. When to Wear Daytime: Cooler daytime wear, polished weekends and richer fragrance styling. Evening: Dinners, date nights, celebrations, events and confident evening wear. Season: Best suited to autumn, winter and cooler New Zealand evenings. Occasion: A premium gifting choice for customers who enjoy richer vanilla and leather perfumes. Longevity & Sillage As a Parfum, Burberry Goddess Parfum is designed to feel richer, smoother and more concentrated than lighter formats. Longevity and projection can vary depending on skin chemistry, application, weather and storage conditions. More Burberry Goddess Fragrances to Explore Burberry Goddess Parfum 100ml — the same Goddess Parfum profile in the larger 100ml size. Burberry Goddess EDP 50ml — the original Goddess Eau de Parfum with lavender, cacao, ginger and vanilla. Burberry Goddess EDP Intense 50ml — a rich vanilla and patchouli interpretation. Burberry Goddess EDP 50ml 2pc Gift Set — a gift-ready Goddess option with fragrance and body lotion. Similar Designer Fragrances Billie Eilish EDP 100ml — a warm amber vanilla celebrity fragrance with sweet gourmand appeal. Carolina Herrera Good Girl Very Elixir EDP 80ml — a deeper sweet floral designer fragrance with cherry, almond, rose, vanilla and cocoa warmth. Coach Gold Parfum 90ml — a warm amber vanilla designer fragrance with fruit, vanilla, almond blossom and amber. Premium & Niche Alternatives Roja Parfums Amber Aoud Parfum 100ml — a luxury amber fragrance for customers wanting richer warmth and depth. Bond No. 9 Tribeca EDP 100ml — a premium amber vanilla gourmand with cacao, hazelnut, caramel, jasmine, cedar and ambroxan. Creed Centaurus EDP 50ml — a premium amber spicy fragrance with cardamom, cinnamon, sandalwood, jasmine, benzoin and bourbon vanilla. Explore More Fragrances Browse more Burberry perfumes , women’s perfumes , perfume gift sets and perfumes and fragrances from Gadgets Online NZ. Why Buy From Gadgets Online NZ? NZ-owned business since 2008. Onehunga, Auckland store support. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Burberry Fragrance: Goddess Parfum Size: 50ml Concentration: Parfum Gender: Women Fragrance Family: Aromatic Gourmand Leather Format: Spray Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Burberry Goddess Parfum 50ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists. Avoid rubbing after spraying, as this can affect how the scent develops. Store in a cool, dry place away from direct sunlight, heat and humidity. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
       "source_name": "chemist-warehouse-search-suggest",
       "source_url": "https://www.chemistwarehouse.co.nz/buy/142329/burberry-goddess-eau-de-parfum-50ml",
       "source_price": 149.99,
@@ -250320,6 +250320,10 @@
     }
   ],
   "errors": [
+    {
+      "retailer_slug": "chemist-warehouse-nz",
+      "error": "chemist-warehouse-nz returned no usable product responses. Last error: HTTP 403 from www.chemistwarehouse.co.nz"
+    },
     {
       "retailer_slug": "the-warehouse",
       "error": "Client error '403 Forbidden' for url 'https://www.thewarehouse.co.nz/c/health-beauty/fragrances?sr=perfume&sz=48'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
