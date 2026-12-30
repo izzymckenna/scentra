@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T10:29:42.049Z",
-  "count": 5532,
+  "generated_at": "2026-12-30T10:21:58.186Z",
+  "count": 5538,
   "cheapest": {
     "brand": "VV Love",
     "name": "VV Love Crimson Bloom Body Mist 250ml",
@@ -37083,6 +37083,34 @@
       ]
     },
     {
+      "brand": "CS Company NZ Auckland",
+      "name": "Calvin Klein Obsession For Men Eau De Toilette 125ml",
+      "size": "125ml",
+      "size_ml": 125,
+      "price": 54.99,
+      "price_per_100ml": 43.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/52554/2DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/52554/calvin-klein-obsession-for-men-eau-de-toilette-125ml",
+      "source_price": 54.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/52554/calvin-klein-obsession-for-men-eau-de-toilette-125ml",
+          "brand": "CS Company NZ Auckland",
+          "name": "Calvin Klein Obsession For Men Eau De Toilette 125ml",
+          "size": "125ml",
+          "price": 54.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/52554/2DF_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "David Beckham",
       "name": "David Beckham Instinct EDT 75ml",
       "size": "75ml",
@@ -47831,7 +47859,7 @@
       "source_name": "gadgets-online-shopify-suggest",
       "source_url": "https://www.gadgetsonline.co.nz/products/guess-bella-vita-rosa-edt-100ml-for-women",
       "source_price": 59,
-      "source_count": 15,
+      "source_count": 16,
       "sources": [
         {
           "retailer_slug": "gadgets-online",
@@ -47887,6 +47915,17 @@
           "price": 63,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Guess-Bella-Vita-Rosa-EDT-100ml-for-Women-85715333049.jpg?v=1781827774"
+        },
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/116255/guess-bella-vita-rosa-eau-de-toilette-100ml",
+          "brand": "Guess",
+          "name": "Guess Bella Vita Rosa Eau De Toilette 100ml",
+          "size": "100ml",
+          "price": 64.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/116255/F2D_200.jpg"
         },
         {
           "retailer_slug": "life-pharmacy",
@@ -65035,6 +65074,34 @@
           "price": 69.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/bugatti-dynamic-move-black.png?v=1797213804"
+        }
+      ]
+    },
+    {
+      "brand": "Burberry",
+      "name": "Burberry Brit Sheer For Her Eau De Toilette 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 69.99,
+      "price_per_100ml": 69.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/67129/2DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/67129/burberry-brit-sheer-for-her-eau-de-toilette-100ml",
+      "source_price": 69.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/67129/burberry-brit-sheer-for-her-eau-de-toilette-100ml",
+          "brand": "Burberry",
+          "name": "Burberry Brit Sheer For Her Eau De Toilette 100ml",
+          "size": "100ml",
+          "price": 69.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/67129/2DF_200.jpg"
         }
       ]
     },
@@ -87221,6 +87288,34 @@
       ]
     },
     {
+      "brand": "Dolce",
+      "name": "Dolce & Gabbana For Men Light Blue Pour Homme Eau De Toilette 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 89.99,
+      "price_per_100ml": 89.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/157500/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/157500/dolce-gabbana-for-men-light-blue-pour-homme-eau-de-toilette-100ml",
+      "source_price": 89.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/157500/dolce-gabbana-for-men-light-blue-pour-homme-eau-de-toilette-100ml",
+          "brand": "Dolce",
+          "name": "Dolce & Gabbana For Men Light Blue Pour Homme Eau De Toilette 100ml",
+          "size": "100ml",
+          "price": 89.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/157500/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Delta Goodrem",
       "name": "Delta By Delta Goodrem EDP 30ml for Women",
       "size": "30ml",
@@ -94934,7 +95029,7 @@
       "source_name": "bargain-chemist-shopify-suggest",
       "source_url": "https://www.bargainchemist.co.nz/products/marcj-perfect-edt-100ml?_pos=3&_psq=Marc+Jacobs&_psid=dc858f994&_ss=e",
       "source_price": 99.99,
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
         {
           "retailer_slug": "bargain-chemist",
@@ -94944,6 +95039,17 @@
           "name": "Marc Jacobs Perfect EDT 100ml",
           "size": "100ml",
           "price": 99.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/marc-jacobs-perfect-100ml-edt_675x675_4e95b037-358e-424f-aadb-50abba3d81ce.webp?v=1757283917"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/marc-jacobs-perfect-edt-100ml",
+          "brand": "Marc Jacobs",
+          "name": "Marc Jacobs Perfect EDT 100ml",
+          "size": "100ml",
+          "price": 169.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/marc-jacobs-perfect-100ml-edt_675x675_4e95b037-358e-424f-aadb-50abba3d81ce.webp?v=1757283917"
         }
@@ -96128,11 +96234,11 @@
       "price_per_100ml": 104,
       "currency": "NZD",
       "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/products/Mont-Blanc-Explorer-Platinum-EDP-100ml-for-Men.jpg?v=1781826612",
-      "description": "Montblanc Explorer Platinum EDP 100ml for Men Montblanc Explorer Platinum EDP 100ml for Men is a cool woody-aromatic fragrance centred on green violet leaf, aromatic clary sage and dry cedarwood. The opening feels crisp, leafy and slightly mineral before the herbal heart adds texture and the cedar base provides a clean, grounded finish. The 100ml Eau de Parfum is a practical full-size format for regular work, travel, weekends and smart-casual wear. Its streamlined green-aromatic structure gives it a contemporary character without relying on heavy sweetness, dense spice or gourmand warmth. Buy Montblanc fragrances from Gadgets Online NZ, a New Zealand-owned retailer operating since 2008. Shop online with NZ-wide delivery or visit our physical retail store in Mount Eden, Auckland, with Auckland pickup available when stock and order status allow. This product is supplied in brand-new original retail packaging unless otherwise stated. Fragrance Notes Top Note: Violet leaf. Heart Note: Clary sage. Base Note: Cedarwood. Scent Profile Violet leaf creates a cool green opening with a slightly watery and mineral impression rather than conventional citrus sweetness. Clary sage develops through the heart, adding aromatic depth and a clean herbal character that gives Explorer Platinum its outdoors-inspired personality. Cedarwood forms the base with a dry, smooth and structured woody trail. The finished scent is crisp, modern and understated, balancing fresh greenery with aromatic herbs and clean woods for customers who prefer a controlled and versatile fragrance. Who Is It For? This Montblanc men’s perfume is recommended for customers who enjoy violet leaf, aromatic sage and dry cedarwood. It suits office wearers, travellers and customers seeking a modern green woody signature scent that feels polished without becoming loud or strongly sweet. The 100ml format is designed for regular use and provides enough volume for frequent application. Fragrance preferences are personal, and anyone who enjoys this cool green and cedar-led profile can wear it; the men’s positioning reflects the brand presentation and common customer search intent. When to Wear Daytime: Work, meetings, study, travel, errands and smart-casual activities. Evening: Relaxed dinners and understated social occasions. Season: Particularly suited to spring, autumn and mild New Zealand weather. Occasion: Regular everyday wear, signature-scent use, fragrance rotation and gifting. Longevity & Sillage Explorer Platinum is designed to deliver a fresh violet-leaf opening followed by an aromatic sage heart and a drier cedarwood trail. Its Eau de Parfum concentration supports a noticeable presence while the clean structure remains suitable for office and everyday use. Longevity and sillage vary with skin chemistry, spray count, clothing, weather, activity, application area and storage. Applying to moisturised skin or clothing may change performance, but individual results cannot be guaranteed. More Montblanc Explorer Fragrances to Explore Montblanc Explorer Platinum EDP 60ml — the same fragrance in a compact format for travel, gifting or rotation. Montblanc Explorer Ultra Blue EDP 100ml — a brighter citrus, marine and patchouli direction with a fresher aquatic identity. Montblanc Explorer EDP 100ml — a drier bergamot, vetiver, leather and cedarwood interpretation with greater leathery depth. Similar Designer Fragrances Versace Pour Homme EDT 100ml — a brighter citrus-aromatic fragrance with neroli, clean florals and woods. Giorgio Armani Acqua di Giò EDT 100ml — a more distinctly marine citrus fragrance with herbs, florals and woods. Narciso Rodriguez Bleu Noir EDT 100ml — cardamom, nutmeg, musk and woods provide a smoother understated aromatic option. Premium & Niche Alternatives Tom Ford Grey Vetiver EDP 100ml — grapefruit, spice and refined vetiver create a drier and more tailored premium direction. Creed Silver Mountain Water EDP 50ml — a cool niche citrus-aromatic musk fragrance with a distinctive mineral and tea-like character. Dior Homme Cologne 75ml — a minimalist premium citrus-musk fragrance for customers seeking an even cleaner and lighter style. Explore More Fragrances Browse more Montblanc perfumes , men’s perfumes , perfumes and fragrances and Montblanc gift sets from Gadgets Online NZ. Why Buy From Gadgets Online NZ? New Zealand-owned retailer operating since 2008. Physical retail store in Mount Eden, Auckland. NZ-wide delivery available. Auckland pickup available when stock and order status allow. GST invoice supplied. Brand-new original retail packaging unless otherwise stated. Product Details Brand: Montblanc Fragrance: Explorer Platinum Size: 100ml Concentration: Eau de Parfum Gender: Men Fragrance Family: Woody Aromatic Format: Spray Packaging: Brand-new original retail packaging unless otherwise stated What’s Included: One Montblanc Explorer Platinum EDP 100ml retail spray bottle Fragrance Care Tips Apply to pulse points such as the neck and wrists, beginning with a lighter application and adjusting only when needed. Avoid rubbing after spraying, as friction can affect how the violet-leaf opening and cedarwood dry-down develop. Store the bottle upright in a cool, dry place away from direct sunlight, heat, humidity and temperature fluctuations. Disclaimer: Fragrance performance, longevity, scent impression and recommendations can vary depending on body chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality, performance or authenticity.",
+      "description": null,
       "source_name": "gadgets-online-shopify-suggest",
       "source_url": "https://www.gadgetsonline.co.nz/products/mont-blanc-explorer-platinum-edp-100ml-for-men?_pos=7&_psq=Montblanc&_psid=963044dae&_ss=e",
       "source_price": 104,
-      "source_count": 1,
+      "source_count": 2,
       "sources": [
         {
           "retailer_slug": "gadgets-online",
@@ -96144,6 +96250,17 @@
           "price": 104,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/products/Mont-Blanc-Explorer-Platinum-EDP-100ml-for-Men.jpg?v=1781826612"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/montblanc-explorer-platinum-edp-100ml",
+          "brand": "Mont Blanc",
+          "name": "Montblanc Explorer Platinum EDP 100ml",
+          "size": "100ml",
+          "price": 109.99,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/mont-blanc-explorer-platinum_675x675_622a2d8e-4fb2-4b2d-918f-1d84712c8a82.webp?v=1757283861"
         }
       ]
     },
@@ -113150,6 +113267,34 @@
       ]
     },
     {
+      "brand": "Jimmy Choo",
+      "name": "Jimmy Choo I Want Choo Forever Eau De Parfum 40ml",
+      "size": "40ml",
+      "size_ml": 40,
+      "price": 54.99,
+      "price_per_100ml": 137.48,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/137410/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/137410/jimmy-choo-i-want-choo-forever-eau-de-parfum-40ml",
+      "source_price": 54.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/137410/jimmy-choo-i-want-choo-forever-eau-de-parfum-40ml",
+          "brand": "Jimmy Choo",
+          "name": "Jimmy Choo I Want Choo Forever Eau De Parfum 40ml",
+          "size": "40ml",
+          "price": 54.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/137410/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Afnan",
       "name": "Edict Amberthyme by Afnan 80ml EDP",
       "size": "80ml",
@@ -114433,6 +114578,34 @@
           "price": 87.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/dolce-gabbana-dolce-rose-edt-perfume-cologne-464321.webp?v=1757287911"
+        }
+      ]
+    },
+    {
+      "brand": "CS Company NZ Auckland",
+      "name": "Marc Jacobs Daisy Eau De Toilette 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 69.99,
+      "price_per_100ml": 139.98,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57813/2DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/57813/marc-jacobs-daisy-eau-de-toilette-50ml",
+      "source_price": 69.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/57813/marc-jacobs-daisy-eau-de-toilette-50ml",
+          "brand": "CS Company NZ Auckland",
+          "name": "Marc Jacobs Daisy Eau De Toilette 50ml",
+          "size": "50ml",
+          "price": 69.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57813/2DF_200.jpg"
         }
       ]
     },
@@ -125336,34 +125509,6 @@
           "price": 199,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Ralph-Lauren-Polo-67-EDP-125ml-for-Men-3605972975850.jpg?v=1781827760"
-        }
-      ]
-    },
-    {
-      "brand": "CS Company NZ Auckland",
-      "name": "Marc Jacobs Daisy Eau De Toilette 50ml",
-      "size": "50ml",
-      "size_ml": 50,
-      "price": 79.99,
-      "price_per_100ml": 159.98,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57813/2DF_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/57813/marc-jacobs-daisy-eau-de-toilette-50ml",
-      "source_price": 79.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/57813/marc-jacobs-daisy-eau-de-toilette-50ml",
-          "brand": "CS Company NZ Auckland",
-          "name": "Marc Jacobs Daisy Eau De Toilette 50ml",
-          "size": "50ml",
-          "price": 79.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/57813/2DF_200.jpg"
         }
       ]
     },
@@ -136366,6 +136511,34 @@
       ]
     },
     {
+      "brand": "Dolce & Gabbana",
+      "name": "Dolce & Gabbana For Women The One Eau De Parfum 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 89.99,
+      "price_per_100ml": 179.98,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/53711/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/53711/dolce-gabbana-for-women-the-one-eau-de-parfum-50ml",
+      "source_price": 89.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/53711/dolce-gabbana-for-women-the-one-eau-de-parfum-50ml",
+          "brand": "Dolce & Gabbana",
+          "name": "Dolce & Gabbana For Women The One Eau De Parfum 50ml",
+          "size": "50ml",
+          "price": 89.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/53711/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Paco Rabanne",
       "name": "Paco Rabanne Invictus Victory EDP 100ml",
       "size": "100ml",
@@ -138195,6 +138368,34 @@
           "price": 179.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0259/7733/files/carolina-212-parfum-men.png?v=1797299037"
+        }
+      ]
+    },
+    {
+      "brand": "Jean",
+      "name": "Jean Paul Gaultier La Belle Eau De Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 179.99,
+      "price_per_100ml": 179.99,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/160748/3DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/160748/jean-paul-gaultier-la-belle-eau-de-parfum-100ml",
+      "source_price": 179.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/160748/jean-paul-gaultier-la-belle-eau-de-parfum-100ml",
+          "brand": "Jean",
+          "name": "Jean Paul Gaultier La Belle Eau De Parfum 100ml",
+          "size": "100ml",
+          "price": 179.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/160748/3DF_200.jpg"
         }
       ]
     },
@@ -151025,6 +151226,34 @@
       ]
     },
     {
+      "brand": "CS Company NZ Auckland",
+      "name": "Marc Jacobs Daisy Love Eau De Toilette 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 59.99,
+      "price_per_100ml": 199.97,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/99969/3DF_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/99969/marc-jacobs-daisy-love-eau-de-toilette-30ml",
+      "source_price": 59.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/99969/marc-jacobs-daisy-love-eau-de-toilette-30ml",
+          "brand": "CS Company NZ Auckland",
+          "name": "Marc Jacobs Daisy Love Eau De Toilette 30ml",
+          "size": "30ml",
+          "price": 59.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/99969/3DF_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Calvin Klein",
       "name": "Calvin Klein Women EDP 50ml",
       "size": "50ml",
@@ -152103,6 +152332,78 @@
           "price": 99.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/miu-miu-fleur-dargent-edp-absolue-perfume-for-her-138173.webp?v=1757287537"
+        }
+      ]
+    },
+    {
+      "brand": "Hugo Boss",
+      "name": "Hugo Boss The Scent For Her Le Parfum 50ml",
+      "size": "50ml",
+      "size_ml": 50,
+      "price": 99.99,
+      "price_per_100ml": 199.98,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/82854/2DF_200.jpg",
+      "description": "Feel the power of attraction pull you in with BOSS The Scent Parfum for Her, a rich, highly sensual fragrance that captures the ultimate attraction of a power couple impossible to resist. Uniting powerful contrasts, this ambery-floral-woody fragrance is a full-bodied interpretation of the original BOSS The Scent that creates an all-consuming, sensual force. It opens with an overdose of addictive Orange Blossom, played against the enveloping warmth of Vetiver. The heated tension is further heightened by airy, textured Akigalawood, weaving through the base in an head-turning embrace that ignites the senses. BOSS The Scent Parfum for Her reinvents empowering sensuality in a striking bottle embellished by the oversize BOSS logo on light-taupe lacquered glass and a Double-B monogrammed rose-gold cap. Capturing the spotlight, its multi-faceted shape reflects the sensorial showdown within this provocative scent, while echoing the many sides of a power couple.",
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/82854/hugo-boss-the-scent-for-her-eau-de-parfum-50ml",
+      "source_price": 99.99,
+      "source_count": 5,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/82854/hugo-boss-the-scent-for-her-eau-de-parfum-50ml",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss The Scent For Her Eau De Parfum 50ml",
+          "size": "50ml",
+          "price": 99.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/82854/2DF_200.jpg"
+        },
+        {
+          "retailer_slug": "unichem",
+          "source_name": "unichem-shopify-suggest",
+          "source_url": "https://www.unichem.co.nz/products/hugo-boss-the-scent-for-her-edp-50ml",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss The Scent For Her EDP 50ml",
+          "size": "50ml",
+          "price": 165,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0642/9949/9707/files/gxh_11276546-0.jpg?v=1758675642"
+        },
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-the-scent-for-him-le-parfum-50ml",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss The Scent For Him Le Parfum 50ml",
+          "size": "50ml",
+          "price": 182,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20035664-0.jpg?v=1748987005"
+        },
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-the-scent-for-her-edp-50ml-1",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss The Scent For Her EDP 50ml",
+          "size": "50ml",
+          "price": 182,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20035662-0.jpg?v=1748987009"
+        },
+        {
+          "retailer_slug": "life-pharmacy",
+          "source_name": "life-pharmacy-shopify-suggest",
+          "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-the-scent-for-her-le-parfum-50ml",
+          "brand": "Hugo Boss",
+          "name": "Hugo Boss The Scent For Her Le Parfum 50ml",
+          "size": "50ml",
+          "price": 205,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20035666-0.jpg?v=1779399671"
         }
       ]
     },
@@ -167652,34 +167953,6 @@
           "price": 136,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20035104-0.jpg?v=1779399792"
-        }
-      ]
-    },
-    {
-      "brand": "CS Company NZ Auckland",
-      "name": "Marc Jacobs Daisy Love Eau De Toilette 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 69.99,
-      "price_per_100ml": 233.3,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/99969/3DF_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/99969/marc-jacobs-daisy-love-eau-de-toilette-30ml",
-      "source_price": 69.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/99969/marc-jacobs-daisy-love-eau-de-toilette-30ml",
-          "brand": "CS Company NZ Auckland",
-          "name": "Marc Jacobs Daisy Love Eau De Toilette 30ml",
-          "size": "30ml",
-          "price": 69.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/99969/3DF_200.jpg"
         }
       ]
     },
@@ -199061,67 +199334,6 @@
       ]
     },
     {
-      "brand": "Hugo Boss",
-      "name": "Hugo Boss The Scent For Her Le Parfum 50ml",
-      "size": "50ml",
-      "size_ml": 50,
-      "price": 165,
-      "price_per_100ml": 330,
-      "currency": "NZD",
-      "image_url": "https://cdn.shopify.com/s/files/1/0642/9949/9707/files/gxh_11276546-0.jpg?v=1758675642",
-      "description": "Feel the power of attraction pull you in with BOSS The Scent Parfum for Her, a rich, highly sensual fragrance that captures the ultimate attraction of a power couple impossible to resist. Uniting powerful contrasts, this ambery-floral-woody fragrance is a full-bodied interpretation of the original BOSS The Scent that creates an all-consuming, sensual force. It opens with an overdose of addictive Orange Blossom, played against the enveloping warmth of Vetiver. The heated tension is further heightened by airy, textured Akigalawood, weaving through the base in an head-turning embrace that ignites the senses. BOSS The Scent Parfum for Her reinvents empowering sensuality in a striking bottle embellished by the oversize BOSS logo on light-taupe lacquered glass and a Double-B monogrammed rose-gold cap. Capturing the spotlight, its multi-faceted shape reflects the sensorial showdown within this provocative scent, while echoing the many sides of a power couple.",
-      "source_name": "unichem-shopify-suggest",
-      "source_url": "https://www.unichem.co.nz/products/hugo-boss-the-scent-for-her-edp-50ml",
-      "source_price": 165,
-      "source_count": 4,
-      "sources": [
-        {
-          "retailer_slug": "unichem",
-          "source_name": "unichem-shopify-suggest",
-          "source_url": "https://www.unichem.co.nz/products/hugo-boss-the-scent-for-her-edp-50ml",
-          "brand": "Hugo Boss",
-          "name": "Hugo Boss The Scent For Her EDP 50ml",
-          "size": "50ml",
-          "price": 165,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0642/9949/9707/files/gxh_11276546-0.jpg?v=1758675642"
-        },
-        {
-          "retailer_slug": "life-pharmacy",
-          "source_name": "life-pharmacy-shopify-suggest",
-          "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-the-scent-for-him-le-parfum-50ml",
-          "brand": "Hugo Boss",
-          "name": "Hugo Boss The Scent For Him Le Parfum 50ml",
-          "size": "50ml",
-          "price": 182,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20035664-0.jpg?v=1748987005"
-        },
-        {
-          "retailer_slug": "life-pharmacy",
-          "source_name": "life-pharmacy-shopify-suggest",
-          "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-the-scent-for-her-edp-50ml-1",
-          "brand": "Hugo Boss",
-          "name": "Hugo Boss The Scent For Her EDP 50ml",
-          "size": "50ml",
-          "price": 182,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20035662-0.jpg?v=1748987009"
-        },
-        {
-          "retailer_slug": "life-pharmacy",
-          "source_name": "life-pharmacy-shopify-suggest",
-          "source_url": "https://www.lifepharmacy.co.nz/products/hugo-boss-the-scent-for-her-le-parfum-50ml",
-          "brand": "Hugo Boss",
-          "name": "Hugo Boss The Scent For Her Le Parfum 50ml",
-          "size": "50ml",
-          "price": 205,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0627/8902/5948/files/GXH_20035666-0.jpg?v=1779399671"
-        }
-      ]
-    },
-    {
       "brand": "Kenzo",
       "name": "Kenzo Flower By Kenzo EDT Coral 50ml",
       "size": "50ml",
@@ -217787,6 +217999,34 @@
       ]
     },
     {
+      "brand": "Gucci",
+      "name": "Gucci Flora Gorgeous Gardenia Eau De Parfum 30ml",
+      "size": "30ml",
+      "size_ml": 30,
+      "price": 119.99,
+      "price_per_100ml": 399.97,
+      "currency": "NZD",
+      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/141373/F2D_200.jpg",
+      "description": null,
+      "source_name": "chemist-warehouse-search-suggest",
+      "source_url": "https://www.chemistwarehouse.co.nz/buy/141373/gucci-flora-gorgeous-gardenia-eau-de-parfum-30ml",
+      "source_price": 119.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "chemist-warehouse-nz",
+          "source_name": "chemist-warehouse-search-suggest",
+          "source_url": "https://www.chemistwarehouse.co.nz/buy/141373/gucci-flora-gorgeous-gardenia-eau-de-parfum-30ml",
+          "brand": "Gucci",
+          "name": "Gucci Flora Gorgeous Gardenia Eau De Parfum 30ml",
+          "size": "30ml",
+          "price": 119.99,
+          "currency": "NZD",
+          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/141373/F2D_200.jpg"
+        }
+      ]
+    },
+    {
       "brand": "Tom Ford",
       "name": "Tom Ford Black Orchid EDP Women 50ml",
       "size": "50ml",
@@ -221214,34 +221454,6 @@
           "price": 215,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Giorgio-Armani-My-Way-Parfum-50ml-for-Women-3614273844666.jpg?v=1781827596"
-        }
-      ]
-    },
-    {
-      "brand": "Gucci",
-      "name": "Gucci Flora Gorgeous Gardenia Eau De Parfum 30ml",
-      "size": "30ml",
-      "size_ml": 30,
-      "price": 129.99,
-      "price_per_100ml": 433.3,
-      "currency": "NZD",
-      "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/141373/F2D_200.jpg",
-      "description": null,
-      "source_name": "chemist-warehouse-search-suggest",
-      "source_url": "https://www.chemistwarehouse.co.nz/buy/141373/gucci-flora-gorgeous-gardenia-eau-de-parfum-30ml",
-      "source_price": 129.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "chemist-warehouse-nz",
-          "source_name": "chemist-warehouse-search-suggest",
-          "source_url": "https://www.chemistwarehouse.co.nz/buy/141373/gucci-flora-gorgeous-gardenia-eau-de-parfum-30ml",
-          "brand": "Gucci",
-          "name": "Gucci Flora Gorgeous Gardenia Eau De Parfum 30ml",
-          "size": "30ml",
-          "price": 129.99,
-          "currency": "NZD",
-          "image_url": "https://static.chemistwarehouse.co.nz/ams/media/pi/141373/F2D_200.jpg"
         }
       ]
     },
@@ -250320,10 +250532,6 @@
     }
   ],
   "errors": [
-    {
-      "retailer_slug": "chemist-warehouse-nz",
-      "error": "chemist-warehouse-nz returned no usable product responses. Last error: HTTP 403 from www.chemistwarehouse.co.nz"
-    },
     {
       "retailer_slug": "the-warehouse",
       "error": "Client error '403 Forbidden' for url 'https://www.thewarehouse.co.nz/c/health-beauty/fragrances?sr=perfume&sz=48'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
