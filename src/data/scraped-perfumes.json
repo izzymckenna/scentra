@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T10:21:58.186Z",
-  "count": 5538,
+  "generated_at": "2026-12-31T10:14:55.683Z",
+  "count": 5539,
   "cheapest": {
     "brand": "VV Love",
     "name": "VV Love Crimson Bloom Body Mist 250ml",
@@ -78642,6 +78642,34 @@
           "price": 85,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/files/Armaf-Club-De-Nuit-Iconic-105ML-EDP-for-Men-6294015164152.jpg?v=1781827694"
+        }
+      ]
+    },
+    {
+      "brand": "Armaf",
+      "name": "Armaf Club De Nuit Intense EDT 105ml",
+      "size": "105ml",
+      "size_ml": 105,
+      "price": 85,
+      "price_per_100ml": 80.95,
+      "currency": "NZD",
+      "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/products/armaf-club-de-nuit-105ml-intense-for-men-813744.jpg?v=1781826019",
+      "description": "Armaf Club De Nuit Intense EDT 105ml for Men Armaf Club De Nuit Intense EDT 105ml is a fresh citrus fruity woody fragrance for men. Lemon, pineapple, bergamot, blackcurrant and apple create an energetic opening before smoky birch and florals lead into musk, ambergris, patchouli and vanilla. This Eau de Toilette is a versatile introduction to the Club De Nuit Intense scent profile, balancing bright fruit, smoky woods and a warm musky base. Fragrance Notes Top Notes: Lemon, Pineapple, Bergamot, Blackcurrant, Apple Heart Notes: Birch, Jasmine, Rose Base Notes: Musk, Ambergris, Patchouli, Vanilla Scent Profile Sharp lemon and pineapple, smoky birch and florals, followed by musk, ambergris, patchouli and vanilla. Who Is It For? Ideal for men who enjoy energetic citrus, pineapple, smoky woods, musk and a versatile masculine dry down. When to Wear Suitable for daily wear, office settings, casual outings, evenings, date nights and fragrance gifting. Longevity & Sillage As an Eau de Toilette, it is designed for fresh, noticeable wear. Actual longevity and sillage vary depending on skin chemistry, application, weather and storage conditions. More Armaf Fragrances Armaf Club De Nuit Intense Parfum 150ml — a richer parfum concentration in a larger format. Armaf Club De Nuit Intense Extrait de Parfum 70ml — a more concentrated extrait option. Armaf Club De Nuit Intense Limited Edition 2023 Parfum 105ml — a polished limited-edition interpretation. Similar Designer Fragrances Dolce & Gabbana K EDP 100ml — a modern woody-spicy designer fragrance. Christian Dior Homme Sport EDT 75ml — a fresh citrus-spicy designer option. Premium & Niche Alternatives Creed Aventus Cologne EDP 100ml — a premium fresh fruity-woody direction. Nishane Hacivat X Extrait de Parfum 50ml — a concentrated citrus-fruity woody alternative. Explore More Fragrances Browse the Armaf perfume collection , explore men’s fragrances , discover Arabic perfumes , or shop all perfumes and fragrances . Why Buy From Gadgets Online NZ? New Zealand-owned retailer since 2008 Support from our Onehunga, Auckland team NZ-wide delivery Auckland pickup when available GST invoice provided Product Details Brand: Armaf Fragrance: Club De Nuit Intense Size: 105ml Concentration: Eau de Toilette Gender: Men Fragrance Family: Citrus Fruity Woody Scent Profile: Lemon, pineapple, smoky birch, musk, ambergris, patchouli and vanilla Format: Fine fragrance spray Packaging: Brand-new original retail packaging unless otherwise stated. What’s Included: 1 × Armaf Club De Nuit Intense EDT 105ml fragrance bottle Fragrance Care Tips Apply lightly to pulse points such as the neck and wrists. Avoid rubbing after application. Store away from direct sunlight and heat. Disclaimer Fragrance performance, longevity, scent impression and recommendations can vary depending on skin chemistry, application, weather and storage conditions. Product images and content are provided for information and presentation purposes only. Packaging, bottle details and fragrance liquid colour may vary slightly between production batches or manufacturer updates. Such variations do not affect product quality or performance.",
+      "source_name": "gadgets-online-shopify-suggest",
+      "source_url": "https://www.gadgetsonline.co.nz/products/armaf-club-de-nuit-105ml-intense-for-men",
+      "source_price": 85,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "gadgets-online",
+          "source_name": "gadgets-online-shopify-suggest",
+          "source_url": "https://www.gadgetsonline.co.nz/products/armaf-club-de-nuit-105ml-intense-for-men",
+          "brand": "Armaf",
+          "name": "Armaf Club De Nuit Intense EDT 105ml",
+          "size": "105ml",
+          "price": 85,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0604/0725/1203/products/armaf-club-de-nuit-105ml-intense-for-men-813744.jpg?v=1781826019"
         }
       ]
     },
@@ -250532,6 +250560,10 @@
     }
   ],
   "errors": [
+    {
+      "retailer_slug": "chemist-warehouse-nz",
+      "error": "chemist-warehouse-nz returned no usable product responses. Last error: HTTP 403 from www.chemistwarehouse.co.nz"
+    },
     {
       "retailer_slug": "the-warehouse",
       "error": "Client error '403 Forbidden' for url 'https://www.thewarehouse.co.nz/c/health-beauty/fragrances?sr=perfume&sz=48'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
