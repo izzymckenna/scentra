@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T10:14:55.683Z",
-  "count": 5539,
+  "generated_at": "2027-01-01T10:45:38.971Z",
+  "count": 5544,
   "cheapest": {
     "brand": "VV Love",
     "name": "VV Love Crimson Bloom Body Mist 250ml",
@@ -83,6 +83,118 @@
           "price": 3.99,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwf2dd46e0/images/hi-res/D3/71/R3118965_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Fragrance Mist Exotic Purple Rose 250ml",
+      "size": "250ml",
+      "size_ml": 250,
+      "price": 3.99,
+      "price_per_100ml": 1.6,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc5eb0145/images/hi-res/19/4D/R3118972_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-exotic-purple-rose-250ml/R3118972.html",
+      "source_price": 3.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-exotic-purple-rose-250ml/R3118972.html",
+          "brand": "VV Love",
+          "name": "VV Love Fragrance Mist Exotic Purple Rose 250ml",
+          "size": "250ml",
+          "price": 3.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc5eb0145/images/hi-res/19/4D/R3118972_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Fragrance Mist Exotic Charming Vanilla 250ml",
+      "size": "250ml",
+      "size_ml": 250,
+      "price": 3.99,
+      "price_per_100ml": 1.6,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw4d1a859b/images/hi-res/C0/B7/R3118969_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-exotic-charming-vanilla-250ml/R3118969.html",
+      "source_price": 3.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-exotic-charming-vanilla-250ml/R3118969.html",
+          "brand": "VV Love",
+          "name": "VV Love Fragrance Mist Exotic Charming Vanilla 250ml",
+          "size": "250ml",
+          "price": 3.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw4d1a859b/images/hi-res/C0/B7/R3118969_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Fragrance Mist Exotic Fruit Symphony 250ml",
+      "size": "250ml",
+      "size_ml": 250,
+      "price": 3.99,
+      "price_per_100ml": 1.6,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwaf122a14/images/hi-res/3D/1E/R3118971_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-exotic-fruit-symphony-250ml/R3118971.html",
+      "source_price": 3.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-exotic-fruit-symphony-250ml/R3118971.html",
+          "brand": "VV Love",
+          "name": "VV Love Fragrance Mist Exotic Fruit Symphony 250ml",
+          "size": "250ml",
+          "price": 3.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwaf122a14/images/hi-res/3D/1E/R3118971_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Mistfire Bloom Body Mist 250ml",
+      "size": "250ml",
+      "size_ml": 250,
+      "price": 3.99,
+      "price_per_100ml": 1.6,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw5c45fb91/images/hi-res/94/85/R3118961_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-mistfire-bloom-body-mist-250ml/R3118961.html",
+      "source_price": 3.99,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-mistfire-bloom-body-mist-250ml/R3118961.html",
+          "brand": "VV Love",
+          "name": "VV Love Mistfire Bloom Body Mist 250ml",
+          "size": "250ml",
+          "price": 3.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw5c45fb91/images/hi-res/94/85/R3118961_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -172,57 +284,29 @@
     },
     {
       "brand": "VV Love",
-      "name": "VV Love Fragrance Mist Exotic Purple Rose 250ml",
+      "name": "VV Love Fragrance Mist Coconut Freeze 250ml",
       "size": "250ml",
       "size_ml": 250,
-      "price": 4.79,
-      "price_per_100ml": 1.92,
+      "price": 4.49,
+      "price_per_100ml": 1.8,
       "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc5eb0145/images/hi-res/19/4D/R3118972_30.jpg?sw=292&sh=292",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw6941fa30/images/hi-res/6A/08/R2917380_30.jpg?sw=292&sh=292",
       "description": null,
       "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-exotic-purple-rose-250ml/R3118972.html",
-      "source_price": 4.79,
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-coconut-freeze-250ml/R2917380.html",
+      "source_price": 4.49,
       "source_count": 1,
       "sources": [
         {
           "retailer_slug": "the-warehouse",
           "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-exotic-purple-rose-250ml/R3118972.html",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-coconut-freeze-250ml/R2917380.html",
           "brand": "VV Love",
-          "name": "VV Love Fragrance Mist Exotic Purple Rose 250ml",
+          "name": "VV Love Fragrance Mist Coconut Freeze 250ml",
           "size": "250ml",
-          "price": 4.79,
+          "price": 4.49,
           "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc5eb0145/images/hi-res/19/4D/R3118972_30.jpg?sw=292&sh=292"
-        }
-      ]
-    },
-    {
-      "brand": "VV Love",
-      "name": "VV Love Fragrance Mist Exotic Charming Vanilla 250ml",
-      "size": "250ml",
-      "size_ml": 250,
-      "price": 4.79,
-      "price_per_100ml": 1.92,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw4d1a859b/images/hi-res/C0/B7/R3118969_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-exotic-charming-vanilla-250ml/R3118969.html",
-      "source_price": 4.79,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-exotic-charming-vanilla-250ml/R3118969.html",
-          "brand": "VV Love",
-          "name": "VV Love Fragrance Mist Exotic Charming Vanilla 250ml",
-          "size": "250ml",
-          "price": 4.79,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw4d1a859b/images/hi-res/C0/B7/R3118969_30.jpg?sw=292&sh=292"
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw6941fa30/images/hi-res/6A/08/R2917380_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -919,6 +1003,34 @@
       ]
     },
     {
+      "brand": "VV Love",
+      "name": "VV Love Kids EDT in Tub Blueberry Week",
+      "size": null,
+      "size_ml": null,
+      "price": 3.49,
+      "price_per_100ml": null,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw4f496690/images/hi-res/7E/2F/R3103499_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-kids-edt-in-tub-blueberry-week/R3103499.html",
+      "source_price": 3.49,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-kids-edt-in-tub-blueberry-week/R3103499.html",
+          "brand": "VV Love",
+          "name": "VV Love Kids EDT in Tub Blueberry Week",
+          "size": null,
+          "price": 3.49,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw4f496690/images/hi-res/7E/2F/R3103499_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
       "brand": "Insignia",
       "name": "INSIGNIA Body Spray Sport 200ml",
       "size": "200ml",
@@ -1070,34 +1182,6 @@
           "price": 13.49,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/30.jpg?v=1748562634"
-        }
-      ]
-    },
-    {
-      "brand": "VV Love",
-      "name": "VV Love Fragrance Mist Coconut Freeze 250ml",
-      "size": "250ml",
-      "size_ml": 250,
-      "price": 8.99,
-      "price_per_100ml": 3.6,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw6941fa30/images/hi-res/6A/08/R2917380_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-coconut-freeze-250ml/R2917380.html",
-      "source_price": 8.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-fragrance-mist-coconut-freeze-250ml/R2917380.html",
-          "brand": "VV Love",
-          "name": "VV Love Fragrance Mist Coconut Freeze 250ml",
-          "size": "250ml",
-          "price": 8.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw6941fa30/images/hi-res/6A/08/R2917380_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -2335,6 +2419,34 @@
     },
     {
       "brand": "VV Love",
+      "name": "VV Love Homme Viril Men's Perfume Gifset 2 Piece",
+      "size": null,
+      "size_ml": null,
+      "price": 4.97,
+      "price_per_100ml": null,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwa483d720/images/hi-res/7A/0D/R3113091_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-homme-viril-mens-perfume-gifset-2-piece/R3113091.html",
+      "source_price": 4.97,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-homme-viril-mens-perfume-gifset-2-piece/R3113091.html",
+          "brand": "VV Love",
+          "name": "VV Love Homme Viril Men's Perfume Gifset 2 Piece",
+          "size": null,
+          "price": 4.97,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwa483d720/images/hi-res/7A/0D/R3113091_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
       "name": "VV Love Fragrance Mist Fruity Symphony 40ml",
       "size": "40ml",
       "size_ml": 40,
@@ -2386,34 +2498,6 @@
           "price": 1.99,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwaed69afa/images/hi-res/A9/C2/R3008620_30.jpg?sw=292&sh=292"
-        }
-      ]
-    },
-    {
-      "brand": "VV Love",
-      "name": "VV Love Homme Viril Men's Perfume Gifset 2 Piece",
-      "size": null,
-      "size_ml": null,
-      "price": 4.99,
-      "price_per_100ml": null,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwa483d720/images/hi-res/7A/0D/R3113091_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-homme-viril-mens-perfume-gifset-2-piece/R3113091.html",
-      "source_price": 4.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-homme-viril-mens-perfume-gifset-2-piece/R3113091.html",
-          "brand": "VV Love",
-          "name": "VV Love Homme Viril Men's Perfume Gifset 2 Piece",
-          "size": null,
-          "price": 4.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwa483d720/images/hi-res/7A/0D/R3113091_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -5142,6 +5226,34 @@
           "price": 2.49,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwf861ad19/images/hi-res/DE/D9/R3118959_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Body Mist 35ml Assorted",
+      "size": "35ml",
+      "size_ml": 35,
+      "price": 2.49,
+      "price_per_100ml": 7.11,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw6e52f5cf/images/hi-res/E7/5F/R3118963_34.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-35ml-assorted/R3118963.html",
+      "source_price": 2.49,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-35ml-assorted/R3118963.html",
+          "brand": "VV Love",
+          "name": "VV Love Body Mist 35ml Assorted",
+          "size": "35ml",
+          "price": 2.49,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw6e52f5cf/images/hi-res/E7/5F/R3118963_34.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -8642,6 +8754,34 @@
     },
     {
       "brand": "VV Love",
+      "name": "VV Love Apollo Blue Men's Perfume Giftset 4 Piece",
+      "size": null,
+      "size_ml": null,
+      "price": 9.97,
+      "price_per_100ml": null,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw29165998/images/hi-res/ED/67/R3113579_40.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-apollo-blue-mens-perfume-giftset-4-piece/R3113579.html",
+      "source_price": 9.97,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-apollo-blue-mens-perfume-giftset-4-piece/R3113579.html",
+          "brand": "VV Love",
+          "name": "VV Love Apollo Blue Men's Perfume Giftset 4 Piece",
+          "size": null,
+          "price": 9.97,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw29165998/images/hi-res/ED/67/R3113579_40.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
       "name": "VV Love Fragrance Mist Luminous Bloom 40ml",
       "size": "40ml",
       "size_ml": 40,
@@ -10251,6 +10391,34 @@
       ]
     },
     {
+      "brand": "Designer Brands",
+      "name": "Designer Brands Fragrance Vanille Intense Eau de Parfum 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 11.39,
+      "price_per_100ml": 11.39,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwaaa8c981/images/hi-res/2B/E4/R3026573_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/designer-brands-fragrance-vanille-intense-eau-de-parfum-100ml/R3026573.html",
+      "source_price": 11.39,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/designer-brands-fragrance-vanille-intense-eau-de-parfum-100ml/R3026573.html",
+          "brand": "Designer Brands",
+          "name": "Designer Brands Fragrance Vanille Intense Eau de Parfum 100ml",
+          "size": "100ml",
+          "price": 11.39,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwaaa8c981/images/hi-res/2B/E4/R3026573_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
       "brand": "Ariana Grande",
       "name": "Cloud by Ariana Grande 236ml Body Mist",
       "size": "236ml",
@@ -11764,6 +11932,17 @@
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw8056f3b3/images/hi-res/0A/65/R3032442_30.jpg?sw=292&sh=292"
         },
         {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.7-90ml/R2984875.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.7 90ml",
+          "size": "90ml",
+          "price": 13.19,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw4f15ef45/images/hi-res/81/D7/R2984875_40.jpg?sw=292&sh=292"
+        },
+        {
           "retailer_slug": "bargain-chemist",
           "source_name": "bargain-chemist-shopify-suggest",
           "source_url": "https://www.bargainchemist.co.nz/products/mco-mch603-fragrance-mist-no3-90ml-1",
@@ -11861,17 +12040,6 @@
           "price": 21.99,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw1ff7f125/images/hi-res/96/E7/R2947854_30.jpg?sw=292&sh=292"
-        },
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.7-90ml/R2984875.html",
-          "brand": "MCoBeauty",
-          "name": "MCoBeauty Fragrance Mist No.7 90ml",
-          "size": "90ml",
-          "price": 21.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw4f15ef45/images/hi-res/81/D7/R2984875_40.jpg?sw=292&sh=292"
         },
         {
           "retailer_slug": "unichem",
@@ -12879,6 +13047,34 @@
           "price": 12.49,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/download_2_5f8dcf21-2f54-430b-b75d-23589bba7396.jpg?v=1728372050"
+        }
+      ]
+    },
+    {
+      "brand": "Ariana Grande",
+      "name": "Ariana Grande Thank You Next Body Mist",
+      "size": null,
+      "size_ml": null,
+      "price": 12.59,
+      "price_per_100ml": null,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw11e67209/images/hi-res/0D/2C/R2847089_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/ariana-grande-thank-you-next-body-mist/R2847089.html",
+      "source_price": 12.59,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/ariana-grande-thank-you-next-body-mist/R2847089.html",
+          "brand": "Ariana Grande",
+          "name": "Ariana Grande Thank You Next Body Mist",
+          "size": null,
+          "price": 12.59,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw11e67209/images/hi-res/0D/2C/R2847089_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -14227,6 +14423,67 @@
       ]
     },
     {
+      "brand": "MCoBeauty",
+      "name": "MCoBeauty Fragrance Mist No.3",
+      "size": null,
+      "size_ml": null,
+      "price": 13.19,
+      "price_per_100ml": null,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd0faa107/images/hi-res/1C/32/R2919954_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.3/R2919954.html",
+      "source_price": 13.19,
+      "source_count": 4,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.3/R2919954.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.3",
+          "size": null,
+          "price": 13.19,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd0faa107/images/hi-res/1C/32/R2919954_30.jpg?sw=292&sh=292"
+        },
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.2/R2919953.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.2",
+          "size": null,
+          "price": 13.19,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc97b5b29/images/hi-res/F7/0E/R2919953_30.jpg?sw=292&sh=292"
+        },
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.4/R2919955.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.4",
+          "size": null,
+          "price": 13.19,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw14b31ab2/images/hi-res/16/69/R2919955_30.jpg?sw=292&sh=292"
+        },
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.1/R2919952.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.1",
+          "size": null,
+          "price": 21.99,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw08fc29dd/images/hi-res/4A/01/R2919952_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
       "brand": "Just Cavalli",
       "name": "Just Cavalli Bold Blossom Hair & Body Mist 250ml",
       "size": "250ml",
@@ -14951,34 +15208,6 @@
           "price": 32.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0642/9949/9707/files/GXH_20038024-0.jpg?v=1769484692"
-        }
-      ]
-    },
-    {
-      "brand": "Designer Brands",
-      "name": "Designer Brands Fragrance Vanille Intense Eau de Parfum 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 13.29,
-      "price_per_100ml": 13.29,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwaaa8c981/images/hi-res/2B/E4/R3026573_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/designer-brands-fragrance-vanille-intense-eau-de-parfum-100ml/R3026573.html",
-      "source_price": 13.29,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/designer-brands-fragrance-vanille-intense-eau-de-parfum-100ml/R3026573.html",
-          "brand": "Designer Brands",
-          "name": "Designer Brands Fragrance Vanille Intense Eau de Parfum 100ml",
-          "size": "100ml",
-          "price": 13.29,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwaaa8c981/images/hi-res/2B/E4/R3026573_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -19638,34 +19867,6 @@
       ]
     },
     {
-      "brand": "Ariana Grande",
-      "name": "Ariana Grande Thank You Next Body Mist",
-      "size": null,
-      "size_ml": null,
-      "price": 17.99,
-      "price_per_100ml": null,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw7249d7cf/images/hi-res/0D/2C/R2847089_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/ariana-grande-thank-you-next-body-mist/R2847089.html",
-      "source_price": 17.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/ariana-grande-thank-you-next-body-mist/R2847089.html",
-          "brand": "Ariana Grande",
-          "name": "Ariana Grande Thank You Next Body Mist",
-          "size": null,
-          "price": 17.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw7249d7cf/images/hi-res/0D/2C/R2847089_30.jpg?sw=292&sh=292"
-        }
-      ]
-    },
-    {
       "brand": "Body Luxuries",
       "name": "Body Luxuries Fragrance Girl Night EDP Women 30ml",
       "size": "30ml",
@@ -23222,56 +23423,6 @@
           "price": 21.99,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw998660ec/images/hi-res/59/E3/R3064367_30.jpg?sw=292&sh=292"
-        }
-      ]
-    },
-    {
-      "brand": "MCoBeauty",
-      "name": "MCoBeauty Fragrance Mist No.3",
-      "size": null,
-      "size_ml": null,
-      "price": 21.99,
-      "price_per_100ml": null,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd0faa107/images/hi-res/1C/32/R2919954_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.3/R2919954.html",
-      "source_price": 21.99,
-      "source_count": 3,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.3/R2919954.html",
-          "brand": "MCoBeauty",
-          "name": "MCoBeauty Fragrance Mist No.3",
-          "size": null,
-          "price": 21.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd0faa107/images/hi-res/1C/32/R2919954_30.jpg?sw=292&sh=292"
-        },
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.1/R2919952.html",
-          "brand": "MCoBeauty",
-          "name": "MCoBeauty Fragrance Mist No.1",
-          "size": null,
-          "price": 21.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw08fc29dd/images/hi-res/4A/01/R2919952_30.jpg?sw=292&sh=292"
-        },
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.2/R2919953.html",
-          "brand": "MCoBeauty",
-          "name": "MCoBeauty Fragrance Mist No.2",
-          "size": null,
-          "price": 21.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw0a4ebc2a/images/hi-res/F7/0E/R2919953_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -250563,10 +250714,6 @@
     {
       "retailer_slug": "chemist-warehouse-nz",
       "error": "chemist-warehouse-nz returned no usable product responses. Last error: HTTP 403 from www.chemistwarehouse.co.nz"
-    },
-    {
-      "retailer_slug": "the-warehouse",
-      "error": "Client error '403 Forbidden' for url 'https://www.thewarehouse.co.nz/c/health-beauty/fragrances?sr=perfume&sz=48'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     }
   ]
 }
