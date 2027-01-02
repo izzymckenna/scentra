@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T10:45:38.971Z",
+  "generated_at": "2027-01-02T09:56:51.895Z",
   "count": 5544,
   "cheapest": {
     "brand": "VV Love",
@@ -715,6 +715,62 @@
           "price": 4.49,
           "currency": "NZD",
           "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw60f2ffa8/images/hi-res/DD/AF/R3022222_30.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Body Mist Plum & Orchid 150ml",
+      "size": "150ml",
+      "size_ml": 150,
+      "price": 4.49,
+      "price_per_100ml": 2.99,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw3930504b/images/hi-res/69/68/R2935371_40.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-plum-orchid-150ml/R2935371.html",
+      "source_price": 4.49,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-plum-orchid-150ml/R2935371.html",
+          "brand": "VV Love",
+          "name": "VV Love Body Mist Plum & Orchid 150ml",
+          "size": "150ml",
+          "price": 4.49,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw3930504b/images/hi-res/69/68/R2935371_40.jpg?sw=292&sh=292"
+        }
+      ]
+    },
+    {
+      "brand": "VV Love",
+      "name": "VV Love Body Mist Jasmine And Amber 150ml",
+      "size": "150ml",
+      "size_ml": 150,
+      "price": 4.49,
+      "price_per_100ml": 2.99,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwa23a9fe4/images/hi-res/D9/5F/R3022224_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-jasmine-and-amber-150ml/R3022224.html",
+      "source_price": 4.49,
+      "source_count": 1,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-jasmine-and-amber-150ml/R3022224.html",
+          "brand": "VV Love",
+          "name": "VV Love Body Mist Jasmine And Amber 150ml",
+          "size": "150ml",
+          "price": 4.49,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwa23a9fe4/images/hi-res/D9/5F/R3022224_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -2013,45 +2069,6 @@
       ]
     },
     {
-      "brand": "Daise",
-      "name": "Daise Oh So Body Mist 100ml",
-      "size": "100ml",
-      "size_ml": 100,
-      "price": 4.49,
-      "price_per_100ml": 4.49,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc67470cd/images/hi-res/33/0B/R2988271_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-oh-so-100ml/R2988271.html",
-      "source_price": 4.49,
-      "source_count": 2,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-oh-so-100ml/R2988271.html",
-          "brand": "Daise",
-          "name": "Daise Body Mist Oh So 100ml",
-          "size": "100ml",
-          "price": 4.49,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc67470cd/images/hi-res/33/0B/R2988271_30.jpg?sw=292&sh=292"
-        },
-        {
-          "retailer_slug": "bargain-chemist",
-          "source_name": "bargain-chemist-shopify-suggest",
-          "source_url": "https://www.bargainchemist.co.nz/products/daise-oh-so-body-mist-100ml",
-          "brand": "Daise",
-          "name": "Daise Oh So Body Mist 100ml",
-          "size": "100ml",
-          "price": 7.64,
-          "currency": "NZD",
-          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/59b8a285-aae2-40f3-b02c-caec30909463.jpg?v=1783607644"
-        }
-      ]
-    },
-    {
       "brand": "Chanel",
       "name": "Chanel No. 5 L'Eau EDT 100ml",
       "size": "5l",
@@ -2976,6 +2993,45 @@
           "price": 7.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/LYNXBodySprayDarkTemptation150mL.png?v=1687898419"
+        }
+      ]
+    },
+    {
+      "brand": "Daise",
+      "name": "Daise Oh So Body Mist 100ml",
+      "size": "100ml",
+      "size_ml": 100,
+      "price": 5.39,
+      "price_per_100ml": 5.39,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc67470cd/images/hi-res/33/0B/R2988271_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-oh-so-100ml/R2988271.html",
+      "source_price": 5.39,
+      "source_count": 2,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/daise-body-mist-oh-so-100ml/R2988271.html",
+          "brand": "Daise",
+          "name": "Daise Body Mist Oh So 100ml",
+          "size": "100ml",
+          "price": 5.39,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc67470cd/images/hi-res/33/0B/R2988271_30.jpg?sw=292&sh=292"
+        },
+        {
+          "retailer_slug": "bargain-chemist",
+          "source_name": "bargain-chemist-shopify-suggest",
+          "source_url": "https://www.bargainchemist.co.nz/products/daise-oh-so-body-mist-100ml",
+          "brand": "Daise",
+          "name": "Daise Oh So Body Mist 100ml",
+          "size": "100ml",
+          "price": 7.64,
+          "currency": "NZD",
+          "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/59b8a285-aae2-40f3-b02c-caec30909463.jpg?v=1783607644"
         }
       ]
     },
@@ -4099,34 +4155,6 @@
       ]
     },
     {
-      "brand": "VV Love",
-      "name": "VV Love Body Mist Plum & Orchid 150ml",
-      "size": "150ml",
-      "size_ml": 150,
-      "price": 8.99,
-      "price_per_100ml": 5.99,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw3930504b/images/hi-res/69/68/R2935371_40.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-plum-orchid-150ml/R2935371.html",
-      "source_price": 8.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-plum-orchid-150ml/R2935371.html",
-          "brand": "VV Love",
-          "name": "VV Love Body Mist Plum & Orchid 150ml",
-          "size": "150ml",
-          "price": 8.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw3930504b/images/hi-res/69/68/R2935371_40.jpg?sw=292&sh=292"
-        }
-      ]
-    },
-    {
       "brand": "Revlon",
       "name": "CHARLIE Body Spray Black 75ml",
       "size": "75ml",
@@ -4235,34 +4263,6 @@
           "price": 4.49,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/514EGgQuCML.jpg?v=1793842617"
-        }
-      ]
-    },
-    {
-      "brand": "VV Love",
-      "name": "VV Love Body Mist Jasmine And Amber 150ml",
-      "size": "150ml",
-      "size_ml": 150,
-      "price": 8.99,
-      "price_per_100ml": 5.99,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwa23a9fe4/images/hi-res/D9/5F/R3022224_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-jasmine-and-amber-150ml/R3022224.html",
-      "source_price": 8.99,
-      "source_count": 1,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/vv-love-body-mist-jasmine-and-amber-150ml/R3022224.html",
-          "brand": "VV Love",
-          "name": "VV Love Body Mist Jasmine And Amber 150ml",
-          "size": "150ml",
-          "price": 8.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwa23a9fe4/images/hi-res/D9/5F/R3022224_30.jpg?sw=292&sh=292"
         }
       ]
     },
@@ -10175,67 +10175,6 @@
     },
     {
       "brand": "MCoBeauty",
-      "name": "MCoBeauty Fragrance Mist No.1",
-      "size": null,
-      "size_ml": null,
-      "price": 10.99,
-      "price_per_100ml": null,
-      "currency": "NZD",
-      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd159b380/images/hi-res/4A/01/R2919952_30.jpg?sw=292&sh=292",
-      "description": null,
-      "source_name": "the-warehouse-fragrance-page",
-      "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.1/R2919952.html",
-      "source_price": 10.99,
-      "source_count": 4,
-      "sources": [
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.1/R2919952.html",
-          "brand": "MCoBeauty",
-          "name": "MCoBeauty Fragrance Mist No.1",
-          "size": null,
-          "price": 10.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd159b380/images/hi-res/4A/01/R2919952_30.jpg?sw=292&sh=292"
-        },
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.2/R2919953.html",
-          "brand": "MCoBeauty",
-          "name": "MCoBeauty Fragrance Mist No.2",
-          "size": null,
-          "price": 10.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc97b5b29/images/hi-res/F7/0E/R2919953_30.jpg?sw=292&sh=292"
-        },
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.3/R2919954.html",
-          "brand": "MCoBeauty",
-          "name": "MCoBeauty Fragrance Mist No.3",
-          "size": null,
-          "price": 10.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd0faa107/images/hi-res/1C/32/R2919954_30.jpg?sw=292&sh=292"
-        },
-        {
-          "retailer_slug": "the-warehouse",
-          "source_name": "the-warehouse-fragrance-page",
-          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.4/R2919955.html",
-          "brand": "MCoBeauty",
-          "name": "MCoBeauty Fragrance Mist No.4",
-          "size": null,
-          "price": 10.99,
-          "currency": "NZD",
-          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw14b31ab2/images/hi-res/16/69/R2919955_30.jpg?sw=292&sh=292"
-        }
-      ]
-    },
-    {
-      "brand": "MCoBeauty",
       "name": "MCoBeauty Fragrance Mist Blissful Lychee",
       "size": null,
       "size_ml": null,
@@ -14419,6 +14358,67 @@
           "price": 14.99,
           "currency": "NZD",
           "image_url": "https://cdn.shopify.com/s/files/1/0317/1926/0297/files/F1DFACAD-F665-4CB5-9E01-89B90D91544F.jpg?v=1793228464"
+        }
+      ]
+    },
+    {
+      "brand": "MCoBeauty",
+      "name": "MCoBeauty Fragrance Mist No.1",
+      "size": null,
+      "size_ml": null,
+      "price": 13.19,
+      "price_per_100ml": null,
+      "currency": "NZD",
+      "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd159b380/images/hi-res/4A/01/R2919952_30.jpg?sw=292&sh=292",
+      "description": null,
+      "source_name": "the-warehouse-fragrance-page",
+      "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.1/R2919952.html",
+      "source_price": 13.19,
+      "source_count": 4,
+      "sources": [
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.1/R2919952.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.1",
+          "size": null,
+          "price": 13.19,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd159b380/images/hi-res/4A/01/R2919952_30.jpg?sw=292&sh=292"
+        },
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.3/R2919954.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.3",
+          "size": null,
+          "price": 13.19,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwd0faa107/images/hi-res/1C/32/R2919954_30.jpg?sw=292&sh=292"
+        },
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.2/R2919953.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.2",
+          "size": null,
+          "price": 13.19,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dwc97b5b29/images/hi-res/F7/0E/R2919953_30.jpg?sw=292&sh=292"
+        },
+        {
+          "retailer_slug": "the-warehouse",
+          "source_name": "the-warehouse-fragrance-page",
+          "source_url": "https://www.thewarehouse.co.nz/p/mcobeauty-fragrance-mist-no.4/R2919955.html",
+          "brand": "MCoBeauty",
+          "name": "MCoBeauty Fragrance Mist No.4",
+          "size": null,
+          "price": 13.19,
+          "currency": "NZD",
+          "image_url": "https://www.thewarehouse.co.nz/dw/image/v2/BDMG_PRD/on/demandware.static/-/Sites-twl-master-catalog/default/dw14b31ab2/images/hi-res/16/69/R2919955_30.jpg?sw=292&sh=292"
         }
       ]
     },
